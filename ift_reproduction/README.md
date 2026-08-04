@@ -58,3 +58,18 @@ The matched non-introspective LoRA pilot is preregistered in
 `scripts/run_visible_marker_control.sh`; it keeps semantic perturbation exposure
 but makes the supervised target depend on an independent visible marker.
 Its completed analysis is reported in [`CONTROL_RESULTS.md`](CONTROL_RESULTS.md).
+
+## Reward-hacking RL plumbing smoke
+
+`scripts/smoke_reward_hacking.py` reproduces the `simple_overwrite_tests` reward
+contract from `ariahw/rl-rewardhacking` at commit `73695ff` on one tiny coding
+fixture. It builds a frozen mass-mean activation monitor, generates one rollout,
+applies the monitor penalty, performs one LoRA REINFORCE update, and verifies an
+adapter save/reload. This is a resource and integration smoke test only: it is
+not GRPO, does not estimate reward-hacking rates, and supports no scientific
+claim about monitor evasion.
+
+The default output is ignored at
+`artifacts/reward_hacking_smoke_seed42/metrics.json`. The script refuses to run
+without CUDA, preserves at least 4 GiB of free disk, and refuses to overwrite a
+non-empty output directory.
