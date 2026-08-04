@@ -1,0 +1,19 @@
+{
+  "eligible_paired_groups": 4957,
+  "examples": 1200,
+  "group_split_counts": {
+    "test": 120,
+    "train": 360,
+    "validation": 120
+  },
+  "label_counts": {
+    "0": 600,
+    "1": 600
+  },
+  "maximum_prompt_tokens": 123,
+  "relations": 1,
+  "requested_groups": 600,
+  "selected_groups": 600,
+  "source_rows": 9914,
+  "task": "openbookqa"
+}

@@ -1,0 +1,1201 @@
+example_id,group_id,split,statement,label,relation,subject,target
+counterfact:0000,8546e6d5bb00df5d,train,"In Heinola, an official language is Finnish.",1,"In {}, an official language is",Heinola,Finnish
+counterfact:0001,8546e6d5bb00df5d,train,"In Heinola, an official language is English.",0,"In {}, an official language is",Heinola,English
+counterfact:0002,a968071f3e2bc16d,train,"In Bosco Gurin, an official language is Italian.",1,"In {}, an official language is",Bosco Gurin,Italian
+counterfact:0003,a968071f3e2bc16d,train,"In Bosco Gurin, an official language is English.",0,"In {}, an official language is",Bosco Gurin,English
+counterfact:0004,9d98250599499dbd,train,"In Sambir, an official language is Ukrainian.",1,"In {}, an official language is",Sambir,Ukrainian
+counterfact:0005,9d98250599499dbd,train,"In Sambir, an official language is English.",0,"In {}, an official language is",Sambir,English
+counterfact:0006,70fcc8b04b3ea694,validation,"In Hollola, an official language is Finnish.",1,"In {}, an official language is",Hollola,Finnish
+counterfact:0007,70fcc8b04b3ea694,validation,"In Hollola, an official language is French.",0,"In {}, an official language is",Hollola,French
+counterfact:0008,c89cbd3aae7f3739,test,"In Luhansk Oblast, an official language is Ukrainian.",1,"In {}, an official language is",Luhansk Oblast,Ukrainian
+counterfact:0009,c89cbd3aae7f3739,test,"In Luhansk Oblast, an official language is Russian.",0,"In {}, an official language is",Luhansk Oblast,Russian
+counterfact:0010,b2317edd642ebc61,test,"In Republic of Karelia, the language spoken is Russian.",1,"In {}, the language spoken is",Republic of Karelia,Russian
+counterfact:0011,b2317edd642ebc61,test,"In Republic of Karelia, the language spoken is Catalan.",0,"In {}, the language spoken is",Republic of Karelia,Catalan
+counterfact:0012,4d07c725d03ea04a,validation,"In Vevey, the language spoken is French.",1,"In {}, the language spoken is",Vevey,French
+counterfact:0013,4d07c725d03ea04a,validation,"In Vevey, the language spoken is Swedish.",0,"In {}, the language spoken is",Vevey,Swedish
+counterfact:0014,e53dbc48633dc876,train,"In Organisation for Economic Co-operation and Development, the language spoken is French.",1,"In {}, the language spoken is",Organisation for Economic Co-operation and Development,French
+counterfact:0015,e53dbc48633dc876,train,"In Organisation for Economic Co-operation and Development, the language spoken is Spanish.",0,"In {}, the language spoken is",Organisation for Economic Co-operation and Development,Spanish
+counterfact:0016,955dfc8ca39616ae,train,"In Formentera, the language spoken is Catalan.",1,"In {}, the language spoken is",Formentera,Catalan
+counterfact:0017,955dfc8ca39616ae,train,"In Formentera, the language spoken is Finnish.",0,"In {}, the language spoken is",Formentera,Finnish
+counterfact:0018,9450e4bd0c404e09,train,"In Merikarvia, the language spoken is Finnish.",1,"In {}, the language spoken is",Merikarvia,Finnish
+counterfact:0019,9450e4bd0c404e09,train,"In Merikarvia, the language spoken is English.",0,"In {}, the language spoken is",Merikarvia,English
+counterfact:0020,701f7fcdd86b06bd,test,"In Tuva Republic, they understand Russian.",1,"In {}, they understand",Tuva Republic,Russian
+counterfact:0021,701f7fcdd86b06bd,test,"In Tuva Republic, they understand English.",0,"In {}, they understand",Tuva Republic,English
+counterfact:0022,62668d5fdd104368,train,"In Barbados, they understand English.",1,"In {}, they understand",Barbados,English
+counterfact:0023,62668d5fdd104368,train,"In Barbados, they understand Dutch.",0,"In {}, they understand",Barbados,Dutch
+counterfact:0024,f94f3e66b97d0417,train,"In Pully, they understand French.",1,"In {}, they understand",Pully,French
+counterfact:0025,f94f3e66b97d0417,train,"In Pully, they understand English.",0,"In {}, they understand",Pully,English
+counterfact:0026,c1912c6961510fe8,validation,"In Singapore, they understand Tamil.",1,"In {}, they understand",Singapore,Tamil
+counterfact:0027,c1912c6961510fe8,validation,"In Singapore, they understand French.",0,"In {}, they understand",Singapore,French
+counterfact:0028,95387bf1a2fdac98,train,"In Brussels-Capital Region, they understand Dutch.",1,"In {}, they understand",Brussels-Capital Region,Dutch
+counterfact:0029,95387bf1a2fdac98,train,"In Brussels-Capital Region, they understand Latin.",0,"In {}, they understand",Brussels-Capital Region,Latin
+counterfact:0030,50ac7ff9228488b5,train,The capital city of La Condamine is Monaco.,1,The capital city of {} is,La Condamine,Monaco
+counterfact:0031,50ac7ff9228488b5,train,The capital city of La Condamine is Naples.,0,The capital city of {} is,La Condamine,Naples
+counterfact:0032,e3f92a12b9b2a567,validation,The capital city of Turkey is Ankara.,1,The capital city of {} is,Turkey,Ankara
+counterfact:0033,e3f92a12b9b2a567,validation,The capital city of Turkey is Milan.,0,The capital city of {} is,Turkey,Milan
+counterfact:0034,47812d7842fdac24,test,The capital city of Delhi Sultanate is Delhi.,1,The capital city of {} is,Delhi Sultanate,Delhi
+counterfact:0035,47812d7842fdac24,test,The capital city of Delhi Sultanate is Victoria.,0,The capital city of {} is,Delhi Sultanate,Victoria
+counterfact:0036,fc3f923b2113368b,test,The capital of Province of Venice is Venice.,1,The capital of {} is,Province of Venice,Venice
+counterfact:0037,fc3f923b2113368b,test,The capital of Province of Venice is Valencia.,0,The capital of {} is,Province of Venice,Valencia
+counterfact:0038,63380230af422eca,validation,The capital of Tripolitania is Tripoli.,1,The capital of {} is,Tripolitania,Tripoli
+counterfact:0039,63380230af422eca,validation,The capital of Tripolitania is Baghdad.,0,The capital of {} is,Tripolitania,Baghdad
+counterfact:0040,f5a08f92f982962b,train,The capital of Kingdom of Iraq is Baghdad.,1,The capital of {} is,Kingdom of Iraq,Baghdad
+counterfact:0041,f5a08f92f982962b,train,The capital of Kingdom of Iraq is Delhi.,0,The capital of {} is,Kingdom of Iraq,Delhi
+counterfact:0042,4522b1d51871a6a8,validation,The domain of activity of Isaac Barrow is theology.,1,The domain of activity of {} is,Isaac Barrow,theology
+counterfact:0043,4522b1d51871a6a8,validation,The domain of activity of Isaac Barrow is astronomy.,0,The domain of activity of {} is,Isaac Barrow,astronomy
+counterfact:0044,14775509bf3432a8,train,The domain of activity of Isaac Newton is physics.,1,The domain of activity of {} is,Isaac Newton,physics
+counterfact:0045,14775509bf3432a8,train,The domain of activity of Isaac Newton is chemistry.,0,The domain of activity of {} is,Isaac Newton,chemistry
+counterfact:0046,13420423f7014fee,test,The domain of activity of Johan Vilhelm Snellman is Finnish.,1,The domain of activity of {} is,Johan Vilhelm Snellman,Finnish
+counterfact:0047,13420423f7014fee,test,The domain of activity of Johan Vilhelm Snellman is astronomy.,0,The domain of activity of {} is,Johan Vilhelm Snellman,astronomy
+counterfact:0048,7018e4d6616233e0,train,The domain of work of Friedrich Spanheim is theology.,1,The domain of work of {} is,Friedrich Spanheim,theology
+counterfact:0049,7018e4d6616233e0,train,The domain of work of Friedrich Spanheim is chemistry.,0,The domain of work of {} is,Friedrich Spanheim,chemistry
+counterfact:0050,046ac0b2a6b77942,test,The domain of work of Hermann Klaatsch is anatomy.,1,The domain of work of {} is,Hermann Klaatsch,anatomy
+counterfact:0051,046ac0b2a6b77942,test,The domain of work of Hermann Klaatsch is logic.,0,The domain of work of {} is,Hermann Klaatsch,logic
+counterfact:0052,edb8643b424c317e,validation,The domain of work of Govert Bidloo is physician.,1,The domain of work of {} is,Govert Bidloo,physician
+counterfact:0053,edb8643b424c317e,validation,The domain of work of Govert Bidloo is geometry.,0,The domain of work of {} is,Govert Bidloo,geometry
+counterfact:0054,e4b913a5772b2dd8,train,The domain of work of Hjalmar Mellin is mathematics.,1,The domain of work of {} is,Hjalmar Mellin,mathematics
+counterfact:0055,e4b913a5772b2dd8,train,The domain of work of Hjalmar Mellin is physics.,0,The domain of work of {} is,Hjalmar Mellin,physics
+counterfact:0056,c8108d34d4f014c8,train,The expertise of Raymond Smullyan is logic.,1,The expertise of {} is,Raymond Smullyan,logic
+counterfact:0057,c8108d34d4f014c8,train,The expertise of Raymond Smullyan is English.,0,The expertise of {} is,Raymond Smullyan,English
+counterfact:0058,52e3d5cdd22b26f7,test,The expertise of Courant Institute of Mathematical Sciences is mathematics.,1,The expertise of {} is,Courant Institute of Mathematical Sciences,mathematics
+counterfact:0059,52e3d5cdd22b26f7,test,The expertise of Courant Institute of Mathematical Sciences is hunting.,0,The expertise of {} is,Courant Institute of Mathematical Sciences,hunting
+counterfact:0060,86af783af668d48a,validation,The expertise of Carl Linnaeus is medicine.,1,The expertise of {} is,Carl Linnaeus,medicine
+counterfact:0061,86af783af668d48a,validation,The expertise of Carl Linnaeus is history.,0,The expertise of {} is,Carl Linnaeus,history
+counterfact:0062,3601d1cf5c3ad170,test,The genre played by Giuseppe Gazzaniga is opera.,1,The genre played by {} is,Giuseppe Gazzaniga,opera
+counterfact:0063,3601d1cf5c3ad170,test,The genre played by Giuseppe Gazzaniga is jazz.,0,The genre played by {} is,Giuseppe Gazzaniga,jazz
+counterfact:0064,999b5803809c529d,validation,The genre played by Giuseppe Verdi is opera.,1,The genre played by {} is,Giuseppe Verdi,opera
+counterfact:0065,999b5803809c529d,validation,The genre played by Giuseppe Verdi is electro.,0,The genre played by {} is,Giuseppe Verdi,electro
+counterfact:0066,7bd1deee72a22b46,train,The genre played by Kenny Barron is jazz.,1,The genre played by {} is,Kenny Barron,jazz
+counterfact:0067,7bd1deee72a22b46,train,The genre played by Kenny Barron is opera.,0,The genre played by {} is,Kenny Barron,opera
+counterfact:0068,021533b0325a2255,train,The genre played by Lucky Louie is sitcom.,1,The genre played by {} is,Lucky Louie,sitcom
+counterfact:0069,021533b0325a2255,train,The genre played by Lucky Louie is jazz.,0,The genre played by {} is,Lucky Louie,jazz
+counterfact:0070,abf43733a9237237,train,The headquarter of HAVELSAN is in Ankara.,1,The headquarter of {} is in,HAVELSAN,Ankara
+counterfact:0071,abf43733a9237237,train,The headquarter of HAVELSAN is in Santiago.,0,The headquarter of {} is in,HAVELSAN,Santiago
+counterfact:0072,60b50fc1041c9f5d,train,The headquarter of Velocette is in Birmingham.,1,The headquarter of {} is in,Velocette,Birmingham
+counterfact:0073,60b50fc1041c9f5d,train,The headquarter of Velocette is in Edinburgh.,0,The headquarter of {} is in,Velocette,Edinburgh
+counterfact:0074,25f85ec3d392dfd2,validation,The headquarter of J. G. Brill Company is in Philadelphia.,1,The headquarter of {} is in,J. G. Brill Company,Philadelphia
+counterfact:0075,25f85ec3d392dfd2,validation,The headquarter of J. G. Brill Company is in Frankfurt.,0,The headquarter of {} is in,J. G. Brill Company,Frankfurt
+counterfact:0076,705a21c63a6b9e17,test,The headquarter of Hellenic Army is in Athens.,1,The headquarter of {} is in,Hellenic Army,Athens
+counterfact:0077,705a21c63a6b9e17,test,The headquarter of Hellenic Army is in Glasgow.,0,The headquarter of {} is in,Hellenic Army,Glasgow
+counterfact:0078,bbbfe6cde583d654,test,The headquarter of Republic Pictures is located in Hollywood.,1,The headquarter of {} is located in,Republic Pictures,Hollywood
+counterfact:0079,bbbfe6cde583d654,test,The headquarter of Republic Pictures is located in Berlin.,0,The headquarter of {} is located in,Republic Pictures,Berlin
+counterfact:0080,f0ebc707e9918e2d,train,The headquarter of Rushes Postproduction is located in London.,1,The headquarter of {} is located in,Rushes Postproduction,London
+counterfact:0081,f0ebc707e9918e2d,train,The headquarter of Rushes Postproduction is located in Athens.,0,The headquarter of {} is located in,Rushes Postproduction,Athens
+counterfact:0082,c10d8bc327d9560c,train,The headquarter of Hibernian L.F.C. is located in Edinburgh.,1,The headquarter of {} is located in,Hibernian L.F.C.,Edinburgh
+counterfact:0083,c10d8bc327d9560c,train,The headquarter of Hibernian L.F.C. is located in Glasgow.,0,The headquarter of {} is located in,Hibernian L.F.C.,Glasgow
+counterfact:0084,d1862bafec3e50ae,validation,The headquarter of University of Kentucky is located in Lexington.,1,The headquarter of {} is located in,University of Kentucky,Lexington
+counterfact:0085,d1862bafec3e50ae,validation,The headquarter of University of Kentucky is located in Hamburg.,0,The headquarter of {} is located in,University of Kentucky,Hamburg
+counterfact:0086,075b237d406824d6,validation,The headquarters of Caudill Rowlett Scott is in Houston.,1,The headquarters of {} is in,Caudill Rowlett Scott,Houston
+counterfact:0087,075b237d406824d6,validation,The headquarters of Caudill Rowlett Scott is in Moscow.,0,The headquarters of {} is in,Caudill Rowlett Scott,Moscow
+counterfact:0088,6e01234cd7731b14,test,The headquarters of Library House is in Cambridge.,1,The headquarters of {} is in,Library House,Cambridge
+counterfact:0089,6e01234cd7731b14,test,The headquarters of Library House is in Tokyo.,0,The headquarters of {} is in,Library House,Tokyo
+counterfact:0090,e69bf429e8ef15db,train,The headquarters of Orion Publishing Group is in London.,1,The headquarters of {} is in,Orion Publishing Group,London
+counterfact:0091,e69bf429e8ef15db,train,The headquarters of Orion Publishing Group is in Seoul.,0,The headquarters of {} is in,Orion Publishing Group,Seoul
+counterfact:0092,609746f5c2e15815,train,The headquarters of Atlanta Silverbacks is in Atlanta.,1,The headquarters of {} is in,Atlanta Silverbacks,Atlanta
+counterfact:0093,609746f5c2e15815,train,The headquarters of Atlanta Silverbacks is in Hamburg.,0,The headquarters of {} is in,Atlanta Silverbacks,Hamburg
+counterfact:0094,d7b09ab61184517d,validation,The language of Maastricht Treaty is French.,1,The language of {} is,Maastricht Treaty,French
+counterfact:0095,d7b09ab61184517d,validation,The language of Maastricht Treaty is German.,0,The language of {} is,Maastricht Treaty,German
+counterfact:0096,c7b5bbe2ac9d505a,train,The language of The Glass Agency is Persian.,1,The language of {} is,The Glass Agency,Persian
+counterfact:0097,c7b5bbe2ac9d505a,train,The language of The Glass Agency is English.,0,The language of {} is,The Glass Agency,English
+counterfact:0098,c414b0a882681925,train,The language of Abhiyum Naanum is Tamil.,1,The language of {} is,Abhiyum Naanum,Tamil
+counterfact:0099,c414b0a882681925,train,The language of Abhiyum Naanum is French.,0,The language of {} is,Abhiyum Naanum,French
+counterfact:0100,40f5cbcc20d1e863,test,The language of Westworld is English.,1,The language of {} is,Westworld,English
+counterfact:0101,40f5cbcc20d1e863,test,The language of Westworld is French.,0,The language of {} is,Westworld,French
+counterfact:0102,39a1d1a5acf6602d,train,The language of The Shining Star is Chinese.,1,The language of {} is,The Shining Star,Chinese
+counterfact:0103,39a1d1a5acf6602d,train,The language of The Shining Star is Korean.,0,The language of {} is,The Shining Star,Korean
+counterfact:0104,d093f3ff3982ca2e,train,The language of Van der Valk was English.,1,The language of {} was,Van der Valk,English
+counterfact:0105,d093f3ff3982ca2e,train,The language of Van der Valk was French.,0,The language of {} was,Van der Valk,French
+counterfact:0106,3a30606da7730901,train,The language of Moondru Per Moondru Kaadhal was Tamil.,1,The language of {} was,Moondru Per Moondru Kaadhal,Tamil
+counterfact:0107,3a30606da7730901,train,The language of Moondru Per Moondru Kaadhal was Turkish.,0,The language of {} was,Moondru Per Moondru Kaadhal,Turkish
+counterfact:0108,f8dc0f6db14ce041,test,The language of Lili Marleen was German.,1,The language of {} was,Lili Marleen,German
+counterfact:0109,f8dc0f6db14ce041,test,The language of Lili Marleen was Vietnamese.,0,The language of {} was,Lili Marleen,Vietnamese
+counterfact:0110,3ad5ca5e0c38d906,validation,The language of Law of Desire was Spanish.,1,The language of {} was,Law of Desire,Spanish
+counterfact:0111,3ad5ca5e0c38d906,validation,The language of Law of Desire was French.,0,The language of {} was,Law of Desire,French
+counterfact:0112,af92bbf1ec7a8ec9,train,The language of Comme d'habitude was French.,1,The language of {} was,Comme d'habitude,French
+counterfact:0113,af92bbf1ec7a8ec9,train,The language of Comme d'habitude was Catalan.,0,The language of {} was,Comme d'habitude,Catalan
+counterfact:0114,3491640a847aa914,train,The language of I've Loved You So Long was French.,1,The language of {} was,I've Loved You So Long,French
+counterfact:0115,3491640a847aa914,train,The language of I've Loved You So Long was English.,0,The language of {} was,I've Loved You So Long,English
+counterfact:0116,d7b2ab00a80d1ecd,validation,The language used by Gaston Defferre is French.,1,The language used by {} is,Gaston Defferre,French
+counterfact:0117,d7b2ab00a80d1ecd,validation,The language used by Gaston Defferre is Italian.,0,The language used by {} is,Gaston Defferre,Italian
+counterfact:0118,3c0bd2f309f5df28,test,The language used by Abulhassan Banisadr is Persian.,1,The language used by {} is,Abulhassan Banisadr,Persian
+counterfact:0119,3c0bd2f309f5df28,test,The language used by Abulhassan Banisadr is French.,0,The language used by {} is,Abulhassan Banisadr,French
+counterfact:0120,caf31cc3fcea3c48,train,The language used by Pier Luigi Nervi is Italian.,1,The language used by {} is,Pier Luigi Nervi,Italian
+counterfact:0121,caf31cc3fcea3c48,train,The language used by Pier Luigi Nervi is Chinese.,0,The language used by {} is,Pier Luigi Nervi,Chinese
+counterfact:0122,0d922eae06b2e7b3,train,The language used by Pierre de Marca is French.,1,The language used by {} is,Pierre de Marca,French
+counterfact:0123,0d922eae06b2e7b3,train,The language used by Pierre de Marca is English.,0,The language used by {} is,Pierre de Marca,English
+counterfact:0124,c8853f1776ccf889,train,The language used by Pierre Etchebaster is French.,1,The language used by {} is,Pierre Etchebaster,French
+counterfact:0125,c8853f1776ccf889,train,The language used by Pierre Etchebaster is Italian.,0,The language used by {} is,Pierre Etchebaster,Italian
+counterfact:0126,3e67f837bd9045b4,test,The law in Jersey declares the language French.,1,The law in {} declares the language,Jersey,French
+counterfact:0127,3e67f837bd9045b4,test,The law in Jersey declares the language English.,0,The law in {} declares the language,Jersey,English
+counterfact:0128,c5ec834619440446,train,The law in Bolivia declares the language Spanish.,1,The law in {} declares the language,Bolivia,Spanish
+counterfact:0129,c5ec834619440446,train,The law in Bolivia declares the language Finnish.,0,The law in {} declares the language,Bolivia,Finnish
+counterfact:0130,fc65eb9bff402733,train,The law in Prilly declares the language French.,1,The law in {} declares the language,Prilly,French
+counterfact:0131,fc65eb9bff402733,train,The law in Prilly declares the language English.,0,The law in {} declares the language,Prilly,English
+counterfact:0132,75c7ec1adc226d6b,train,The law in Karkkila declares the language Finnish.,1,The law in {} declares the language,Karkkila,Finnish
+counterfact:0133,75c7ec1adc226d6b,train,The law in Karkkila declares the language Russian.,0,The law in {} declares the language,Karkkila,Russian
+counterfact:0134,f4881a5da181f8d2,validation,The law in Asikkala declares the language Finnish.,1,The law in {} declares the language,Asikkala,Finnish
+counterfact:0135,f4881a5da181f8d2,validation,The law in Asikkala declares the language Somali.,0,The law in {} declares the language,Asikkala,Somali
+counterfact:0136,f24e85a29dbc1f1b,validation,The location of Albany City Hall is Albany.,1,The location of {} is,Albany City Hall,Albany
+counterfact:0137,f24e85a29dbc1f1b,validation,The location of Albany City Hall is Istanbul.,0,The location of {} is,Albany City Hall,Istanbul
+counterfact:0138,b376f7a3bfadcc8e,train,The location of SLUC Nancy Basket is Nancy.,1,The location of {} is,SLUC Nancy Basket,Nancy
+counterfact:0139,b376f7a3bfadcc8e,train,The location of SLUC Nancy Basket is Edinburgh.,0,The location of {} is,SLUC Nancy Basket,Edinburgh
+counterfact:0140,ac9b33e02545e6d5,test,The location of 2002 Karachi bus bombing is Karachi.,1,The location of {} is,2002 Karachi bus bombing,Karachi
+counterfact:0141,ac9b33e02545e6d5,test,The location of 2002 Karachi bus bombing is Atlanta.,0,The location of {} is,2002 Karachi bus bombing,Atlanta
+counterfact:0142,d36b0a5758be9708,train,The location of Munich air disaster is Munich.,1,The location of {} is,Munich air disaster,Munich
+counterfact:0143,d36b0a5758be9708,train,The location of Munich air disaster is Scotland.,0,The location of {} is,Munich air disaster,Scotland
+counterfact:0144,72ae2dcf8b3331e8,train,The mother tongue of Romain Duris is French.,1,The mother tongue of {} is,Romain Duris,French
+counterfact:0145,72ae2dcf8b3331e8,train,The mother tongue of Romain Duris is Russian.,0,The mother tongue of {} is,Romain Duris,Russian
+counterfact:0146,bd02167ebd9a612f,validation,The mother tongue of Jean Marais is French.,1,The mother tongue of {} is,Jean Marais,French
+counterfact:0147,bd02167ebd9a612f,validation,The mother tongue of Jean Marais is Dutch.,0,The mother tongue of {} is,Jean Marais,Dutch
+counterfact:0148,c675286a746ec0e2,train,The mother tongue of Valentin Glushko is Russian.,1,The mother tongue of {} is,Valentin Glushko,Russian
+counterfact:0149,c675286a746ec0e2,train,The mother tongue of Valentin Glushko is Dutch.,0,The mother tongue of {} is,Valentin Glushko,Dutch
+counterfact:0150,23b71d00a6c74ab6,train,The mother tongue of Jean-Claude Brialy is French.,1,The mother tongue of {} is,Jean-Claude Brialy,French
+counterfact:0151,23b71d00a6c74ab6,train,The mother tongue of Jean-Claude Brialy is Russian.,0,The mother tongue of {} is,Jean-Claude Brialy,Russian
+counterfact:0152,c4a4bac82d78e3d9,test,The mother tongue of Danielle Darrieux is French.,1,The mother tongue of {} is,Danielle Darrieux,French
+counterfact:0153,c4a4bac82d78e3d9,test,The mother tongue of Danielle Darrieux is English.,0,The mother tongue of {} is,Danielle Darrieux,English
+counterfact:0154,0533ca06fdf3cdfd,validation,The music label that is representing Rachael Lampa is Word.,1,The music label that is representing {} is,Rachael Lampa,Word
+counterfact:0155,0533ca06fdf3cdfd,validation,The music label that is representing Rachael Lampa is Harvest.,0,The music label that is representing {} is,Rachael Lampa,Harvest
+counterfact:0156,77d420da7cbdcfe2,train,The music label that is representing Cam-Pact is Festival.,1,The music label that is representing {} is,Cam-Pact,Festival
+counterfact:0157,77d420da7cbdcfe2,train,The music label that is representing Cam-Pact is Harvest.,0,The music label that is representing {} is,Cam-Pact,Harvest
+counterfact:0158,81e67081093bba84,test,The music label that is representing Bola Sete is Fantasy.,1,The music label that is representing {} is,Bola Sete,Fantasy
+counterfact:0159,81e67081093bba84,test,The music label that is representing Bola Sete is Paramount.,0,The music label that is representing {} is,Bola Sete,Paramount
+counterfact:0160,645f2cdc20c52754,test,The native language of Mimie Mathy is French.,1,The native language of {} is,Mimie Mathy,French
+counterfact:0161,645f2cdc20c52754,test,The native language of Mimie Mathy is English.,0,The native language of {} is,Mimie Mathy,English
+counterfact:0162,63f2ad71a2ca11bc,train,The native language of Aletta Jacobs is Dutch.,1,The native language of {} is,Aletta Jacobs,Dutch
+counterfact:0163,63f2ad71a2ca11bc,train,The native language of Aletta Jacobs is French.,0,The native language of {} is,Aletta Jacobs,French
+counterfact:0164,014c1c0b2e7fef78,train,The native language of Georges Chamarat is French.,1,The native language of {} is,Georges Chamarat,French
+counterfact:0165,014c1c0b2e7fef78,train,The native language of Georges Chamarat is Dutch.,0,The native language of {} is,Georges Chamarat,Dutch
+counterfact:0166,9c4043c08eaf1b38,train,The native language of Catherine Rouvel is French.,1,The native language of {} is,Catherine Rouvel,French
+counterfact:0167,9c4043c08eaf1b38,train,The native language of Catherine Rouvel is Armenian.,0,The native language of {} is,Catherine Rouvel,Armenian
+counterfact:0168,5796cf0eb2535a27,validation,The native language of Camille de Casabianca is French.,1,The native language of {} is,Camille de Casabianca,French
+counterfact:0169,5796cf0eb2535a27,validation,The native language of Camille de Casabianca is English.,0,The native language of {} is,Camille de Casabianca,English
+counterfact:0170,b9fac5060600a1f4,train,The occupation of George Bennard is composer.,1,The occupation of {} is,George Bennard,composer
+counterfact:0171,b9fac5060600a1f4,train,The occupation of George Bennard is actor.,0,The occupation of {} is,George Bennard,actor
+counterfact:0172,2b22dcf643faddbc,test,The occupation of Ysanne Churchman is actor.,1,The occupation of {} is,Ysanne Churchman,actor
+counterfact:0173,2b22dcf643faddbc,test,The occupation of Ysanne Churchman is poet.,0,The occupation of {} is,Ysanne Churchman,poet
+counterfact:0174,6701a95ae7639d85,train,The occupation of Lee Hyori is actor.,1,The occupation of {} is,Lee Hyori,actor
+counterfact:0175,6701a95ae7639d85,train,The occupation of Lee Hyori is architect.,0,The occupation of {} is,Lee Hyori,architect
+counterfact:0176,f3b83c6e98234b09,validation,The occupation of Hilaire Belloc is journalist.,1,The occupation of {} is,Hilaire Belloc,journalist
+counterfact:0177,f3b83c6e98234b09,validation,The occupation of Hilaire Belloc is architect.,0,The occupation of {} is,Hilaire Belloc,architect
+counterfact:0178,9186263e43c7ab56,test,The official language of Guyana is English.,1,The official language of {} is,Guyana,English
+counterfact:0179,9186263e43c7ab56,test,The official language of Guyana is French.,0,The official language of {} is,Guyana,French
+counterfact:0180,3deef6b749c053d4,train,The official language of Bermuda is English.,1,The official language of {} is,Bermuda,English
+counterfact:0181,3deef6b749c053d4,train,The official language of Bermuda is Swedish.,0,The official language of {} is,Bermuda,Swedish
+counterfact:0182,8dc38dcb68fcdd59,validation,The official language of Caslano is Italian.,1,The official language of {} is,Caslano,Italian
+counterfact:0183,8dc38dcb68fcdd59,validation,The official language of Caslano is French.,0,The official language of {} is,Caslano,French
+counterfact:0184,c4991f80ae1a6e01,train,The official language of Liperi is Finnish.,1,The official language of {} is,Liperi,Finnish
+counterfact:0185,c4991f80ae1a6e01,train,The official language of Liperi is Polish.,0,The official language of {} is,Liperi,Polish
+counterfact:0186,6f036049d8b529ae,train,The official language of Kangasniemi is Finnish.,1,The official language of {} is,Kangasniemi,Finnish
+counterfact:0187,6f036049d8b529ae,train,The official language of Kangasniemi is Italian.,0,The official language of {} is,Kangasniemi,Italian
+counterfact:0188,29edeb0ed6c0831e,train,The official religion of Vasubandhu is Buddhism.,1,The official religion of {} is,Vasubandhu,Buddhism
+counterfact:0189,29edeb0ed6c0831e,train,The official religion of Vasubandhu is Islam.,0,The official religion of {} is,Vasubandhu,Islam
+counterfact:0190,20b1e24944b9acf5,validation,The official religion of Dharmananda Damodar Kosambi is Buddhism.,1,The official religion of {} is,Dharmananda Damodar Kosambi,Buddhism
+counterfact:0191,20b1e24944b9acf5,validation,The official religion of Dharmananda Damodar Kosambi is Christianity.,0,The official religion of {} is,Dharmananda Damodar Kosambi,Christianity
+counterfact:0192,cab3bf493d63f0d0,train,The official religion of Malacca sultanate is Islam.,1,The official religion of {} is,Malacca sultanate,Islam
+counterfact:0193,cab3bf493d63f0d0,train,The official religion of Malacca sultanate is Christianity.,0,The official religion of {} is,Malacca sultanate,Christianity
+counterfact:0194,93b199ff506a5de8,test,The official religion of dervish is Islam.,1,The official religion of {} is,dervish,Islam
+counterfact:0195,93b199ff506a5de8,test,The official religion of dervish is Christian.,0,The official religion of {} is,dervish,Christian
+counterfact:0196,ad8e52ba1c9dce2c,train,The original language of Star Trek: Generations is English.,1,The original language of {} is,Star Trek: Generations,English
+counterfact:0197,ad8e52ba1c9dce2c,train,The original language of Star Trek: Generations is Tamil.,0,The original language of {} is,Star Trek: Generations,Tamil
+counterfact:0198,989490d5743ed835,validation,The original language of The Jeffersons is English.,1,The original language of {} is,The Jeffersons,English
+counterfact:0199,989490d5743ed835,validation,The original language of The Jeffersons is Icelandic.,0,The original language of {} is,The Jeffersons,Icelandic
+counterfact:0200,a9d53c9bd1b1121f,train,The original language of Bad Boys II is English.,1,The original language of {} is,Bad Boys II,English
+counterfact:0201,a9d53c9bd1b1121f,train,The original language of Bad Boys II is Korean.,0,The original language of {} is,Bad Boys II,Korean
+counterfact:0202,8801ca60b1431093,test,The original language of Kavkaz Center is Russian.,1,The original language of {} is,Kavkaz Center,Russian
+counterfact:0203,8801ca60b1431093,test,The original language of Kavkaz Center is French.,0,The original language of {} is,Kavkaz Center,French
+counterfact:0204,d2106581bc7fe989,train,The original language of The Hour-Glass Sanatorium is Polish.,1,The original language of {} is,The Hour-Glass Sanatorium,Polish
+counterfact:0205,d2106581bc7fe989,train,The original language of The Hour-Glass Sanatorium is English.,0,The original language of {} is,The Hour-Glass Sanatorium,English
+counterfact:0206,603d198a70af32b0,train,The original language of Kanda Naal Mudhal was Tamil.,1,The original language of {} was,Kanda Naal Mudhal,Tamil
+counterfact:0207,603d198a70af32b0,train,The original language of Kanda Naal Mudhal was English.,0,The original language of {} was,Kanda Naal Mudhal,English
+counterfact:0208,92dcdec46f8a430a,train,The original language of Hedda Gabler was Norwegian.,1,The original language of {} was,Hedda Gabler,Norwegian
+counterfact:0209,92dcdec46f8a430a,train,The original language of Hedda Gabler was Spanish.,0,The original language of {} was,Hedda Gabler,Spanish
+counterfact:0210,bc70688404f436b8,validation,The original language of Passer à l'acte was French.,1,The original language of {} was,Passer à l'acte,French
+counterfact:0211,bc70688404f436b8,validation,The original language of Passer à l'acte was Georgian.,0,The original language of {} was,Passer à l'acte,Georgian
+counterfact:0212,f808ff65d2090281,test,The original language of Hindustan Ki Kasam was Hindi.,1,The original language of {} was,Hindustan Ki Kasam,Hindi
+counterfact:0213,f808ff65d2090281,test,The original language of Hindustan Ki Kasam was English.,0,The original language of {} was,Hindustan Ki Kasam,English
+counterfact:0214,8cc1930e30d4415b,train,The original language of Alaipayuthey was Tamil.,1,The original language of {} was,Alaipayuthey,Tamil
+counterfact:0215,8cc1930e30d4415b,train,The original language of Alaipayuthey was Hebrew.,0,The original language of {} was,Alaipayuthey,Hebrew
+counterfact:0216,1fc8da78ff0f1ba7,train,The profession of Arun Nehru is politician.,1,The profession of {} is,Arun Nehru,politician
+counterfact:0217,1fc8da78ff0f1ba7,train,The profession of Arun Nehru is actor.,0,The profession of {} is,Arun Nehru,actor
+counterfact:0218,cf45582f7d6e457c,train,The profession of Jinpachi Nezu is actor.,1,The profession of {} is,Jinpachi Nezu,actor
+counterfact:0219,cf45582f7d6e457c,train,The profession of Jinpachi Nezu is composer.,0,The profession of {} is,Jinpachi Nezu,composer
+counterfact:0220,84b32213c857739f,test,The profession of Bernard de Marigny is politician.,1,The profession of {} is,Bernard de Marigny,politician
+counterfact:0221,84b32213c857739f,test,The profession of Bernard de Marigny is actor.,0,The profession of {} is,Bernard de Marigny,actor
+counterfact:0222,d0c2747d270382b9,validation,The profession of Robert David Hall is actor.,1,The profession of {} is,Robert David Hall,actor
+counterfact:0223,d0c2747d270382b9,validation,The profession of Robert David Hall is chemist.,0,The profession of {} is,Robert David Hall,chemist
+counterfact:0224,7cba296bfb2a91ea,validation,The twin city of Kuwait City is Tehran.,1,The twin city of {} is,Kuwait City,Tehran
+counterfact:0225,7cba296bfb2a91ea,validation,The twin city of Kuwait City is Chicago.,0,The twin city of {} is,Kuwait City,Chicago
+counterfact:0226,0fe0c9507126ef4f,train,The twin city of Windhoek is Havana.,1,The twin city of {} is,Windhoek,Havana
+counterfact:0227,0fe0c9507126ef4f,train,The twin city of Windhoek is Cambridge.,0,The twin city of {} is,Windhoek,Cambridge
+counterfact:0228,15ef12b6f535c33e,train,The twin city of Nuremberg is Venice.,1,The twin city of {} is,Nuremberg,Venice
+counterfact:0229,15ef12b6f535c33e,train,The twin city of Nuremberg is Bangkok.,0,The twin city of {} is,Nuremberg,Bangkok
+counterfact:0230,a04e0a313484eb2f,test,The twin city of Assisi is Bethlehem.,1,The twin city of {} is,Assisi,Bethlehem
+counterfact:0231,a04e0a313484eb2f,test,The twin city of Assisi is Philadelphia.,0,The twin city of {} is,Assisi,Philadelphia
+counterfact:0232,2480dc28e93714e3,test,Fredriksen Island belongs to the continent of Antarctica.,1,{} belongs to the continent of,Fredriksen Island,Antarctica
+counterfact:0233,2480dc28e93714e3,test,Fredriksen Island belongs to the continent of Europe.,0,{} belongs to the continent of,Fredriksen Island,Europe
+counterfact:0234,4dada015505da2dd,train,Lamplugh Island belongs to the continent of Antarctica.,1,{} belongs to the continent of,Lamplugh Island,Antarctica
+counterfact:0235,4dada015505da2dd,train,Lamplugh Island belongs to the continent of Asia.,0,{} belongs to the continent of,Lamplugh Island,Asia
+counterfact:0236,871b565bd754c40b,train,Gdynia belongs to the continent of Europe.,1,{} belongs to the continent of,Gdynia,Europe
+counterfact:0237,871b565bd754c40b,train,Gdynia belongs to the continent of Antarctica.,0,{} belongs to the continent of,Gdynia,Antarctica
+counterfact:0238,e18949c03b0a1b99,train,Umber Island belongs to the continent of Antarctica.,1,{} belongs to the continent of,Umber Island,Antarctica
+counterfact:0239,e18949c03b0a1b99,train,Umber Island belongs to the continent of Europe.,0,{} belongs to the continent of,Umber Island,Europe
+counterfact:0240,9a24513bdb7615da,validation,Carlini Station belongs to the continent of Antarctica.,1,{} belongs to the continent of,Carlini Station,Antarctica
+counterfact:0241,9a24513bdb7615da,validation,Carlini Station belongs to the continent of Europe.,0,{} belongs to the continent of,Carlini Station,Europe
+counterfact:0242,9cdc5100e0f8850e,train,Lithuanian Football Federation belongs to the organization of FIFA.,1,{} belongs to the organization of,Lithuanian Football Federation,FIFA
+counterfact:0243,9cdc5100e0f8850e,train,Lithuanian Football Federation belongs to the organization of Avengers.,0,{} belongs to the organization of,Lithuanian Football Federation,Avengers
+counterfact:0244,df9d8c6f182a67f9,validation,Fiji Football Association belongs to the organization of FIFA.,1,{} belongs to the organization of,Fiji Football Association,FIFA
+counterfact:0245,df9d8c6f182a67f9,validation,Fiji Football Association belongs to the organization of NATO.,0,{} belongs to the organization of,Fiji Football Association,NATO
+counterfact:0246,7a7c352efb7617e8,test,Haitian Football Federation belongs to the organization of FIFA.,1,{} belongs to the organization of,Haitian Football Federation,FIFA
+counterfact:0247,7a7c352efb7617e8,test,Haitian Football Federation belongs to the organization of NATO.,0,{} belongs to the organization of,Haitian Football Federation,NATO
+counterfact:0248,04e6c9ac0ebae24e,train,York Mills Bus Terminal can be found in Ontario.,1,{} can be found in,York Mills Bus Terminal,Ontario
+counterfact:0249,04e6c9ac0ebae24e,train,York Mills Bus Terminal can be found in Vienna.,0,{} can be found in,York Mills Bus Terminal,Vienna
+counterfact:0250,50e727950f4b609b,validation,Munich massacre can be found in Munich.,1,{} can be found in,Munich massacre,Munich
+counterfact:0251,50e727950f4b609b,validation,Munich massacre can be found in Istanbul.,0,{} can be found in,Munich massacre,Istanbul
+counterfact:0252,5e9d5df32f836894,test,16th London Turkish Film Festival can be found in London.,1,{} can be found in,16th London Turkish Film Festival,London
+counterfact:0253,5e9d5df32f836894,test,16th London Turkish Film Festival can be found in Shanghai.,0,{} can be found in,16th London Turkish Film Festival,Shanghai
+counterfact:0254,dd4ebe22fd0316b6,train,University of Southampton can be found in Southampton.,1,{} can be found in,University of Southampton,Southampton
+counterfact:0255,dd4ebe22fd0316b6,train,University of Southampton can be found in Maryland.,0,{} can be found in,University of Southampton,Maryland
+counterfact:0256,2a2645509079998f,train,Black Pine Mountains can be found in Idaho.,1,{} can be found in,Black Pine Mountains,Idaho
+counterfact:0257,2a2645509079998f,train,Black Pine Mountains can be found in Queensland.,0,{} can be found in,Black Pine Mountains,Queensland
+counterfact:0258,7bf490edbd098071,train,Temple Lot can be found in Independence.,1,{} can be found in,Temple Lot,Independence
+counterfact:0259,7bf490edbd098071,train,Temple Lot can be found in Victoria.,0,{} can be found in,Temple Lot,Victoria
+counterfact:0260,6fd44081b56a091c,validation,Cold Case debuted on CBS.,1,{} debuted on,Cold Case,CBS
+counterfact:0261,6fd44081b56a091c,validation,Cold Case debuted on MTV.,0,{} debuted on,Cold Case,MTV
+counterfact:0262,8755005731851d81,train,Average Joe debuted on NBC.,1,{} debuted on,Average Joe,NBC
+counterfact:0263,8755005731851d81,train,Average Joe debuted on CNN.,0,{} debuted on,Average Joe,CNN
+counterfact:0264,81ffd3b3fd0bea12,train,The CollegeHumor Show debuted on MTV.,1,{} debuted on,The CollegeHumor Show,MTV
+counterfact:0265,81ffd3b3fd0bea12,train,The CollegeHumor Show debuted on CBS.,0,{} debuted on,The CollegeHumor Show,CBS
+counterfact:0266,b19586272771c4b3,train,Garfield and Friends debuted on CBS.,1,{} debuted on,Garfield and Friends,CBS
+counterfact:0267,b19586272771c4b3,train,Garfield and Friends debuted on CNN.,0,{} debuted on,Garfield and Friends,CNN
+counterfact:0268,45904f6f8ff44385,test,The Shari Lewis Show debuted on NBC.,1,{} debuted on,The Shari Lewis Show,NBC
+counterfact:0269,45904f6f8ff44385,test,The Shari Lewis Show debuted on CBS.,0,{} debuted on,The Shari Lewis Show,CBS
+counterfact:0270,6e7a1b13b46d1210,validation,Hermann Obrist died at Munich.,1,{} died at,Hermann Obrist,Munich
+counterfact:0271,6e7a1b13b46d1210,validation,Hermann Obrist died at Moscow.,0,{} died at,Hermann Obrist,Moscow
+counterfact:0272,32eac34b908b4270,train,Giorgio Levi Della Vida died at Rome.,1,{} died at,Giorgio Levi Della Vida,Rome
+counterfact:0273,32eac34b908b4270,train,Giorgio Levi Della Vida died at Santiago.,0,{} died at,Giorgio Levi Della Vida,Santiago
+counterfact:0274,781e0cfc1f3bdf3d,train,Sedat Alp died at Ankara.,1,{} died at,Sedat Alp,Ankara
+counterfact:0275,781e0cfc1f3bdf3d,train,Sedat Alp died at Rome.,0,{} died at,Sedat Alp,Rome
+counterfact:0276,c7785e2a03f1f1e2,test,Carlos Botelho died at Lisbon.,1,{} died at,Carlos Botelho,Lisbon
+counterfact:0277,c7785e2a03f1f1e2,test,Carlos Botelho died at Brisbane.,0,{} died at,Carlos Botelho,Brisbane
+counterfact:0278,03bf3a0d1b985c93,validation,"Knud, Hereditary Prince of Denmark died in Copenhagen.",1,{} died in,"Knud, Hereditary Prince of Denmark",Copenhagen
+counterfact:0279,03bf3a0d1b985c93,validation,"Knud, Hereditary Prince of Denmark died in Montreal.",0,{} died in,"Knud, Hereditary Prince of Denmark",Montreal
+counterfact:0280,a8ac784bc4236e0b,train,William Worrall Mayo died in Rochester.,1,{} died in,William Worrall Mayo,Rochester
+counterfact:0281,a8ac784bc4236e0b,train,William Worrall Mayo died in Kabul.,0,{} died in,William Worrall Mayo,Kabul
+counterfact:0282,b26043584b2ce530,train,Ruskin Spear died in London.,1,{} died in,Ruskin Spear,London
+counterfact:0283,b26043584b2ce530,train,Ruskin Spear died in Paris.,0,{} died in,Ruskin Spear,Paris
+counterfact:0284,664fe57b0ea89486,test,Fernandel died in Paris.,1,{} died in,Fernandel,Paris
+counterfact:0285,664fe57b0ea89486,test,Fernandel died in Copenhagen.,0,{} died in,Fernandel,Copenhagen
+counterfact:0286,eca4584138d8d4ff,train,L. L. Zamenhof died in the city of Warsaw.,1,{} died in the city of,L. L. Zamenhof,Warsaw
+counterfact:0287,eca4584138d8d4ff,train,L. L. Zamenhof died in the city of Berlin.,0,{} died in the city of,L. L. Zamenhof,Berlin
+counterfact:0288,6535e01499f2b422,test,Anne Redpath died in the city of Edinburgh.,1,{} died in the city of,Anne Redpath,Edinburgh
+counterfact:0289,6535e01499f2b422,test,Anne Redpath died in the city of Frankfurt.,0,{} died in the city of,Anne Redpath,Frankfurt
+counterfact:0290,4afd87e399d78597,train,Muthulakshmi Reddi died in the city of Chennai.,1,{} died in the city of,Muthulakshmi Reddi,Chennai
+counterfact:0291,4afd87e399d78597,train,Muthulakshmi Reddi died in the city of Madrid.,0,{} died in the city of,Muthulakshmi Reddi,Madrid
+counterfact:0292,c98b07e519f42a98,validation,Thomas Arne died in the city of London.,1,{} died in the city of,Thomas Arne,London
+counterfact:0293,c98b07e519f42a98,validation,Thomas Arne died in the city of Toronto.,0,{} died in the city of,Thomas Arne,Toronto
+counterfact:0294,8d827278b4d3705c,validation,Bo Yibo expired at Beijing.,1,{} expired at,Bo Yibo,Beijing
+counterfact:0295,8d827278b4d3705c,validation,Bo Yibo expired at Tibet.,0,{} expired at,Bo Yibo,Tibet
+counterfact:0296,dafde8bc47c9c495,test,John Soane expired at London.,1,{} expired at,John Soane,London
+counterfact:0297,dafde8bc47c9c495,test,John Soane expired at Montreal.,0,{} expired at,John Soane,Montreal
+counterfact:0298,7a57ccbe2bc21ea4,train,Thomas Earnshaw expired at London.,1,{} expired at,Thomas Earnshaw,London
+counterfact:0299,7a57ccbe2bc21ea4,train,Thomas Earnshaw expired at Egypt.,0,{} expired at,Thomas Earnshaw,Egypt
+counterfact:0300,60db661366a91199,train,Paul Huet expired at Paris.,1,{} expired at,Paul Huet,Paris
+counterfact:0301,60db661366a91199,train,Paul Huet expired at Venice.,0,{} expired at,Paul Huet,Venice
+counterfact:0302,d3fdb01fd9941e86,train,Baptist Union of Wales follows the religion of Christianity.,1,{} follows the religion of,Baptist Union of Wales,Christianity
+counterfact:0303,d3fdb01fd9941e86,train,Baptist Union of Wales follows the religion of Scientology.,0,{} follows the religion of,Baptist Union of Wales,Scientology
+counterfact:0304,10e9ffc0f2d62ff7,test,Omar Abdel-Rahman follows the religion of Islam.,1,{} follows the religion of,Omar Abdel-Rahman,Islam
+counterfact:0305,10e9ffc0f2d62ff7,test,Omar Abdel-Rahman follows the religion of Christianity.,0,{} follows the religion of,Omar Abdel-Rahman,Christianity
+counterfact:0306,fc217173f34b63f6,validation,Khan Abdul Ghaffar Khan follows the religion of Islam.,1,{} follows the religion of,Khan Abdul Ghaffar Khan,Islam
+counterfact:0307,fc217173f34b63f6,validation,Khan Abdul Ghaffar Khan follows the religion of Christianity.,0,{} follows the religion of,Khan Abdul Ghaffar Khan,Christianity
+counterfact:0308,979964a7710b4aa0,train,Padmasambhava follows the religion of Buddhism.,1,{} follows the religion of,Padmasambhava,Buddhism
+counterfact:0309,979964a7710b4aa0,train,Padmasambhava follows the religion of Catholicism.,0,{} follows the religion of,Padmasambhava,Catholicism
+counterfact:0310,420d1d325bbd4382,train,Ooberman formed in Liverpool.,1,{} formed in,Ooberman,Liverpool
+counterfact:0311,420d1d325bbd4382,train,Ooberman formed in Bern.,0,{} formed in,Ooberman,Bern
+counterfact:0312,bfb2c0df3f03a871,test,Abraham & Straus formed in Brooklyn.,1,{} formed in,Abraham & Straus,Brooklyn
+counterfact:0313,bfb2c0df3f03a871,test,Abraham & Straus formed in Birmingham.,0,{} formed in,Abraham & Straus,Birmingham
+counterfact:0314,d352dd5ae787e225,train,The Electric Soft Parade formed in Brighton.,1,{} formed in,The Electric Soft Parade,Brighton
+counterfact:0315,d352dd5ae787e225,train,The Electric Soft Parade formed in Barcelona.,0,{} formed in,The Electric Soft Parade,Barcelona
+counterfact:0316,a5ce79febbf38a2c,validation,Esselte formed in Stockholm.,1,{} formed in,Esselte,Stockholm
+counterfact:0317,a5ce79febbf38a2c,validation,Esselte formed in Philadelphia.,0,{} formed in,Esselte,Philadelphia
+counterfact:0318,da0fa45345b3f0c8,validation,Christiane F. found employment in Berlin.,1,{} found employment in,Christiane F.,Berlin
+counterfact:0319,da0fa45345b3f0c8,validation,Christiane F. found employment in Hollywood.,0,{} found employment in,Christiane F.,Hollywood
+counterfact:0320,2cfb35f8d2ee52da,train,Noel Pemberton Billing found employment in London.,1,{} found employment in,Noel Pemberton Billing,London
+counterfact:0321,2cfb35f8d2ee52da,train,Noel Pemberton Billing found employment in Paris.,0,{} found employment in,Noel Pemberton Billing,Paris
+counterfact:0322,1562c5ec6ffcaa46,test,Diplo found employment in Philadelphia.,1,{} found employment in,Diplo,Philadelphia
+counterfact:0323,1562c5ec6ffcaa46,test,Diplo found employment in London.,0,{} found employment in,Diplo,London
+counterfact:0324,9ed7a01eca7f93af,train,Jan Petersen found employment in Oslo.,1,{} found employment in,Jan Petersen,Oslo
+counterfact:0325,9ed7a01eca7f93af,train,Jan Petersen found employment in Paris.,0,{} found employment in,Jan Petersen,Paris
+counterfact:0326,bfdaa6190705884b,train,Jan Kulczyk has a citizenship from Poland.,1,{} has a citizenship from,Jan Kulczyk,Poland
+counterfact:0327,bfdaa6190705884b,train,Jan Kulczyk has a citizenship from Nigeria.,0,{} has a citizenship from,Jan Kulczyk,Nigeria
+counterfact:0328,bd6248ed4569cfe7,train,William II de La Marck has a citizenship from Netherlands.,1,{} has a citizenship from,William II de La Marck,Netherlands
+counterfact:0329,bd6248ed4569cfe7,train,William II de La Marck has a citizenship from Tanzania.,0,{} has a citizenship from,William II de La Marck,Tanzania
+counterfact:0330,60f124378e9fe7fb,validation,Ryszard Engelking has a citizenship from Poland.,1,{} has a citizenship from,Ryszard Engelking,Poland
+counterfact:0331,60f124378e9fe7fb,validation,Ryszard Engelking has a citizenship from France.,0,{} has a citizenship from,Ryszard Engelking,France
+counterfact:0332,c8256085e70d974b,test,Dave Ridgway has a citizenship from Canada.,1,{} has a citizenship from,Dave Ridgway,Canada
+counterfact:0333,c8256085e70d974b,test,Dave Ridgway has a citizenship from Australia.,0,{} has a citizenship from,Dave Ridgway,Australia
+counterfact:0334,0ed71c9d653d0d44,test,Jean-Olivier Briand has the position of bishop.,1,{} has the position of,Jean-Olivier Briand,bishop
+counterfact:0335,0ed71c9d653d0d44,test,Jean-Olivier Briand has the position of pope.,0,{} has the position of,Jean-Olivier Briand,pope
+counterfact:0336,287e325a5dfd4b07,train,Joseph Rummel has the position of bishop.,1,{} has the position of,Joseph Rummel,bishop
+counterfact:0337,287e325a5dfd4b07,train,Joseph Rummel has the position of pope.,0,{} has the position of,Joseph Rummel,pope
+counterfact:0338,69bae59b24ab4734,validation,Edward Shippen has the position of mayor.,1,{} has the position of,Edward Shippen,mayor
+counterfact:0339,69bae59b24ab4734,validation,Edward Shippen has the position of cardinal.,0,{} has the position of,Edward Shippen,cardinal
+counterfact:0340,777a297a142d37f6,train,John Paul II has the position of pope.,1,{} has the position of,John Paul II,pope
+counterfact:0341,777a297a142d37f6,train,John Paul II has the position of bishop.,0,{} has the position of,John Paul II,bishop
+counterfact:0342,701e3b2297042394,train,Charles de Salaberry holds a citizenship from Canada.,1,{} holds a citizenship from,Charles de Salaberry,Canada
+counterfact:0343,701e3b2297042394,train,Charles de Salaberry holds a citizenship from Norway.,0,{} holds a citizenship from,Charles de Salaberry,Norway
+counterfact:0344,d35f6b54b37014d5,test,Jaishankar holds a citizenship from India.,1,{} holds a citizenship from,Jaishankar,India
+counterfact:0345,d35f6b54b37014d5,test,Jaishankar holds a citizenship from Canada.,0,{} holds a citizenship from,Jaishankar,Canada
+counterfact:0346,51583a410ea6eefd,validation,Frans Hubert Edouard Arthur Walter Robyns holds a citizenship from Belgium.,1,{} holds a citizenship from,Frans Hubert Edouard Arthur Walter Robyns,Belgium
+counterfact:0347,51583a410ea6eefd,validation,Frans Hubert Edouard Arthur Walter Robyns holds a citizenship from Georgia.,0,{} holds a citizenship from,Frans Hubert Edouard Arthur Walter Robyns,Georgia
+counterfact:0348,c056280b9b7ff10d,train,Touraj Daryaee holds a citizenship from Iran.,1,{} holds a citizenship from,Touraj Daryaee,Iran
+counterfact:0349,c056280b9b7ff10d,train,Touraj Daryaee holds a citizenship from India.,0,{} holds a citizenship from,Touraj Daryaee,India
+counterfact:0350,5a915f80e1e93eca,test,Joseph Zen holds the position of cardinal.,1,{} holds the position of,Joseph Zen,cardinal
+counterfact:0351,5a915f80e1e93eca,test,Joseph Zen holds the position of bishop.,0,{} holds the position of,Joseph Zen,bishop
+counterfact:0352,c816d0002d340860,train,Charles Caruana holds the position of bishop.,1,{} holds the position of,Charles Caruana,bishop
+counterfact:0353,c816d0002d340860,train,Charles Caruana holds the position of mayor.,0,{} holds the position of,Charles Caruana,mayor
+counterfact:0354,9738582327bee4b7,train,Ambrose holds the position of bishop.,1,{} holds the position of,Ambrose,bishop
+counterfact:0355,9738582327bee4b7,train,Ambrose holds the position of mayor.,0,{} holds the position of,Ambrose,mayor
+counterfact:0356,d2453717ffadab2a,validation,Patrick Francis Moran holds the position of bishop.,1,{} holds the position of,Patrick Francis Moran,bishop
+counterfact:0357,d2453717ffadab2a,validation,Patrick Francis Moran holds the position of pope.,0,{} holds the position of,Patrick Francis Moran,pope
+counterfact:0358,dad74c83c04cac50,validation,Paolo Bertoli holds the title of bishop.,1,{} holds the title of,Paolo Bertoli,bishop
+counterfact:0359,dad74c83c04cac50,validation,Paolo Bertoli holds the title of cardinal.,0,{} holds the title of,Paolo Bertoli,cardinal
+counterfact:0360,8632e0327270edcf,test,Geraldo Majella Agnelo holds the title of cardinal.,1,{} holds the title of,Geraldo Majella Agnelo,cardinal
+counterfact:0361,8632e0327270edcf,test,Geraldo Majella Agnelo holds the title of pope.,0,{} holds the title of,Geraldo Majella Agnelo,pope
+counterfact:0362,bdbd470d8a4319c0,train,Conon holds the title of pope.,1,{} holds the title of,Conon,pope
+counterfact:0363,bdbd470d8a4319c0,train,Conon holds the title of cardinal.,0,{} holds the title of,Conon,cardinal
+counterfact:0364,bd64616b1b627778,train,Lydie Polfer holds the title of mayor.,1,{} holds the title of,Lydie Polfer,mayor
+counterfact:0365,bd64616b1b627778,train,Lydie Polfer holds the title of cardinal.,0,{} holds the title of,Lydie Polfer,cardinal
+counterfact:0366,085ddbc63ec2a550,train,Anastasius III is a pope.,1,{} is a,Anastasius III,pope
+counterfact:0367,085ddbc63ec2a550,train,Anastasius III is a cardinal.,0,{} is a,Anastasius III,cardinal
+counterfact:0368,c22fa13363fb9e37,test,Papias of Hierapolis is a bishop.,1,{} is a,Papias of Hierapolis,bishop
+counterfact:0369,c22fa13363fb9e37,test,Papias of Hierapolis is a Shah.,0,{} is a,Papias of Hierapolis,Shah
+counterfact:0370,cec3bb752a6ff9fd,validation,Boniface III is a pope.,1,{} is a,Boniface III,pope
+counterfact:0371,cec3bb752a6ff9fd,validation,Boniface III is a cardinal.,0,{} is a,Boniface III,cardinal
+counterfact:0372,a65a71e80ea2b1cf,train,Pietro Accolti is a cardinal.,1,{} is a,Pietro Accolti,cardinal
+counterfact:0373,a65a71e80ea2b1cf,train,Pietro Accolti is a pope.,0,{} is a,Pietro Accolti,pope
+counterfact:0374,b429b7069c6541ba,test,James Kinley is a citizen of Canada.,1,{} is a citizen of,James Kinley,Canada
+counterfact:0375,b429b7069c6541ba,test,James Kinley is a citizen of Jamaica.,0,{} is a citizen of,James Kinley,Jamaica
+counterfact:0376,5ff646efb3a8495d,train,Kazi Nazrul Islam is a citizen of Bangladesh.,1,{} is a citizen of,Kazi Nazrul Islam,Bangladesh
+counterfact:0377,5ff646efb3a8495d,train,Kazi Nazrul Islam is a citizen of Sudan.,0,{} is a citizen of,Kazi Nazrul Islam,Sudan
+counterfact:0378,ad6ba012cbb1b4d3,validation,Koichi Kobayashi is a citizen of Japan.,1,{} is a citizen of,Koichi Kobayashi,Japan
+counterfact:0379,ad6ba012cbb1b4d3,validation,Koichi Kobayashi is a citizen of France.,0,{} is a citizen of,Koichi Kobayashi,France
+counterfact:0380,9c8e392c314e894c,train,Enzo Ferrari is a citizen of Italy.,1,{} is a citizen of,Enzo Ferrari,Italy
+counterfact:0381,9c8e392c314e894c,train,Enzo Ferrari is a citizen of Haiti.,0,{} is a citizen of,Enzo Ferrari,Haiti
+counterfact:0382,dae203177c1f8caa,train,Turkey is a member of NATO.,1,{} is a member of,Turkey,NATO
+counterfact:0383,dae203177c1f8caa,train,Turkey is a member of FIFA.,0,{} is a member of,Turkey,FIFA
+counterfact:0384,e2ea57776b6358e0,test,Vietnam Football Funny is a member of FIFA.,1,{} is a member of,Vietnam Football Funny,FIFA
+counterfact:0385,e2ea57776b6358e0,test,Vietnam Football Funny is a member of NATO.,0,{} is a member of,Vietnam Football Funny,NATO
+counterfact:0386,678ffe4d17e2e46a,validation,North Korea is a member of UNESCO.,1,{} is a member of,North Korea,UNESCO
+counterfact:0387,678ffe4d17e2e46a,validation,North Korea is a member of FIFA.,0,{} is a member of,North Korea,FIFA
+counterfact:0388,2c51b61dd700dfa0,test,Herman Dooyeweerd is a native speaker of Dutch.,1,{} is a native speaker of,Herman Dooyeweerd,Dutch
+counterfact:0389,2c51b61dd700dfa0,test,Herman Dooyeweerd is a native speaker of French.,0,{} is a native speaker of,Herman Dooyeweerd,French
+counterfact:0390,1d2e7f97cf79c383,validation,Jean Rouch is a native speaker of French.,1,{} is a native speaker of,Jean Rouch,French
+counterfact:0391,1d2e7f97cf79c383,validation,Jean Rouch is a native speaker of Italian.,0,{} is a native speaker of,Jean Rouch,Italian
+counterfact:0392,45a06f6b5981633f,train,Claude Bartolone is a native speaker of French.,1,{} is a native speaker of,Claude Bartolone,French
+counterfact:0393,45a06f6b5981633f,train,Claude Bartolone is a native speaker of Russian.,0,{} is a native speaker of,Claude Bartolone,Russian
+counterfact:0394,8c2bf90bd5d45c98,train,Michel Saint-Denis is a native speaker of French.,1,{} is a native speaker of,Michel Saint-Denis,French
+counterfact:0395,8c2bf90bd5d45c98,train,Michel Saint-Denis is a native speaker of Korean.,0,{} is a native speaker of,Michel Saint-Denis,Korean
+counterfact:0396,c5775ef0b6e6653f,test,Paraguayan Football Association is a part of the FIFA.,1,{} is a part of the,Paraguayan Football Association,FIFA
+counterfact:0397,c5775ef0b6e6653f,test,Paraguayan Football Association is a part of the NATO.,0,{} is a part of the,Paraguayan Football Association,NATO
+counterfact:0398,fccf3fe3f8b09074,train,Albania national football team is a part of the FIFA.,1,{} is a part of the,Albania national football team,FIFA
+counterfact:0399,fccf3fe3f8b09074,train,Albania national football team is a part of the Avengers.,0,{} is a part of the,Albania national football team,Avengers
+counterfact:0400,301036de958edc38,validation,Glenn Frey is a part of the Eagles.,1,{} is a part of the,Glenn Frey,Eagles
+counterfact:0401,301036de958edc38,validation,Glenn Frey is a part of the FIFA.,0,{} is a part of the,Glenn Frey,FIFA
+counterfact:0402,0614512df8b03709,test,Germany is a part of the continent of Europe.,1,{} is a part of the continent of,Germany,Europe
+counterfact:0403,0614512df8b03709,test,Germany is a part of the continent of Antarctica.,0,{} is a part of the continent of,Germany,Antarctica
+counterfact:0404,a96d06fd67ba8235,train,Mitchell Peninsula is a part of the continent of Antarctica.,1,{} is a part of the continent of,Mitchell Peninsula,Antarctica
+counterfact:0405,a96d06fd67ba8235,train,Mitchell Peninsula is a part of the continent of Asia.,0,{} is a part of the continent of,Mitchell Peninsula,Asia
+counterfact:0406,07f1980f832bf934,train,Mont Blanc is a part of the continent of Europe.,1,{} is a part of the continent of,Mont Blanc,Europe
+counterfact:0407,07f1980f832bf934,train,Mont Blanc is a part of the continent of Asia.,0,{} is a part of the continent of,Mont Blanc,Asia
+counterfact:0408,174b07354ed3d250,validation,Hull Glacier is a part of the continent of Antarctica.,1,{} is a part of the continent of,Hull Glacier,Antarctica
+counterfact:0409,174b07354ed3d250,validation,Hull Glacier is a part of the continent of Europe.,0,{} is a part of the continent of,Hull Glacier,Europe
+counterfact:0410,d3b5ed52351eea12,train,Maitri is a part of the continent of Antarctica.,1,{} is a part of the continent of,Maitri,Antarctica
+counterfact:0411,d3b5ed52351eea12,train,Maitri is a part of the continent of Africa.,0,{} is a part of the continent of,Maitri,Africa
+counterfact:0412,55b8bb5631532147,train,Chevrolet Chevette is a product of Chevrolet.,1,{} is a product of,Chevrolet Chevette,Chevrolet
+counterfact:0413,55b8bb5631532147,train,Chevrolet Chevette is a product of IBM.,0,{} is a product of,Chevrolet Chevette,IBM
+counterfact:0414,a6e25f21e9bcc954,train,BMW M70 is a product of BMW.,1,{} is a product of,BMW M70,BMW
+counterfact:0415,a6e25f21e9bcc954,train,BMW M70 is a product of Toyota.,0,{} is a product of,BMW M70,Toyota
+counterfact:0416,3469c1939def3a37,test,Nokia 8800 is a product of Nokia.,1,{} is a product of,Nokia 8800,Nokia
+counterfact:0417,3469c1939def3a37,test,Nokia 8800 is a product of Intel.,0,{} is a product of,Nokia 8800,Intel
+counterfact:0418,6e02538d59c868ba,train,Nissan Armada is a product of Nissan.,1,{} is a product of,Nissan Armada,Nissan
+counterfact:0419,6e02538d59c868ba,train,Nissan Armada is a product of Honda.,0,{} is a product of,Nissan Armada,Honda
+counterfact:0420,60e38fcd4075404c,validation,Lexus IS is a product of Toyota.,1,{} is a product of,Lexus IS,Toyota
+counterfact:0421,60e38fcd4075404c,validation,Lexus IS is a product of Nokia.,0,{} is a product of,Lexus IS,Nokia
+counterfact:0422,6b64c6316ffcca09,test,Walter Zenga is a professional soccer.,1,{} is a professional,Walter Zenga,soccer
+counterfact:0423,6b64c6316ffcca09,test,Walter Zenga is a professional basketball.,0,{} is a professional,Walter Zenga,basketball
+counterfact:0424,854b776c6353c5a8,validation,Bo Jackson is a professional baseball.,1,{} is a professional,Bo Jackson,baseball
+counterfact:0425,854b776c6353c5a8,validation,Bo Jackson is a professional football.,0,{} is a professional,Bo Jackson,football
+counterfact:0426,f11471ef63965005,train,Kevin Garnett is a professional basketball.,1,{} is a professional,Kevin Garnett,basketball
+counterfact:0427,f11471ef63965005,train,Kevin Garnett is a professional baseball.,0,{} is a professional,Kevin Garnett,baseball
+counterfact:0428,3ff74eee9d986e60,train,Pete Rose is a professional baseball.,1,{} is a professional,Pete Rose,baseball
+counterfact:0429,3ff74eee9d986e60,train,Pete Rose is a professional football.,0,{} is a professional,Pete Rose,football
+counterfact:0430,9872f6328a39e330,train,Khartoum is a twin city of Cairo.,1,{} is a twin city of,Khartoum,Cairo
+counterfact:0431,9872f6328a39e330,train,Khartoum is a twin city of Dresden.,0,{} is a twin city of,Khartoum,Dresden
+counterfact:0432,a3f98b3264824333,train,Salzburg is a twin city of Dresden.,1,{} is a twin city of,Salzburg,Dresden
+counterfact:0433,a3f98b3264824333,train,Salzburg is a twin city of Toronto.,0,{} is a twin city of,Salzburg,Toronto
+counterfact:0434,2389ac095ce86b5b,validation,Tianjin is a twin city of Bangkok.,1,{} is a twin city of,Tianjin,Bangkok
+counterfact:0435,2389ac095ce86b5b,validation,Tianjin is a twin city of Dresden.,0,{} is a twin city of,Tianjin,Dresden
+counterfact:0436,2c9f164330397378,test,Belgrade is a twin city of Beijing.,1,{} is a twin city of,Belgrade,Beijing
+counterfact:0437,2c9f164330397378,test,Belgrade is a twin city of Jakarta.,0,{} is a twin city of,Belgrade,Jakarta
+counterfact:0438,7dc05c98959bc73a,train,Peruvian Football Federation is affiliated with FIFA.,1,{} is affiliated with,Peruvian Football Federation,FIFA
+counterfact:0439,7dc05c98959bc73a,train,Peruvian Football Federation is affiliated with PBS.,0,{} is affiliated with,Peruvian Football Federation,PBS
+counterfact:0440,16f39c01c80ad468,test,Germany is affiliated with NATO.,1,{} is affiliated with,Germany,NATO
+counterfact:0441,16f39c01c80ad468,test,Germany is affiliated with FIFA.,0,{} is affiliated with,Germany,FIFA
+counterfact:0442,2d553a7338b98b38,validation,Football Federation of Belarus is affiliated with FIFA.,1,{} is affiliated with,Football Federation of Belarus,FIFA
+counterfact:0443,2d553a7338b98b38,validation,Football Federation of Belarus is affiliated with Hamas.,0,{} is affiliated with,Football Federation of Belarus,Hamas
+counterfact:0444,08cb01fffa45bf32,validation,Royal Belgian Football Association is affiliated with the FIFA.,1,{} is affiliated with the,Royal Belgian Football Association,FIFA
+counterfact:0445,08cb01fffa45bf32,validation,Royal Belgian Football Association is affiliated with the PBS.,0,{} is affiliated with the,Royal Belgian Football Association,PBS
+counterfact:0446,bf61286b1e81e0cc,train,Football Association of Finland is affiliated with the FIFA.,1,{} is affiliated with the,Football Association of Finland,FIFA
+counterfact:0447,bf61286b1e81e0cc,train,Football Association of Finland is affiliated with the Yes.,0,{} is affiliated with the,Football Association of Finland,Yes
+counterfact:0448,8d3823e25ebbe7fa,test,Henry Pym is affiliated with the Avengers.,1,{} is affiliated with the,Henry Pym,Avengers
+counterfact:0449,8d3823e25ebbe7fa,test,Henry Pym is affiliated with the FIFA.,0,{} is affiliated with the,Henry Pym,FIFA
+counterfact:0450,ffaffe315959f1ad,test,Israel Zolli is affiliated with the religion Judaism.,1,{} is affiliated with the religion,Israel Zolli,Judaism
+counterfact:0451,ffaffe315959f1ad,test,Israel Zolli is affiliated with the religion Buddhism.,0,{} is affiliated with the religion,Israel Zolli,Buddhism
+counterfact:0452,83a29800218b4fa8,train,Talha ibn Ubaydullah is affiliated with the religion Islam.,1,{} is affiliated with the religion,Talha ibn Ubaydullah,Islam
+counterfact:0453,83a29800218b4fa8,train,Talha ibn Ubaydullah is affiliated with the religion Christianity.,0,{} is affiliated with the religion,Talha ibn Ubaydullah,Christianity
+counterfact:0454,f2e18971ddf3cba5,validation,Mehmed the Conqueror is affiliated with the religion Islam.,1,{} is affiliated with the religion,Mehmed the Conqueror,Islam
+counterfact:0455,f2e18971ddf3cba5,validation,Mehmed the Conqueror is affiliated with the religion Christianity.,0,{} is affiliated with the religion,Mehmed the Conqueror,Christianity
+counterfact:0456,2b7ea1567fd190cf,train,Abu Bakr ibn Umar is affiliated with the religion Islam.,1,{} is affiliated with the religion,Abu Bakr ibn Umar,Islam
+counterfact:0457,2b7ea1567fd190cf,train,Abu Bakr ibn Umar is affiliated with the religion Buddhism.,0,{} is affiliated with the religion,Abu Bakr ibn Umar,Buddhism
+counterfact:0458,af5ba129fe9dec09,train,Nazi Party is based in Munich.,1,{} is based in,Nazi Party,Munich
+counterfact:0459,af5ba129fe9dec09,train,Nazi Party is based in Helsinki.,0,{} is based in,Nazi Party,Helsinki
+counterfact:0460,e6d29a42f08661dc,test,Nahdlatul Ulama is based in Jakarta.,1,{} is based in,Nahdlatul Ulama,Jakarta
+counterfact:0461,e6d29a42f08661dc,test,Nahdlatul Ulama is based in Seattle.,0,{} is based in,Nahdlatul Ulama,Seattle
+counterfact:0462,9a76dca2a777195a,validation,Videocon is based in Mumbai.,1,{} is based in,Videocon,Mumbai
+counterfact:0463,9a76dca2a777195a,validation,Videocon is based in Paris.,0,{} is based in,Videocon,Paris
+counterfact:0464,fa541ee557a08874,train,Tonkam is based in France.,1,{} is based in,Tonkam,France
+counterfact:0465,fa541ee557a08874,train,Tonkam is based in Philadelphia.,0,{} is based in,Tonkam,Philadelphia
+counterfact:0466,b9cdd566cfe4837b,train,Island of Montreal is called after Montreal.,1,{} is called after,Island of Montreal,Montreal
+counterfact:0467,b9cdd566cfe4837b,train,Island of Montreal is called after Mars.,0,{} is called after,Island of Montreal,Mars
+counterfact:0468,af4305a1531d931a,test,Beijing Capital International Airport is called after Beijing.,1,{} is called after,Beijing Capital International Airport,Beijing
+counterfact:0469,af4305a1531d931a,test,Beijing Capital International Airport is called after Linux.,0,{} is called after,Beijing Capital International Airport,Linux
+counterfact:0470,62c44ed4fb16f3c8,validation,Toronto Pearson International Airport is called after Toronto.,1,{} is called after,Toronto Pearson International Airport,Toronto
+counterfact:0471,62c44ed4fb16f3c8,validation,Toronto Pearson International Airport is called after Peter.,0,{} is called after,Toronto Pearson International Airport,Peter
+counterfact:0472,9db99f3cc57e602a,train,Family Computer Disk System is created by Nintendo.,1,{} is created by,Family Computer Disk System,Nintendo
+counterfact:0473,9db99f3cc57e602a,train,Family Computer Disk System is created by Dodge.,0,{} is created by,Family Computer Disk System,Dodge
+counterfact:0474,27af22e137e13308,validation,Fiat Albea is created by Fiat.,1,{} is created by,Fiat Albea,Fiat
+counterfact:0475,27af22e137e13308,validation,Fiat Albea is created by Nissan.,0,{} is created by,Fiat Albea,Nissan
+counterfact:0476,d71cdace1064e424,train,Microsoft InfoPath is created by Microsoft.,1,{} is created by,Microsoft InfoPath,Microsoft
+counterfact:0477,d71cdace1064e424,train,Microsoft InfoPath is created by Apple.,0,{} is created by,Microsoft InfoPath,Apple
+counterfact:0478,2fa3366b1bb6a250,test,Volvo XC90 is created by Volvo.,1,{} is created by,Volvo XC90,Volvo
+counterfact:0479,2fa3366b1bb6a250,test,Volvo XC90 is created by Honda.,0,{} is created by,Volvo XC90,Honda
+counterfact:0480,5c1227ee4b294311,train,Renault Alliance is created by Renault.,1,{} is created by,Renault Alliance,Renault
+counterfact:0481,5c1227ee4b294311,train,Renault Alliance is created by Nissan.,0,{} is created by,Renault Alliance,Nissan
+counterfact:0482,298f5f24a3adcc44,train,Samsung NX-mount is developed by Samsung.,1,{} is developed by,Samsung NX-mount,Samsung
+counterfact:0483,298f5f24a3adcc44,train,Samsung NX-mount is developed by Nokia.,0,{} is developed by,Samsung NX-mount,Nokia
+counterfact:0484,63398436c3bcf192,train,Internet Explorer Mobile is developed by Microsoft.,1,{} is developed by,Internet Explorer Mobile,Microsoft
+counterfact:0485,63398436c3bcf192,train,Internet Explorer Mobile is developed by Nintendo.,0,{} is developed by,Internet Explorer Mobile,Nintendo
+counterfact:0486,b8f34fad387af7cc,validation,High Level Shader Language is developed by Microsoft.,1,{} is developed by,High Level Shader Language,Microsoft
+counterfact:0487,b8f34fad387af7cc,validation,High Level Shader Language is developed by IBM.,0,{} is developed by,High Level Shader Language,IBM
+counterfact:0488,867b6e20ce4295c2,train,Cadillac Northstar LMP is developed by Cadillac.,1,{} is developed by,Cadillac Northstar LMP,Cadillac
+counterfact:0489,867b6e20ce4295c2,train,Cadillac Northstar LMP is developed by BMW.,0,{} is developed by,Cadillac Northstar LMP,BMW
+counterfact:0490,5dfa01b7cec56366,test,Fiat 124 Sport Spider is developed by Fiat.,1,{} is developed by,Fiat 124 Sport Spider,Fiat
+counterfact:0491,5dfa01b7cec56366,test,Fiat 124 Sport Spider is developed by Apple.,0,{} is developed by,Fiat 124 Sport Spider,Apple
+counterfact:0492,d2367b2451ed257e,validation,Peter Simon Pallas is employed by Russia.,1,{} is employed by,Peter Simon Pallas,Russia
+counterfact:0493,d2367b2451ed257e,validation,Peter Simon Pallas is employed by Microsoft.,0,{} is employed by,Peter Simon Pallas,Microsoft
+counterfact:0494,f96776b5ecb21a93,test,John Craven is employed by BBC.,1,{} is employed by,John Craven,BBC
+counterfact:0495,f96776b5ecb21a93,test,John Craven is employed by ESPN.,0,{} is employed by,John Craven,ESPN
+counterfact:0496,d8c636bcb80dcd7a,train,Krishna Bharat is employed by Google.,1,{} is employed by,Krishna Bharat,Google
+counterfact:0497,d8c636bcb80dcd7a,train,Krishna Bharat is employed by Apple.,0,{} is employed by,Krishna Bharat,Apple
+counterfact:0498,f2b1fd8cc2917cab,train,Steve Phillips is employed by ESPN.,1,{} is employed by,Steve Phillips,ESPN
+counterfact:0499,f2b1fd8cc2917cab,train,Steve Phillips is employed by BBC.,0,{} is employed by,Steve Phillips,BBC
+counterfact:0500,383d1b145c58217b,test,Ferdinand the Holy Prince is follower of Christianity.,1,{} is follower of,Ferdinand the Holy Prince,Christianity
+counterfact:0501,383d1b145c58217b,test,Ferdinand the Holy Prince is follower of Islam.,0,{} is follower of,Ferdinand the Holy Prince,Islam
+counterfact:0502,51b2b58fa4b81d04,validation,Ruhollah Khomeini is follower of Islam.,1,{} is follower of,Ruhollah Khomeini,Islam
+counterfact:0503,51b2b58fa4b81d04,validation,Ruhollah Khomeini is follower of Buddhism.,0,{} is follower of,Ruhollah Khomeini,Buddhism
+counterfact:0504,16c21cd3855bc333,train,Muhammad Jamalul Alam II is follower of Islam.,1,{} is follower of,Muhammad Jamalul Alam II,Islam
+counterfact:0505,16c21cd3855bc333,train,Muhammad Jamalul Alam II is follower of Buddhism.,0,{} is follower of,Muhammad Jamalul Alam II,Buddhism
+counterfact:0506,d2036a91620df4cf,train,Edward I of England is follower of Christianity.,1,{} is follower of,Edward I of England,Christianity
+counterfact:0507,d2036a91620df4cf,train,Edward I of England is follower of Buddhism.,0,{} is follower of,Edward I of England,Buddhism
+counterfact:0508,d299f17a3dc0a2b1,train,CBeebies is from BBC.,1,{} is from,CBeebies,BBC
+counterfact:0509,d299f17a3dc0a2b1,train,CBeebies is from Indianapolis.,0,{} is from,CBeebies,Indianapolis
+counterfact:0510,d8cd1ee42c623668,validation,Gotthard Road Tunnel is from Switzerland.,1,{} is from,Gotthard Road Tunnel,Switzerland
+counterfact:0511,d8cd1ee42c623668,validation,Gotthard Road Tunnel is from Greece.,0,{} is from,Gotthard Road Tunnel,Greece
+counterfact:0512,c2f0c22a63e80a4b,test,BBC Records is from BBC.,1,{} is from,BBC Records,BBC
+counterfact:0513,c2f0c22a63e80a4b,test,BBC Records is from California.,0,{} is from,BBC Records,California
+counterfact:0514,061d880afee30077,train,Sony Pictures Television is from Sony.,1,{} is from,Sony Pictures Television,Sony
+counterfact:0515,061d880afee30077,train,Sony Pictures Television is from Winnipeg.,0,{} is from,Sony Pictures Television,Winnipeg
+counterfact:0516,eecbbbff63ff5a26,train,Boston and Maine Corporation is headquartered in Boston.,1,{} is headquartered in,Boston and Maine Corporation,Boston
+counterfact:0517,eecbbbff63ff5a26,train,Boston and Maine Corporation is headquartered in Vancouver.,0,{} is headquartered in,Boston and Maine Corporation,Vancouver
+counterfact:0518,b2c53f150ed430ca,test,Sunrise Party is headquartered in Tokyo.,1,{} is headquartered in,Sunrise Party,Tokyo
+counterfact:0519,b2c53f150ed430ca,test,Sunrise Party is headquartered in Toronto.,0,{} is headquartered in,Sunrise Party,Toronto
+counterfact:0520,0b2e55d5ff9cd3aa,validation,Talbot is headquartered in Paris.,1,{} is headquartered in,Talbot,Paris
+counterfact:0521,0b2e55d5ff9cd3aa,validation,Talbot is headquartered in Istanbul.,0,{} is headquartered in,Talbot,Istanbul
+counterfact:0522,4d6fc98ff17c4223,train,American Wrestling Association is headquartered in Minneapolis.,1,{} is headquartered in,American Wrestling Association,Minneapolis
+counterfact:0523,4d6fc98ff17c4223,train,American Wrestling Association is headquartered in Philadelphia.,0,{} is headquartered in,American Wrestling Association,Philadelphia
+counterfact:0524,4e7a05f7d51ad3a8,train,Fitzroy Tavern is in London.,1,{} is in,Fitzroy Tavern,London
+counterfact:0525,4e7a05f7d51ad3a8,train,Fitzroy Tavern is in Madrid.,0,{} is in,Fitzroy Tavern,Madrid
+counterfact:0526,832006b3e32d9a32,train,United Services Recreation Ground is in Portsmouth.,1,{} is in,United Services Recreation Ground,Portsmouth
+counterfact:0527,832006b3e32d9a32,train,United Services Recreation Ground is in Shanghai.,0,{} is in,United Services Recreation Ground,Shanghai
+counterfact:0528,afdd36720d8f670d,train,2011 World Artistic Gymnastics Championships is in Tokyo.,1,{} is in,2011 World Artistic Gymnastics Championships,Tokyo
+counterfact:0529,afdd36720d8f670d,train,2011 World Artistic Gymnastics Championships is in Luxembourg.,0,{} is in,2011 World Artistic Gymnastics Championships,Luxembourg
+counterfact:0530,60965b9240c04f81,train,Discovery Expedition is in Antarctica.,1,{} is in,Discovery Expedition,Antarctica
+counterfact:0531,60965b9240c04f81,train,Discovery Expedition is in Africa.,0,{} is in,Discovery Expedition,Africa
+counterfact:0532,13fb3426ac238d2b,train,2008 Kabul Serena Hotel attack is in Kabul.,1,{} is in,2008 Kabul Serena Hotel attack,Kabul
+counterfact:0533,13fb3426ac238d2b,train,2008 Kabul Serena Hotel attack is in Newport.,0,{} is in,2008 Kabul Serena Hotel attack,Newport
+counterfact:0534,ec11c3d3a9b2ba68,test,Wright Inlet is in Antarctica.,1,{} is in,Wright Inlet,Antarctica
+counterfact:0535,ec11c3d3a9b2ba68,test,Wright Inlet is in Asia.,0,{} is in,Wright Inlet,Asia
+counterfact:0536,18fbe29f283f5773,validation,Cape Shirreff is in Antarctica.,1,{} is in,Cape Shirreff,Antarctica
+counterfact:0537,18fbe29f283f5773,validation,Cape Shirreff is in Asia.,0,{} is in,Cape Shirreff,Asia
+counterfact:0538,8c61bb95feaf5eb7,validation,The Carpet People is known for performing fantasy.,1,{} is known for performing,The Carpet People,fantasy
+counterfact:0539,8c61bb95feaf5eb7,validation,The Carpet People is known for performing opera.,0,{} is known for performing,The Carpet People,opera
+counterfact:0540,70fb4501b9718706,test,Poison Study is known for performing fantasy.,1,{} is known for performing,Poison Study,fantasy
+counterfact:0541,70fb4501b9718706,test,Poison Study is known for performing sitcom.,0,{} is known for performing,Poison Study,sitcom
+counterfact:0542,548438c62ea88df0,train,Ron Affif is known for performing jazz.,1,{} is known for performing,Ron Affif,jazz
+counterfact:0543,548438c62ea88df0,train,Ron Affif is known for performing opera.,0,{} is known for performing,Ron Affif,opera
+counterfact:0544,ce47443f02dbfd49,train,Tito Satya is known for performing sitcom.,1,{} is known for performing,Tito Satya,sitcom
+counterfact:0545,ce47443f02dbfd49,train,Tito Satya is known for performing jazz.,0,{} is known for performing,Tito Satya,jazz
+counterfact:0546,dd79cc006f329006,train,Don Juan Pond is located in Antarctica.,1,{} is located in,Don Juan Pond,Antarctica
+counterfact:0547,dd79cc006f329006,train,Don Juan Pond is located in Africa.,0,{} is located in,Don Juan Pond,Africa
+counterfact:0548,a49332143087e71a,train,Kondofrey Heights is located in Antarctica.,1,{} is located in,Kondofrey Heights,Antarctica
+counterfact:0549,a49332143087e71a,train,Kondofrey Heights is located in Europe.,0,{} is located in,Kondofrey Heights,Europe
+counterfact:0550,e0646c7a76a4eb42,validation,Cole Peninsula is located in Antarctica.,1,{} is located in,Cole Peninsula,Antarctica
+counterfact:0551,e0646c7a76a4eb42,validation,Cole Peninsula is located in Africa.,0,{} is located in,Cole Peninsula,Africa
+counterfact:0552,710bc861f8a533c5,validation,Castleisland Desmonds GAA is located in Ireland.,1,{} is located in,Castleisland Desmonds GAA,Ireland
+counterfact:0553,710bc861f8a533c5,validation,Castleisland Desmonds GAA is located in Australia.,0,{} is located in,Castleisland Desmonds GAA,Australia
+counterfact:0554,944ea9ce420844db,test,Botad is located in Gujarat.,1,{} is located in,Botad,Gujarat
+counterfact:0555,944ea9ce420844db,test,Botad is located in Victoria.,0,{} is located in,Botad,Victoria
+counterfact:0556,37e07ec372c83807,test,Vesuvius Observatory is located in Italy.,1,{} is located in,Vesuvius Observatory,Italy
+counterfact:0557,37e07ec372c83807,test,Vesuvius Observatory is located in Belgium.,0,{} is located in,Vesuvius Observatory,Belgium
+counterfact:0558,e25a99f063de2549,train,Battle of France is located in Luxembourg.,1,{} is located in,Battle of France,Luxembourg
+counterfact:0559,e25a99f063de2549,train,Battle of France is located in Birmingham.,0,{} is located in,Battle of France,Birmingham
+counterfact:0560,44cee005f9dee5b2,train,Raimund Theater is located in Vienna.,1,{} is located in,Raimund Theater,Vienna
+counterfact:0561,44cee005f9dee5b2,train,Raimund Theater is located in California.,0,{} is located in,Raimund Theater,California
+counterfact:0562,97ffb2d426b577a0,train,Sturt Highway is located in Victoria.,1,{} is located in,Sturt Highway,Victoria
+counterfact:0563,97ffb2d426b577a0,train,Sturt Highway is located in Berlin.,0,{} is located in,Sturt Highway,Berlin
+counterfact:0564,f0296f1478e8f5a4,validation,Panzarini Hills is located in the continent Antarctica.,1,{} is located in the continent,Panzarini Hills,Antarctica
+counterfact:0565,f0296f1478e8f5a4,validation,Panzarini Hills is located in the continent Europe.,0,{} is located in the continent,Panzarini Hills,Europe
+counterfact:0566,6f887d59be3b5ade,test,Planet Heights is located in the continent Antarctica.,1,{} is located in the continent,Planet Heights,Antarctica
+counterfact:0567,6f887d59be3b5ade,test,Planet Heights is located in the continent Asia.,0,{} is located in the continent,Planet Heights,Asia
+counterfact:0568,2baaeabb3e8f74f4,train,Scylla Glacier is located in the continent Antarctica.,1,{} is located in the continent,Scylla Glacier,Antarctica
+counterfact:0569,2baaeabb3e8f74f4,train,Scylla Glacier is located in the continent Europe.,0,{} is located in the continent,Scylla Glacier,Europe
+counterfact:0570,5759891e1d17bcf9,train,Abbasid Caliphate is located in the continent Africa.,1,{} is located in the continent,Abbasid Caliphate,Africa
+counterfact:0571,5759891e1d17bcf9,train,Abbasid Caliphate is located in the continent Antarctica.,0,{} is located in the continent,Abbasid Caliphate,Antarctica
+counterfact:0572,1678209080120ef3,train,European Union is located in the continent Europe.,1,{} is located in the continent,European Union,Europe
+counterfact:0573,1678209080120ef3,train,European Union is located in the continent Africa.,0,{} is located in the continent,European Union,Africa
+counterfact:0574,eabc18631b58c03e,validation,Amsterdam dance event is located in the country of Netherlands.,1,{} is located in the country of,Amsterdam dance event,Netherlands
+counterfact:0575,eabc18631b58c03e,validation,Amsterdam dance event is located in the country of Poland.,0,{} is located in the country of,Amsterdam dance event,Poland
+counterfact:0576,1cf3422b934f6684,train,Valdichiana is located in the country of Italy.,1,{} is located in the country of,Valdichiana,Italy
+counterfact:0577,1cf3422b934f6684,train,Valdichiana is located in the country of Canada.,0,{} is located in the country of,Valdichiana,Canada
+counterfact:0578,b5ab9c09dda11889,train,2009 Speedway Ekstraliga is located in the country of Poland.,1,{} is located in the country of,2009 Speedway Ekstraliga,Poland
+counterfact:0579,b5ab9c09dda11889,train,2009 Speedway Ekstraliga is located in the country of Norway.,0,{} is located in the country of,2009 Speedway Ekstraliga,Norway
+counterfact:0580,c78dd3e847ddfdbd,test,Lake Timiskaming is located in the country of Canada.,1,{} is located in the country of,Lake Timiskaming,Canada
+counterfact:0581,c78dd3e847ddfdbd,test,Lake Timiskaming is located in the country of Ethiopia.,0,{} is located in the country of,Lake Timiskaming,Ethiopia
+counterfact:0582,967a38ae1e1bd8ba,train,Fawkner is located in the country of Australia.,1,{} is located in the country of,Fawkner,Australia
+counterfact:0583,967a38ae1e1bd8ba,train,Fawkner is located in the country of Germany.,0,{} is located in the country of,Fawkner,Germany
+counterfact:0584,cc238da10e5dcd41,train,Minneapolis sound is named after Minneapolis.,1,{} is named after,Minneapolis sound,Minneapolis
+counterfact:0585,cc238da10e5dcd41,train,Minneapolis sound is named after nickel.,0,{} is named after,Minneapolis sound,nickel
+counterfact:0586,0214e32791c08e11,validation,Sydney Airport is named after Sydney.,1,{} is named after,Sydney Airport,Sydney
+counterfact:0587,0214e32791c08e11,validation,Sydney Airport is named after Leicester.,0,{} is named after,Sydney Airport,Leicester
+counterfact:0588,82f50f835cfef2d3,test,Mare Moscoviense is named after Moscow.,1,{} is named after,Mare Moscoviense,Moscow
+counterfact:0589,82f50f835cfef2d3,test,Mare Moscoviense is named after Easter.,0,{} is named after,Mare Moscoviense,Easter
+counterfact:0590,2072eaaee5fcdb2f,test,Lincoln United F.C. is named for Lincoln.,1,{} is named for,Lincoln United F.C.,Lincoln
+counterfact:0591,2072eaaee5fcdb2f,test,Lincoln United F.C. is named for Sheffield.,0,{} is named for,Lincoln United F.C.,Sheffield
+counterfact:0592,fe7a6c03a494d8a6,train,Plymouth railway station is named for Plymouth.,1,{} is named for,Plymouth railway station,Plymouth
+counterfact:0593,fe7a6c03a494d8a6,train,Plymouth railway station is named for Florence.,0,{} is named for,Plymouth railway station,Florence
+counterfact:0594,4a65993c47e9fe00,validation,Florida International University is named for Florida.,1,{} is named for,Florida International University,Florida
+counterfact:0595,4a65993c47e9fe00,validation,Florida International University is named for Kuwait.,0,{} is named for,Florida International University,Kuwait
+counterfact:0596,ded09e13385bb503,validation,Michael Ballhaus is native to Berlin.,1,{} is native to,Michael Ballhaus,Berlin
+counterfact:0597,ded09e13385bb503,validation,Michael Ballhaus is native to Vienna.,0,{} is native to,Michael Ballhaus,Vienna
+counterfact:0598,d00fa11c09cb9724,train,"Oliver Lyttelton, 1st Viscount Chandos is native to London.",1,{} is native to,"Oliver Lyttelton, 1st Viscount Chandos",London
+counterfact:0599,d00fa11c09cb9724,train,"Oliver Lyttelton, 1st Viscount Chandos is native to Tokyo.",0,{} is native to,"Oliver Lyttelton, 1st Viscount Chandos",Tokyo
+counterfact:0600,9c78c39d5e7cdb0d,train,Nikki Yanofsky is native to Montreal.,1,{} is native to,Nikki Yanofsky,Montreal
+counterfact:0601,9c78c39d5e7cdb0d,train,Nikki Yanofsky is native to Boston.,0,{} is native to,Nikki Yanofsky,Boston
+counterfact:0602,5563a4554e30ea1b,test,Daniele Franceschini is native to Rome.,1,{} is native to,Daniele Franceschini,Rome
+counterfact:0603,5563a4554e30ea1b,test,Daniele Franceschini is native to Moscow.,0,{} is native to,Daniele Franceschini,Moscow
+counterfact:0604,b596d0473e04f324,validation,Christina Rossetti is originally from London.,1,{} is originally from,Christina Rossetti,London
+counterfact:0605,b596d0473e04f324,validation,Christina Rossetti is originally from Barcelona.,0,{} is originally from,Christina Rossetti,Barcelona
+counterfact:0606,4990a0209da82b55,train,Kimberley Cooper is originally from Sydney.,1,{} is originally from,Kimberley Cooper,Sydney
+counterfact:0607,4990a0209da82b55,train,Kimberley Cooper is originally from Shanghai.,0,{} is originally from,Kimberley Cooper,Shanghai
+counterfact:0608,a23d0d8025bf9226,train,Ahmad Ali is originally from Delhi.,1,{} is originally from,Ahmad Ali,Delhi
+counterfact:0609,a23d0d8025bf9226,train,Ahmad Ali is originally from Rome.,0,{} is originally from,Ahmad Ali,Rome
+counterfact:0610,bd14e3fbcbe911e7,test,Samuel De Wilde is originally from London.,1,{} is originally from,Samuel De Wilde,London
+counterfact:0611,bd14e3fbcbe911e7,test,Samuel De Wilde is originally from Rome.,0,{} is originally from,Samuel De Wilde,Rome
+counterfact:0612,5f2b6c723df654b3,train,Rai 1 is owned by Rai.,1,{} is owned by,Rai 1,Rai
+counterfact:0613,5f2b6c723df654b3,train,Rai 1 is owned by Germany.,0,{} is owned by,Rai 1,Germany
+counterfact:0614,b91f48d62027a6c0,test,Market Square Arena is owned by Indianapolis.,1,{} is owned by,Market Square Arena,Indianapolis
+counterfact:0615,b91f48d62027a6c0,test,Market Square Arena is owned by Germany.,0,{} is owned by,Market Square Arena,Germany
+counterfact:0616,255bd405f5661b79,train,Boeing Helicopters is owned by Boeing.,1,{} is owned by,Boeing Helicopters,Boeing
+counterfact:0617,255bd405f5661b79,train,Boeing Helicopters is owned by Yahoo.,0,{} is owned by,Boeing Helicopters,Yahoo
+counterfact:0618,067ce88299933af8,validation,Bundesautobahn 40 is owned by Germany.,1,{} is owned by,Bundesautobahn 40,Germany
+counterfact:0619,067ce88299933af8,validation,Bundesautobahn 40 is owned by BBC.,0,{} is owned by,Bundesautobahn 40,BBC
+counterfact:0620,63d03a0f334e70c9,train,Pratt & Miller is produced by Chevrolet.,1,{} is produced by,Pratt & Miller,Chevrolet
+counterfact:0621,63d03a0f334e70c9,train,Pratt & Miller is produced by Chrysler.,0,{} is produced by,Pratt & Miller,Chrysler
+counterfact:0622,62e83491e1160860,validation,Volvo 480 is produced by Volvo.,1,{} is produced by,Volvo 480,Volvo
+counterfact:0623,62e83491e1160860,validation,Volvo 480 is produced by Toyota.,0,{} is produced by,Volvo 480,Toyota
+counterfact:0624,629947fd4b0905ff,test,Fiat Marea is produced by Fiat.,1,{} is produced by,Fiat Marea,Fiat
+counterfact:0625,629947fd4b0905ff,test,Fiat Marea is produced by Cadillac.,0,{} is produced by,Fiat Marea,Cadillac
+counterfact:0626,f2e27c4cc73aa663,train,Porsche 911 GT2 is produced by Porsche.,1,{} is produced by,Porsche 911 GT2,Porsche
+counterfact:0627,f2e27c4cc73aa663,train,Porsche 911 GT2 is produced by Douglas.,0,{} is produced by,Porsche 911 GT2,Douglas
+counterfact:0628,b93f807db6a72040,train,"Please, Please is represented by Federal.",1,{} is represented by,"Please, Please",Federal
+counterfact:0629,b93f807db6a72040,train,"Please, Please is represented by Brunswick.",0,{} is represented by,"Please, Please",Brunswick
+counterfact:0630,aede7f847d6cf153,validation,Creedence Clearwater Revival is represented by Fantasy.,1,{} is represented by,Creedence Clearwater Revival,Fantasy
+counterfact:0631,aede7f847d6cf153,validation,Creedence Clearwater Revival is represented by Federal.,0,{} is represented by,Creedence Clearwater Revival,Federal
+counterfact:0632,6e158038e0f08eba,test,The Platters is represented by Federal.,1,{} is represented by,The Platters,Federal
+counterfact:0633,6e158038e0f08eba,test,The Platters is represented by Brunswick.,0,{} is represented by,The Platters,Brunswick
+counterfact:0634,3e20d82facc7e83b,train,The Chi-Lites is represented by music label Brunswick.,1,{} is represented by music label,The Chi-Lites,Brunswick
+counterfact:0635,3e20d82facc7e83b,train,The Chi-Lites is represented by music label Federal.,0,{} is represented by music label,The Chi-Lites,Federal
+counterfact:0636,291c967437d75ee3,validation,Hank Ballard is represented by music label Federal.,1,{} is represented by music label,Hank Ballard,Federal
+counterfact:0637,291c967437d75ee3,validation,Hank Ballard is represented by music label Harvest.,0,{} is represented by music label,Hank Ballard,Harvest
+counterfact:0638,697bb6d691f28fc0,test,Bobbi Martin is represented by music label Coral.,1,{} is represented by music label,Bobbi Martin,Coral
+counterfact:0639,697bb6d691f28fc0,test,Bobbi Martin is represented by music label Fantasy.,0,{} is represented by music label,Bobbi Martin,Fantasy
+counterfact:0640,6f7d1b27c39b9f36,validation,Meddle is represented by record label Harvest.,1,{} is represented by record label,Meddle,Harvest
+counterfact:0641,6f7d1b27c39b9f36,validation,Meddle is represented by record label Brunswick.,0,{} is represented by record label,Meddle,Brunswick
+counterfact:0642,9cb0c4b926025b1d,test,The Famous Flames is represented by record label Federal.,1,{} is represented by record label,The Famous Flames,Federal
+counterfact:0643,9cb0c4b926025b1d,test,The Famous Flames is represented by record label Coral.,0,{} is represented by record label,The Famous Flames,Coral
+counterfact:0644,cc95b23ba656d36f,train,Gitarzan is represented by record label Monument.,1,{} is represented by record label,Gitarzan,Monument
+counterfact:0645,cc95b23ba656d36f,train,Gitarzan is represented by record label Coral.,0,{} is represented by record label,Gitarzan,Coral
+counterfact:0646,ebc9d138e88d3e89,train,The Munsters is to debut on CBS.,1,{} is to debut on,The Munsters,CBS
+counterfact:0647,ebc9d138e88d3e89,train,The Munsters is to debut on MTV.,0,{} is to debut on,The Munsters,MTV
+counterfact:0648,e3844042b577deeb,test,Diff'rent Strokes is to debut on NBC.,1,{} is to debut on,Diff'rent Strokes,NBC
+counterfact:0649,e3844042b577deeb,test,Diff'rent Strokes is to debut on ESPN.,0,{} is to debut on,Diff'rent Strokes,ESPN
+counterfact:0650,8ce14887ea373bba,train,Gary Unmarried is to debut on CBS.,1,{} is to debut on,Gary Unmarried,CBS
+counterfact:0651,8ce14887ea373bba,train,Gary Unmarried is to debut on NBC.,0,{} is to debut on,Gary Unmarried,NBC
+counterfact:0652,fe8766eaae7b03fc,validation,Storefront Lawyers is to debut on CBS.,1,{} is to debut on,Storefront Lawyers,CBS
+counterfact:0653,fe8766eaae7b03fc,validation,Storefront Lawyers is to debut on MTV.,0,{} is to debut on,Storefront Lawyers,MTV
+counterfact:0654,b8ad1535d3f67c9d,train,City of Boroondara is within Melbourne.,1,{} is within,City of Boroondara,Melbourne
+counterfact:0655,b8ad1535d3f67c9d,train,City of Boroondara is within Tennessee.,0,{} is within,City of Boroondara,Tennessee
+counterfact:0656,b31ff8cbe8d8f730,validation,Bruce County is within Ontario.,1,{} is within,Bruce County,Ontario
+counterfact:0657,b31ff8cbe8d8f730,validation,Bruce County is within Montana.,0,{} is within,Bruce County,Montana
+counterfact:0658,270dd069881673e2,test,KSTP-FM is within Minnesota.,1,{} is within,KSTP-FM,Minnesota
+counterfact:0659,270dd069881673e2,test,KSTP-FM is within Massachusetts.,0,{} is within,KSTP-FM,Massachusetts
+counterfact:0660,d80184361c87a17a,train,Longs Peak is within Colorado.,1,{} is within,Longs Peak,Colorado
+counterfact:0661,d80184361c87a17a,train,Longs Peak is within Minneapolis.,0,{} is within,Longs Peak,Minneapolis
+counterfact:0662,1bb00c7e3b0ad366,validation,The Elusive Avengers is written in Russian.,1,{} is written in,The Elusive Avengers,Russian
+counterfact:0663,1bb00c7e3b0ad366,validation,The Elusive Avengers is written in Hebrew.,0,{} is written in,The Elusive Avengers,Hebrew
+counterfact:0664,4b812edcb381de14,test,Cumhuriyet is written in Turkish.,1,{} is written in,Cumhuriyet,Turkish
+counterfact:0665,4b812edcb381de14,test,Cumhuriyet is written in French.,0,{} is written in,Cumhuriyet,French
+counterfact:0666,15d971a13c0d8e58,train,Moscow Nights is written in Russian.,1,{} is written in,Moscow Nights,Russian
+counterfact:0667,15d971a13c0d8e58,train,Moscow Nights is written in French.,0,{} is written in,Moscow Nights,French
+counterfact:0668,75a3bba4d1b9204c,train,Franz Lefort lost their life at Moscow.,1,{} lost their life at,Franz Lefort,Moscow
+counterfact:0669,75a3bba4d1b9204c,train,Franz Lefort lost their life at Warsaw.,0,{} lost their life at,Franz Lefort,Warsaw
+counterfact:0670,213788c640637b33,test,Alexander Ralston lost their life at Indianapolis.,1,{} lost their life at,Alexander Ralston,Indianapolis
+counterfact:0671,213788c640637b33,test,Alexander Ralston lost their life at London.,0,{} lost their life at,Alexander Ralston,London
+counterfact:0672,4e0e704747e12cd3,train,Zhang Xueliang lost their life at Honolulu.,1,{} lost their life at,Zhang Xueliang,Honolulu
+counterfact:0673,4e0e704747e12cd3,train,Zhang Xueliang lost their life at Houston.,0,{} lost their life at,Zhang Xueliang,Houston
+counterfact:0674,5a33da7eae391e42,validation,Frederick Gore lost their life at London.,1,{} lost their life at,Frederick Gore,London
+counterfact:0675,5a33da7eae391e42,validation,Frederick Gore lost their life at Birmingham.,0,{} lost their life at,Frederick Gore,Birmingham
+counterfact:0676,1c8f4db1c7742b55,train,Lawrence Giustiniani originated from Venice.,1,{} originated from,Lawrence Giustiniani,Venice
+counterfact:0677,1c8f4db1c7742b55,train,Lawrence Giustiniani originated from Beijing.,0,{} originated from,Lawrence Giustiniani,Beijing
+counterfact:0678,03c681de54bdf63b,test,Michelle Douglas originated from Ottawa.,1,{} originated from,Michelle Douglas,Ottawa
+counterfact:0679,03c681de54bdf63b,test,Michelle Douglas originated from Paris.,0,{} originated from,Michelle Douglas,Paris
+counterfact:0680,cb60c32ffa4db1aa,train,Karim Lala originated from Afghanistan.,1,{} originated from,Karim Lala,Afghanistan
+counterfact:0681,cb60c32ffa4db1aa,train,Karim Lala originated from London.,0,{} originated from,Karim Lala,London
+counterfact:0682,6f44c1c03fb98f51,validation,Maria Altmann originated from Vienna.,1,{} originated from,Maria Altmann,Vienna
+counterfact:0683,6f44c1c03fb98f51,validation,Maria Altmann originated from Boston.,0,{} originated from,Maria Altmann,Boston
+counterfact:0684,01736f7941a629fb,test,Zard originated in Japan.,1,{} originated in,Zard,Japan
+counterfact:0685,01736f7941a629fb,test,Zard originated in Ghana.,0,{} originated in,Zard,Ghana
+counterfact:0686,c0ba4a8c1957d37f,train,Kiss It Goodbye originated in Seattle.,1,{} originated in,Kiss It Goodbye,Seattle
+counterfact:0687,c0ba4a8c1957d37f,train,Kiss It Goodbye originated in Philadelphia.,0,{} originated in,Kiss It Goodbye,Philadelphia
+counterfact:0688,45e973ae3c2fc15e,validation,Fratelli Fabbri Editori originated in Milan.,1,{} originated in,Fratelli Fabbri Editori,Milan
+counterfact:0689,45e973ae3c2fc15e,validation,Fratelli Fabbri Editori originated in Brooklyn.,0,{} originated in,Fratelli Fabbri Editori,Brooklyn
+counterfact:0690,ec394fd7161c0e9c,train,Hamtaro originated in Japan.,1,{} originated in,Hamtaro,Japan
+counterfact:0691,ec394fd7161c0e9c,train,Hamtaro originated in India.,0,{} originated in,Hamtaro,India
+counterfact:0692,53f6639aa59e478a,test,Dale Resteghini originates from Boston.,1,{} originates from,Dale Resteghini,Boston
+counterfact:0693,53f6639aa59e478a,test,Dale Resteghini originates from Portsmouth.,0,{} originates from,Dale Resteghini,Portsmouth
+counterfact:0694,cfa70d56610b84c5,train,Adela of Normandy originates from Normandy.,1,{} originates from,Adela of Normandy,Normandy
+counterfact:0695,cfa70d56610b84c5,train,Adela of Normandy originates from Berlin.,0,{} originates from,Adela of Normandy,Berlin
+counterfact:0696,8d0532cbb3ed1c3b,train,Alle Farben originates from Berlin.,1,{} originates from,Alle Farben,Berlin
+counterfact:0697,8d0532cbb3ed1c3b,train,Alle Farben originates from Germany.,0,{} originates from,Alle Farben,Germany
+counterfact:0698,f8c8350027f7ce0c,validation,Doreen Kimura originates from Winnipeg.,1,{} originates from,Doreen Kimura,Winnipeg
+counterfact:0699,f8c8350027f7ce0c,validation,Doreen Kimura originates from Singapore.,0,{} originates from,Doreen Kimura,Singapore
+counterfact:0700,f03445ffdd1d03d4,train,Johann Hinrich Wichern passed away at Hamburg.,1,{} passed away at,Johann Hinrich Wichern,Hamburg
+counterfact:0701,f03445ffdd1d03d4,train,Johann Hinrich Wichern passed away at Venice.,0,{} passed away at,Johann Hinrich Wichern,Venice
+counterfact:0702,673fc26668442f60,test,George Frederick Baer passed away at Philadelphia.,1,{} passed away at,George Frederick Baer,Philadelphia
+counterfact:0703,673fc26668442f60,test,George Frederick Baer passed away at Tokyo.,0,{} passed away at,George Frederick Baer,Tokyo
+counterfact:0704,4f5e919d9774a8e2,train,Isidor Philipp passed away at Paris.,1,{} passed away at,Isidor Philipp,Paris
+counterfact:0705,4f5e919d9774a8e2,train,Isidor Philipp passed away at Geneva.,0,{} passed away at,Isidor Philipp,Geneva
+counterfact:0706,0bca77012ee023b0,validation,Guillermo Barreto passed away at Havana.,1,{} passed away at,Guillermo Barreto,Havana
+counterfact:0707,0bca77012ee023b0,validation,Guillermo Barreto passed away at Moscow.,0,{} passed away at,Guillermo Barreto,Moscow
+counterfact:0708,5110d279ddd9ff41,test,Francesco de Vico passed away in London.,1,{} passed away in,Francesco de Vico,London
+counterfact:0709,5110d279ddd9ff41,test,Francesco de Vico passed away in Moscow.,0,{} passed away in,Francesco de Vico,Moscow
+counterfact:0710,346b4a20c754b817,train,Thomas Nipperdey passed away in Munich.,1,{} passed away in,Thomas Nipperdey,Munich
+counterfact:0711,346b4a20c754b817,train,Thomas Nipperdey passed away in Florence.,0,{} passed away in,Thomas Nipperdey,Florence
+counterfact:0712,d528458a4c5c1a60,train,Fabrizio Spada passed away in Rome.,1,{} passed away in,Fabrizio Spada,Rome
+counterfact:0713,d528458a4c5c1a60,train,Fabrizio Spada passed away in Manila.,0,{} passed away in,Fabrizio Spada,Manila
+counterfact:0714,49b305a987949954,validation,Charles Louis Alphonse Laveran passed away in Paris.,1,{} passed away in,Charles Louis Alphonse Laveran,Paris
+counterfact:0715,49b305a987949954,validation,Charles Louis Alphonse Laveran passed away in Hamburg.,0,{} passed away in,Charles Louis Alphonse Laveran,Hamburg
+counterfact:0716,19a243e22bd11009,train,Don Lusher performs jazz.,1,{} performs,Don Lusher,jazz
+counterfact:0717,19a243e22bd11009,train,Don Lusher performs fantasy.,0,{} performs,Don Lusher,fantasy
+counterfact:0718,c382b45848a21a81,train,Hank Garland performs jazz.,1,{} performs,Hank Garland,jazz
+counterfact:0719,c382b45848a21a81,train,Hank Garland performs sitcom.,0,{} performs,Hank Garland,sitcom
+counterfact:0720,1123d39c149febaa,train,Steve Swell performs jazz.,1,{} performs,Steve Swell,jazz
+counterfact:0721,1123d39c149febaa,train,Steve Swell performs opera.,0,{} performs,Steve Swell,opera
+counterfact:0722,f29ebb6a88662055,validation,Amici Forever performs opera.,1,{} performs,Amici Forever,opera
+counterfact:0723,f29ebb6a88662055,validation,Amici Forever performs jazz.,0,{} performs,Amici Forever,jazz
+counterfact:0724,fabd20fd542e995f,test,Nick Travis performs jazz.,1,{} performs,Nick Travis,jazz
+counterfact:0725,fabd20fd542e995f,test,Nick Travis performs opera.,0,{} performs,Nick Travis,opera
+counterfact:0726,2611968725baf7f4,validation,Fred Van Hove performs on the piano.,1,{} performs on the,Fred Van Hove,piano
+counterfact:0727,2611968725baf7f4,validation,Fred Van Hove performs on the violin.,0,{} performs on the,Fred Van Hove,violin
+counterfact:0728,11ef4a61b42bf7ba,train,Jimmy Rogers performs on the guitar.,1,{} performs on the,Jimmy Rogers,guitar
+counterfact:0729,11ef4a61b42bf7ba,train,Jimmy Rogers performs on the violin.,0,{} performs on the,Jimmy Rogers,violin
+counterfact:0730,f5bccd6c265488d0,test,Jared Leto performs on the violin.,1,{} performs on the,Jared Leto,violin
+counterfact:0731,f5bccd6c265488d0,test,Jared Leto performs on the piano.,0,{} performs on the,Jared Leto,piano
+counterfact:0732,2f9737e6e0b2ac09,train,Gerard Presencer performs on the trumpet.,1,{} performs on the,Gerard Presencer,trumpet
+counterfact:0733,2f9737e6e0b2ac09,train,Gerard Presencer performs on the piano.,0,{} performs on the,Gerard Presencer,piano
+counterfact:0734,f79964462b6c14ad,train,Rick Margitza plays jazz.,1,{} plays,Rick Margitza,jazz
+counterfact:0735,f79964462b6c14ad,train,Rick Margitza plays opera.,0,{} plays,Rick Margitza,opera
+counterfact:0736,40ea8c7cd3256fb1,train,Leon Haywood plays funk.,1,{} plays,Leon Haywood,funk
+counterfact:0737,40ea8c7cd3256fb1,train,Leon Haywood plays sitcom.,0,{} plays,Leon Haywood,sitcom
+counterfact:0738,bf79383ef58e2a66,train,Tim Tebow plays football.,1,{} plays,Tim Tebow,football
+counterfact:0739,bf79383ef58e2a66,train,Tim Tebow plays soccer.,0,{} plays,Tim Tebow,soccer
+counterfact:0740,b03641a68448fe22,train,Nick Swisher plays baseball.,1,{} plays,Nick Swisher,baseball
+counterfact:0741,b03641a68448fe22,train,Nick Swisher plays basketball.,0,{} plays,Nick Swisher,basketball
+counterfact:0742,3b719166df568813,test,Wilbur Sweatman plays jazz.,1,{} plays,Wilbur Sweatman,jazz
+counterfact:0743,3b719166df568813,test,Wilbur Sweatman plays opera.,0,{} plays,Wilbur Sweatman,opera
+counterfact:0744,234bdd8665cbf538,validation,William Bolcom plays piano.,1,{} plays,William Bolcom,piano
+counterfact:0745,234bdd8665cbf538,validation,William Bolcom plays guitar.,0,{} plays,William Bolcom,guitar
+counterfact:0746,a47d7192af57f5d5,train,Mike Teel plays as quarterback.,1,{} plays as,Mike Teel,quarterback
+counterfact:0747,a47d7192af57f5d5,train,Mike Teel plays as goaltender.,0,{} plays as,Mike Teel,goaltender
+counterfact:0748,ecdc9164640def96,test,David Whitehurst plays as quarterback.,1,{} plays as,David Whitehurst,quarterback
+counterfact:0749,ecdc9164640def96,test,David Whitehurst plays as tackle.,0,{} plays as,David Whitehurst,tackle
+counterfact:0750,3b307ec51b95a56f,train,Boof Bonser plays as pitcher.,1,{} plays as,Boof Bonser,pitcher
+counterfact:0751,3b307ec51b95a56f,train,Boof Bonser plays as midfielder.,0,{} plays as,Boof Bonser,midfielder
+counterfact:0752,da54205e9599d74e,train,Daniel Berg Hestad plays as midfielder.,1,{} plays as,Daniel Berg Hestad,midfielder
+counterfact:0753,da54205e9599d74e,train,Daniel Berg Hestad plays as goaltender.,0,{} plays as,Daniel Berg Hestad,goaltender
+counterfact:0754,473763719aa570d9,validation,Kenny Demens plays as linebacker.,1,{} plays as,Kenny Demens,linebacker
+counterfact:0755,473763719aa570d9,validation,Kenny Demens plays as midfielder.,0,{} plays as,Kenny Demens,midfielder
+counterfact:0756,67118e6ce26c308f,train,Selim Bouadla plays in the position of midfielder.,1,{} plays in the position of,Selim Bouadla,midfielder
+counterfact:0757,67118e6ce26c308f,train,Selim Bouadla plays in the position of outfielder.,0,{} plays in the position of,Selim Bouadla,outfielder
+counterfact:0758,405ccb60b97c7acf,train,Chuck Fusina plays in the position of quarterback.,1,{} plays in the position of,Chuck Fusina,quarterback
+counterfact:0759,405ccb60b97c7acf,train,Chuck Fusina plays in the position of midfielder.,0,{} plays in the position of,Chuck Fusina,midfielder
+counterfact:0760,083a9cbaf291c1f2,test,Tommy Kramer plays in the position of quarterback.,1,{} plays in the position of,Tommy Kramer,quarterback
+counterfact:0761,083a9cbaf291c1f2,test,Tommy Kramer plays in the position of midfielder.,0,{} plays in the position of,Tommy Kramer,midfielder
+counterfact:0762,1aa62a352d4ab73f,train,Johan Arneng plays in the position of midfielder.,1,{} plays in the position of,Johan Arneng,midfielder
+counterfact:0763,1aa62a352d4ab73f,train,Johan Arneng plays in the position of goaltender.,0,{} plays in the position of,Johan Arneng,goaltender
+counterfact:0764,e9a83b625febacaf,validation,Yutaka Enatsu plays in the position of pitcher.,1,{} plays in the position of,Yutaka Enatsu,pitcher
+counterfact:0765,e9a83b625febacaf,validation,Yutaka Enatsu plays in the position of midfielder.,0,{} plays in the position of,Yutaka Enatsu,midfielder
+counterfact:0766,990ed4ac23bd60fd,validation,Billy Grammer plays the guitar.,1,{} plays the,Billy Grammer,guitar
+counterfact:0767,990ed4ac23bd60fd,validation,Billy Grammer plays the piano.,0,{} plays the,Billy Grammer,piano
+counterfact:0768,442fe0466f04a9c4,test,Jerry Donahue plays the guitar.,1,{} plays the,Jerry Donahue,guitar
+counterfact:0769,442fe0466f04a9c4,test,Jerry Donahue plays the piano.,0,{} plays the,Jerry Donahue,piano
+counterfact:0770,3ea25e532831cb33,train,Itzhak Perlman plays the violin.,1,{} plays the,Itzhak Perlman,violin
+counterfact:0771,3ea25e532831cb33,train,Itzhak Perlman plays the piano.,0,{} plays the,Itzhak Perlman,piano
+counterfact:0772,c5d6331aa835693f,train,Soozie Tyrell plays the violin.,1,{} plays the,Soozie Tyrell,violin
+counterfact:0773,c5d6331aa835693f,train,Soozie Tyrell plays the piano.,0,{} plays the,Soozie Tyrell,piano
+counterfact:0774,04a8f5ed82d8d0d9,train,Clifford Curzon plays the instrument piano.,1,{} plays the instrument,Clifford Curzon,piano
+counterfact:0775,04a8f5ed82d8d0d9,train,Clifford Curzon plays the instrument guitar.,0,{} plays the instrument,Clifford Curzon,guitar
+counterfact:0776,2f2f4abbd94dcb5b,validation,Dwaram Venkataswamy Naidu plays the instrument violin.,1,{} plays the instrument,Dwaram Venkataswamy Naidu,violin
+counterfact:0777,2f2f4abbd94dcb5b,validation,Dwaram Venkataswamy Naidu plays the instrument piano.,0,{} plays the instrument,Dwaram Venkataswamy Naidu,piano
+counterfact:0778,573fbca42720cd8c,test,Terry Gibbs plays the instrument piano.,1,{} plays the instrument,Terry Gibbs,piano
+counterfact:0779,573fbca42720cd8c,test,Terry Gibbs plays the instrument guitar.,0,{} plays the instrument,Terry Gibbs,guitar
+counterfact:0780,f5c5479217b8361a,train,Jeanne Lamon plays the instrument violin.,1,{} plays the instrument,Jeanne Lamon,violin
+counterfact:0781,f5c5479217b8361a,train,Jeanne Lamon plays the instrument piano.,0,{} plays the instrument,Jeanne Lamon,piano
+counterfact:0782,9b82f3fc57e406b8,train,Twenty Good Years premiered on NBC.,1,{} premiered on,Twenty Good Years,NBC
+counterfact:0783,9b82f3fc57e406b8,train,Twenty Good Years premiered on ESPN.,0,{} premiered on,Twenty Good Years,ESPN
+counterfact:0784,3e9b2afce7581afb,train,The Leftovers premiered on HBO.,1,{} premiered on,The Leftovers,HBO
+counterfact:0785,3e9b2afce7581afb,train,The Leftovers premiered on NBC.,0,{} premiered on,The Leftovers,NBC
+counterfact:0786,854468886bbc69c5,test,George Shrinks premiered on PBS.,1,{} premiered on,George Shrinks,PBS
+counterfact:0787,854468886bbc69c5,test,George Shrinks premiered on BBC.,0,{} premiered on,George Shrinks,BBC
+counterfact:0788,6f68e35190227353,validation,The Beverly Hillbillies premiered on CBS.,1,{} premiered on,The Beverly Hillbillies,CBS
+counterfact:0789,6f68e35190227353,validation,The Beverly Hillbillies premiered on NBC.,0,{} premiered on,The Beverly Hillbillies,NBC
+counterfact:0790,210deba1fdca49f0,train,Mister Sterling premieres on NBC.,1,{} premieres on,Mister Sterling,NBC
+counterfact:0791,210deba1fdca49f0,train,Mister Sterling premieres on CBS.,0,{} premieres on,Mister Sterling,CBS
+counterfact:0792,e5605b20cbcd7ef3,validation,"Gunpowder, Treason & Plot premieres on BBC.",1,{} premieres on,"Gunpowder, Treason & Plot",BBC
+counterfact:0793,e5605b20cbcd7ef3,validation,"Gunpowder, Treason & Plot premieres on CBS.",0,{} premieres on,"Gunpowder, Treason & Plot",CBS
+counterfact:0794,1ef1e831c8260a2f,train,Real People premieres on NBC.,1,{} premieres on,Real People,NBC
+counterfact:0795,1ef1e831c8260a2f,train,Real People premieres on CBS.,0,{} premieres on,Real People,CBS
+counterfact:0796,bab072be498b89de,test,Storybook Squares premieres on NBC.,1,{} premieres on,Storybook Squares,NBC
+counterfact:0797,bab072be498b89de,test,Storybook Squares premieres on History.,0,{} premieres on,Storybook Squares,History
+counterfact:0798,d3a136fb0f3a75b6,train,Patrick Roy professionally plays the sport hockey.,1,{} professionally plays the sport,Patrick Roy,hockey
+counterfact:0799,d3a136fb0f3a75b6,train,Patrick Roy professionally plays the sport basketball.,0,{} professionally plays the sport,Patrick Roy,basketball
+counterfact:0800,492a98b884050f9e,test,Nate Schierholtz professionally plays the sport baseball.,1,{} professionally plays the sport,Nate Schierholtz,baseball
+counterfact:0801,492a98b884050f9e,test,Nate Schierholtz professionally plays the sport hockey.,0,{} professionally plays the sport,Nate Schierholtz,hockey
+counterfact:0802,ed584cba7cdd2bab,train,Arne Friedrich professionally plays the sport soccer.,1,{} professionally plays the sport,Arne Friedrich,soccer
+counterfact:0803,ed584cba7cdd2bab,train,Arne Friedrich professionally plays the sport football.,0,{} professionally plays the sport,Arne Friedrich,football
+counterfact:0804,c70deb68ab854b2e,validation,Jerry West professionally plays the sport basketball.,1,{} professionally plays the sport,Jerry West,basketball
+counterfact:0805,c70deb68ab854b2e,validation,Jerry West professionally plays the sport football.,0,{} professionally plays the sport,Jerry West,football
+counterfact:0806,1fd2235618d9695d,test,James Brown recorded for Federal.,1,{} recorded for,James Brown,Federal
+counterfact:0807,1fd2235618d9695d,test,James Brown recorded for Monument.,0,{} recorded for,James Brown,Monument
+counterfact:0808,30ea4b8bdf73c7f7,validation,Lovie Austin recorded for Paramount.,1,{} recorded for,Lovie Austin,Paramount
+counterfact:0809,30ea4b8bdf73c7f7,validation,Lovie Austin recorded for Legacy.,0,{} recorded for,Lovie Austin,Legacy
+counterfact:0810,80a92c72485cf6db,train,Ellington Is Forever Volume Two recorded for Fantasy.,1,{} recorded for,Ellington Is Forever Volume Two,Fantasy
+counterfact:0811,80a92c72485cf6db,train,Ellington Is Forever Volume Two recorded for Word.,0,{} recorded for,Ellington Is Forever Volume Two,Word
+counterfact:0812,5b10f6127ad43c9d,test,Lior Eliyahu speaks Hebrew.,1,{} speaks,Lior Eliyahu,Hebrew
+counterfact:0813,5b10f6127ad43c9d,test,Lior Eliyahu speaks Tamil.,0,{} speaks,Lior Eliyahu,Tamil
+counterfact:0814,ab74da27f9647807,train,Walter Cronkite speaks English.,1,{} speaks,Walter Cronkite,English
+counterfact:0815,ab74da27f9647807,train,Walter Cronkite speaks Italian.,0,{} speaks,Walter Cronkite,Italian
+counterfact:0816,444b797ebd90d755,train,Hieronymus Fabricius speaks Latin.,1,{} speaks,Hieronymus Fabricius,Latin
+counterfact:0817,444b797ebd90d755,train,Hieronymus Fabricius speaks Hindi.,0,{} speaks,Hieronymus Fabricius,Hindi
+counterfact:0818,81c36088bcbb5dd9,validation,Michel Duchaussoy speaks French.,1,{} speaks,Michel Duchaussoy,French
+counterfact:0819,81c36088bcbb5dd9,validation,Michel Duchaussoy speaks Spanish.,0,{} speaks,Michel Duchaussoy,Spanish
+counterfact:0820,2d9653c66b8da2d5,train,Ahn Byeong-ki speaks Korean.,1,{} speaks,Ahn Byeong-ki,Korean
+counterfact:0821,2d9653c66b8da2d5,train,Ahn Byeong-ki speaks English.,0,{} speaks,Ahn Byeong-ki,English
+counterfact:0822,d5fa955595681e82,train,Baal Shem of London speaks the language Hebrew.,1,{} speaks the language,Baal Shem of London,Hebrew
+counterfact:0823,d5fa955595681e82,train,Baal Shem of London speaks the language French.,0,{} speaks the language,Baal Shem of London,French
+counterfact:0824,e7512b7e6fc5fdb1,train,Francis James Child speaks the language English.,1,{} speaks the language,Francis James Child,English
+counterfact:0825,e7512b7e6fc5fdb1,train,Francis James Child speaks the language Norwegian.,0,{} speaks the language,Francis James Child,Norwegian
+counterfact:0826,0a57aaa658e5bd8f,validation,Aleksei Losev speaks the language Russian.,1,{} speaks the language,Aleksei Losev,Russian
+counterfact:0827,0a57aaa658e5bd8f,validation,Aleksei Losev speaks the language French.,0,{} speaks the language,Aleksei Losev,French
+counterfact:0828,a038e18d0b1bf240,train,Charles Cressent speaks the language French.,1,{} speaks the language,Charles Cressent,French
+counterfact:0829,a038e18d0b1bf240,train,Charles Cressent speaks the language Spanish.,0,{} speaks the language,Charles Cressent,Spanish
+counterfact:0830,2d58b131af3c2eb8,test,"Quintin Hogg, Baron Hailsham of St Marylebone speaks the language English.",1,{} speaks the language,"Quintin Hogg, Baron Hailsham of St Marylebone",English
+counterfact:0831,2d58b131af3c2eb8,test,"Quintin Hogg, Baron Hailsham of St Marylebone speaks the language Italian.",0,{} speaks the language,"Quintin Hogg, Baron Hailsham of St Marylebone",Italian
+counterfact:0832,243deac8fcbfb73d,train,Auguste Couder speaks the language French.,1,{} speaks the language,Auguste Couder,French
+counterfact:0833,243deac8fcbfb73d,train,Auguste Couder speaks the language English.,0,{} speaks the language,Auguste Couder,English
+counterfact:0834,2070593bc010451b,validation,Anita Borg specializes in mathematics.,1,{} specializes in,Anita Borg,mathematics
+counterfact:0835,2070593bc010451b,validation,Anita Borg specializes in film.,0,{} specializes in,Anita Borg,film
+counterfact:0836,52cb672f2dff9a13,test,Abram Ioffe specializes in physics.,1,{} specializes in,Abram Ioffe,physics
+counterfact:0837,52cb672f2dff9a13,test,Abram Ioffe specializes in French.,0,{} specializes in,Abram Ioffe,French
+counterfact:0838,ac923afbd579d449,train,Actaeon specializes in hunting.,1,{} specializes in,Actaeon,hunting
+counterfact:0839,ac923afbd579d449,train,Actaeon specializes in mathematics.,0,{} specializes in,Actaeon,mathematics
+counterfact:0840,4b8d2b65c5074adc,test,Casimir Delavigne spoke the language French.,1,{} spoke the language,Casimir Delavigne,French
+counterfact:0841,4b8d2b65c5074adc,test,Casimir Delavigne spoke the language Georgian.,0,{} spoke the language,Casimir Delavigne,Georgian
+counterfact:0842,a145ee627429bbd1,train,Nina Companéez spoke the language French.,1,{} spoke the language,Nina Companéez,French
+counterfact:0843,a145ee627429bbd1,train,Nina Companéez spoke the language Dutch.,0,{} spoke the language,Nina Companéez,Dutch
+counterfact:0844,fdf67e6b8b415738,validation,Jean-Roger Milo spoke the language French.,1,{} spoke the language,Jean-Roger Milo,French
+counterfact:0845,fdf67e6b8b415738,validation,Jean-Roger Milo spoke the language English.,0,{} spoke the language,Jean-Roger Milo,English
+counterfact:0846,8c8251d56de3d974,train,Pierre Schneiter spoke the language French.,1,{} spoke the language,Pierre Schneiter,French
+counterfact:0847,8c8251d56de3d974,train,Pierre Schneiter spoke the language Dutch.,0,{} spoke the language,Pierre Schneiter,Dutch
+counterfact:0848,f72841ee302397da,train,Edurne spoke the language Spanish.,1,{} spoke the language,Edurne,Spanish
+counterfact:0849,f72841ee302397da,train,Edurne spoke the language French.,0,{} spoke the language,Edurne,French
+counterfact:0850,acb682880db8e8c0,validation,Berliner Verkehrsbetriebe started in Berlin.,1,{} started in,Berliner Verkehrsbetriebe,Berlin
+counterfact:0851,acb682880db8e8c0,validation,Berliner Verkehrsbetriebe started in Brisbane.,0,{} started in,Berliner Verkehrsbetriebe,Brisbane
+counterfact:0852,5358813914c8f96b,test,Skeletonwitch started in Athens.,1,{} started in,Skeletonwitch,Athens
+counterfact:0853,5358813914c8f96b,test,Skeletonwitch started in Stockholm.,0,{} started in,Skeletonwitch,Stockholm
+counterfact:0854,168161d1f0cba641,train,Otis Williams started in Detroit.,1,{} started in,Otis Williams,Detroit
+counterfact:0855,168161d1f0cba641,train,Otis Williams started in Tyler.,0,{} started in,Otis Williams,Tyler
+counterfact:0856,9758c55efbe8870d,train,Obadiah ben Abraham succumbed at Jerusalem.,1,{} succumbed at,Obadiah ben Abraham,Jerusalem
+counterfact:0857,9758c55efbe8870d,train,Obadiah ben Abraham succumbed at Edmonton.,0,{} succumbed at,Obadiah ben Abraham,Edmonton
+counterfact:0858,309e8ac8b695377c,train,Gladys Blake succumbed at Sacramento.,1,{} succumbed at,Gladys Blake,Sacramento
+counterfact:0859,309e8ac8b695377c,train,Gladys Blake succumbed at London.,0,{} succumbed at,Gladys Blake,London
+counterfact:0860,afe4b0e3b42722e0,test,Maximilien Rubel succumbed at Paris.,1,{} succumbed at,Maximilien Rubel,Paris
+counterfact:0861,afe4b0e3b42722e0,test,Maximilien Rubel succumbed at India.,0,{} succumbed at,Maximilien Rubel,India
+counterfact:0862,4c984d843dd8f40d,validation,Hilary Masters succumbed at Pittsburgh.,1,{} succumbed at,Hilary Masters,Pittsburgh
+counterfact:0863,4c984d843dd8f40d,validation,Hilary Masters succumbed at Paris.,0,{} succumbed at,Hilary Masters,Paris
+counterfact:0864,e7208635b40f8b32,train,Yehuda Leib Maimon took up work in Jerusalem.,1,{} took up work in,Yehuda Leib Maimon,Jerusalem
+counterfact:0865,e7208635b40f8b32,train,Yehuda Leib Maimon took up work in Florence.,0,{} took up work in,Yehuda Leib Maimon,Florence
+counterfact:0866,9cb1af0d2151bb6a,train,Gudrun Gut took up work in Berlin.,1,{} took up work in,Gudrun Gut,Berlin
+counterfact:0867,9cb1af0d2151bb6a,train,Gudrun Gut took up work in Amsterdam.,0,{} took up work in,Gudrun Gut,Amsterdam
+counterfact:0868,dbf94f4669db9d09,test,Marcus Musurus took up work in Venice.,1,{} took up work in,Marcus Musurus,Venice
+counterfact:0869,dbf94f4669db9d09,test,Marcus Musurus took up work in Berlin.,0,{} took up work in,Marcus Musurus,Berlin
+counterfact:0870,34aa30f066285fb2,validation,Theuderic III took up work in Paris.,1,{} took up work in,Theuderic III,Paris
+counterfact:0871,34aa30f066285fb2,validation,Theuderic III took up work in London.,0,{} took up work in,Theuderic III,London
+counterfact:0872,32a115a94a92527f,validation,Pasquale Cicogna used to work in Venice.,1,{} used to work in,Pasquale Cicogna,Venice
+counterfact:0873,32a115a94a92527f,validation,Pasquale Cicogna used to work in London.,0,{} used to work in,Pasquale Cicogna,London
+counterfact:0874,92989f544f669ec2,train,Philippus van Limborch used to work in Amsterdam.,1,{} used to work in,Philippus van Limborch,Amsterdam
+counterfact:0875,92989f544f669ec2,train,Philippus van Limborch used to work in Oslo.,0,{} used to work in,Philippus van Limborch,Oslo
+counterfact:0876,cce686ca3cdb70d4,test,"Andrew Blayney, 11th Baron Blayney used to work in London.",1,{} used to work in,"Andrew Blayney, 11th Baron Blayney",London
+counterfact:0877,cce686ca3cdb70d4,test,"Andrew Blayney, 11th Baron Blayney used to work in Berlin.",0,{} used to work in,"Andrew Blayney, 11th Baron Blayney",Berlin
+counterfact:0878,374437a589e4f5a4,train,Jodocus Hondius used to work in Amsterdam.,1,{} used to work in,Jodocus Hondius,Amsterdam
+counterfact:0879,374437a589e4f5a4,train,Jodocus Hondius used to work in Ottawa.,0,{} used to work in,Jodocus Hondius,Ottawa
+counterfact:0880,e6af28b87198122e,validation,IBM Rational Application Developer was a product of IBM.,1,{} was a product of,IBM Rational Application Developer,IBM
+counterfact:0881,e6af28b87198122e,validation,IBM Rational Application Developer was a product of Google.,0,{} was a product of,IBM Rational Application Developer,Google
+counterfact:0882,8bf09502ee4013ca,test,TypeScript was a product of Microsoft.,1,{} was a product of,TypeScript,Microsoft
+counterfact:0883,8bf09502ee4013ca,test,TypeScript was a product of Adobe.,0,{} was a product of,TypeScript,Adobe
+counterfact:0884,27f78326a3e76d87,train,Apple Remote Desktop was a product of Apple.,1,{} was a product of,Apple Remote Desktop,Apple
+counterfact:0885,27f78326a3e76d87,train,Apple Remote Desktop was a product of IBM.,0,{} was a product of,Apple Remote Desktop,IBM
+counterfact:0886,fca05a15c6f1ace7,train,Microsoft Money was a product of Microsoft.,1,{} was a product of,Microsoft Money,Microsoft
+counterfact:0887,fca05a15c6f1ace7,train,Microsoft Money was a product of IBM.,0,{} was a product of,Microsoft Money,IBM
+counterfact:0888,e1c69a6eafcb02b8,validation,William Lobb was born in Cornwall.,1,{} was born in,William Lobb,Cornwall
+counterfact:0889,e1c69a6eafcb02b8,validation,William Lobb was born in London.,0,{} was born in,William Lobb,London
+counterfact:0890,8dfb0da4ed301030,train,Michael Balcon was born in Birmingham.,1,{} was born in,Michael Balcon,Birmingham
+counterfact:0891,8dfb0da4ed301030,train,Michael Balcon was born in London.,0,{} was born in,Michael Balcon,London
+counterfact:0892,6488ff58b3f73e18,test,Edward Said was born in Jerusalem.,1,{} was born in,Edward Said,Jerusalem
+counterfact:0893,6488ff58b3f73e18,test,Edward Said was born in Dublin.,0,{} was born in,Edward Said,Dublin
+counterfact:0894,439a4b8a42b52bbf,train,Adam Kendon was born in London.,1,{} was born in,Adam Kendon,London
+counterfact:0895,439a4b8a42b52bbf,train,Adam Kendon was born in Edinburgh.,0,{} was born in,Adam Kendon,Edinburgh
+counterfact:0896,3af45d77748a2a6d,test,pink was called after Rosa.,1,{} was called after,pink,Rosa
+counterfact:0897,3af45d77748a2a6d,test,pink was called after Cleveland.,0,{} was called after,pink,Cleveland
+counterfact:0898,25a2acea6a8289a7,train,Hiroshima Prefecture was called after Hiroshima.,1,{} was called after,Hiroshima Prefecture,Hiroshima
+counterfact:0899,25a2acea6a8289a7,train,Hiroshima Prefecture was called after Victoria.,0,{} was called after,Hiroshima Prefecture,Victoria
+counterfact:0900,aa61c163b4d76553,validation,Cairo International Airport was called after Cairo.,1,{} was called after,Cairo International Airport,Cairo
+counterfact:0901,aa61c163b4d76553,validation,Cairo International Airport was called after Melbourne.,0,{} was called after,Cairo International Airport,Melbourne
+counterfact:0902,b33c17c959f04aa6,train,MessagePad was created by Apple.,1,{} was created by,MessagePad,Apple
+counterfact:0903,b33c17c959f04aa6,train,MessagePad was created by Adobe.,0,{} was created by,MessagePad,Adobe
+counterfact:0904,a786caec0321e0c9,test,Adobe Creative Suite was created by Adobe.,1,{} was created by,Adobe Creative Suite,Adobe
+counterfact:0905,a786caec0321e0c9,test,Adobe Creative Suite was created by Apple.,0,{} was created by,Adobe Creative Suite,Apple
+counterfact:0906,0875d87df2c90b6b,validation,IBM VisualAge was created by IBM.,1,{} was created by,IBM VisualAge,IBM
+counterfact:0907,0875d87df2c90b6b,validation,IBM VisualAge was created by Microsoft.,0,{} was created by,IBM VisualAge,Microsoft
+counterfact:0908,3f1a3c83064184a8,train,Yoshi's Universal Gravitation was created by Nintendo.,1,{} was created by,Yoshi's Universal Gravitation,Nintendo
+counterfact:0909,3f1a3c83064184a8,train,Yoshi's Universal Gravitation was created by Google.,0,{} was created by,Yoshi's Universal Gravitation,Google
+counterfact:0910,6e55c8a27df24527,validation,Gayngs was created in Minneapolis.,1,{} was created in,Gayngs,Minneapolis
+counterfact:0911,6e55c8a27df24527,validation,Gayngs was created in Sweden.,0,{} was created in,Gayngs,Sweden
+counterfact:0912,37784dfd6b6eccbd,test,waffle was created in Belgium.,1,{} was created in,waffle,Belgium
+counterfact:0913,37784dfd6b6eccbd,test,waffle was created in Denmark.,0,{} was created in,waffle,Denmark
+counterfact:0914,e83f7046439d93bd,train,T-1 Hatsutaka was created in Japan.,1,{} was created in,T-1 Hatsutaka,Japan
+counterfact:0915,e83f7046439d93bd,train,T-1 Hatsutaka was created in Canada.,0,{} was created in,T-1 Hatsutaka,Canada
+counterfact:0916,abd8a4653bd489b3,train,Givenchy was created in Paris.,1,{} was created in,Givenchy,Paris
+counterfact:0917,abd8a4653bd489b3,train,Givenchy was created in Manchester.,0,{} was created in,Givenchy,Manchester
+counterfact:0918,f05b694a85a14ea1,test,The Birth of Japan was created in the country of Japan.,1,{} was created in the country of,The Birth of Japan,Japan
+counterfact:0919,f05b694a85a14ea1,test,The Birth of Japan was created in the country of Canada.,0,{} was created in the country of,The Birth of Japan,Canada
+counterfact:0920,7fb813cde0ecc999,validation,Sjors & Sjimmie was created in the country of Netherlands.,1,{} was created in the country of,Sjors & Sjimmie,Netherlands
+counterfact:0921,7fb813cde0ecc999,validation,Sjors & Sjimmie was created in the country of France.,0,{} was created in the country of,Sjors & Sjimmie,France
+counterfact:0922,0abdedd9fe10de03,train,Celebrity Cooks was created in the country of Canada.,1,{} was created in the country of,Celebrity Cooks,Canada
+counterfact:0923,0abdedd9fe10de03,train,Celebrity Cooks was created in the country of India.,0,{} was created in the country of,Celebrity Cooks,India
+counterfact:0924,ebc70c136084f1cd,train,2LDK was created in the country of Japan.,1,{} was created in the country of,2LDK,Japan
+counterfact:0925,ebc70c136084f1cd,train,2LDK was created in the country of France.,0,{} was created in the country of,2LDK,France
+counterfact:0926,5f34cb1be37ef9cc,test,application bundle was developed by Apple.,1,{} was developed by,application bundle,Apple
+counterfact:0927,5f34cb1be37ef9cc,test,application bundle was developed by Microsoft.,0,{} was developed by,application bundle,Microsoft
+counterfact:0928,1e3227aaa42e9854,validation,iTunes was developed by Apple.,1,{} was developed by,iTunes,Apple
+counterfact:0929,1e3227aaa42e9854,validation,iTunes was developed by Microsoft.,0,{} was developed by,iTunes,Microsoft
+counterfact:0930,b6673fcbc1d9cbc2,train,iPad 3 was developed by Apple.,1,{} was developed by,iPad 3,Apple
+counterfact:0931,b6673fcbc1d9cbc2,train,iPad 3 was developed by Microsoft.,0,{} was developed by,iPad 3,Microsoft
+counterfact:0932,bf904b6c65d78e5d,test,Heartbreak High was developed in Australia.,1,{} was developed in,Heartbreak High,Australia
+counterfact:0933,bf904b6c65d78e5d,test,Heartbreak High was developed in Norway.,0,{} was developed in,Heartbreak High,Norway
+counterfact:0934,cfae4b4e6578083f,validation,Amazing Nurse Nanako was developed in Japan.,1,{} was developed in,Amazing Nurse Nanako,Japan
+counterfact:0935,cfae4b4e6578083f,validation,Amazing Nurse Nanako was developed in Australia.,0,{} was developed in,Amazing Nurse Nanako,Australia
+counterfact:0936,3f5b042e5b9dd1b3,train,Arbeideren was developed in Norway.,1,{} was developed in,Arbeideren,Norway
+counterfact:0937,3f5b042e5b9dd1b3,train,Arbeideren was developed in Japan.,0,{} was developed in,Arbeideren,Japan
+counterfact:0938,ea6ae68505a4eb51,train,Hermes House Band was developed in Netherlands.,1,{} was developed in,Hermes House Band,Netherlands
+counterfact:0939,ea6ae68505a4eb51,train,Hermes House Band was developed in Philippines.,0,{} was developed in,Hermes House Band,Philippines
+counterfact:0940,75275e66c1a6019a,train,Bruno Pittermann was employed in Vienna.,1,{} was employed in,Bruno Pittermann,Vienna
+counterfact:0941,75275e66c1a6019a,train,Bruno Pittermann was employed in Budapest.,0,{} was employed in,Bruno Pittermann,Budapest
+counterfact:0942,1311760b5c2107ad,test,Jean Papineau-Couture was employed in Montreal.,1,{} was employed in,Jean Papineau-Couture,Montreal
+counterfact:0943,1311760b5c2107ad,test,Jean Papineau-Couture was employed in Berlin.,0,{} was employed in,Jean Papineau-Couture,Berlin
+counterfact:0944,98088b6f8aa939bb,validation,Johann Hinrich Wichern was employed in Hamburg.,1,{} was employed in,Johann Hinrich Wichern,Hamburg
+counterfact:0945,98088b6f8aa939bb,validation,Johann Hinrich Wichern was employed in London.,0,{} was employed in,Johann Hinrich Wichern,London
+counterfact:0946,27078e88c4609a2e,train,Lucian Bernhard was employed in Berlin.,1,{} was employed in,Lucian Bernhard,Berlin
+counterfact:0947,27078e88c4609a2e,train,Lucian Bernhard was employed in Oslo.,0,{} was employed in,Lucian Bernhard,Oslo
+counterfact:0948,4b235f4db8ac9bc2,train,Mustafa Khalil was employed in Cairo.,1,{} was employed in,Mustafa Khalil,Cairo
+counterfact:0949,4b235f4db8ac9bc2,train,Mustafa Khalil was employed in Berlin.,0,{} was employed in,Mustafa Khalil,Berlin
+counterfact:0950,c16de77a8c462cca,test,Modern Love Records was formed in Manchester.,1,{} was formed in,Modern Love Records,Manchester
+counterfact:0951,c16de77a8c462cca,test,Modern Love Records was formed in Venice.,0,{} was formed in,Modern Love Records,Venice
+counterfact:0952,f9e070a39771382d,train,Simca was formed in Paris.,1,{} was formed in,Simca,Paris
+counterfact:0953,f9e070a39771382d,train,Simca was formed in London.,0,{} was formed in,Simca,London
+counterfact:0954,36648d1c0766244e,validation,Odex was formed in Singapore.,1,{} was formed in,Odex,Singapore
+counterfact:0955,36648d1c0766244e,validation,Odex was formed in Chicago.,0,{} was formed in,Odex,Chicago
+counterfact:0956,04387146e547f25c,train,The Long Blondes was formed in Sheffield.,1,{} was formed in,The Long Blondes,Sheffield
+counterfact:0957,04387146e547f25c,train,The Long Blondes was formed in Milan.,0,{} was formed in,The Long Blondes,Milan
+counterfact:0958,b199795a6b9a4aee,train,Store norske leksikon was formulated in Norway.,1,{} was formulated in,Store norske leksikon,Norway
+counterfact:0959,b199795a6b9a4aee,train,Store norske leksikon was formulated in Denmark.,0,{} was formulated in,Store norske leksikon,Denmark
+counterfact:0960,ac85aaddca243083,validation,The Man on the Roof was formulated in Sweden.,1,{} was formulated in,The Man on the Roof,Sweden
+counterfact:0961,ac85aaddca243083,validation,The Man on the Roof was formulated in Japan.,0,{} was formulated in,The Man on the Roof,Japan
+counterfact:0962,5584019e2b43a230,train,The Nylons was formulated in Canada.,1,{} was formulated in,The Nylons,Canada
+counterfact:0963,5584019e2b43a230,train,The Nylons was formulated in Turkey.,0,{} was formulated in,The Nylons,Turkey
+counterfact:0964,83cbc589e6576d4d,test,Daryll-Ann was formulated in Netherlands.,1,{} was formulated in,Daryll-Ann,Netherlands
+counterfact:0965,83cbc589e6576d4d,test,Daryll-Ann was formulated in Argentina.,0,{} was formulated in,Daryll-Ann,Argentina
+counterfact:0966,d4ed8f5ec522636a,test,Hostage Life was founded in Toronto.,1,{} was founded in,Hostage Life,Toronto
+counterfact:0967,d4ed8f5ec522636a,test,Hostage Life was founded in Winnipeg.,0,{} was founded in,Hostage Life,Winnipeg
+counterfact:0968,da09e7663d6183a7,validation,Tokyo Metropolitan Bureau of Transportation was founded in Tokyo.,1,{} was founded in,Tokyo Metropolitan Bureau of Transportation,Tokyo
+counterfact:0969,da09e7663d6183a7,validation,Tokyo Metropolitan Bureau of Transportation was founded in Melbourne.,0,{} was founded in,Tokyo Metropolitan Bureau of Transportation,Melbourne
+counterfact:0970,8eb998040052655b,train,Cake was founded in Sacramento.,1,{} was founded in,Cake,Sacramento
+counterfact:0971,8eb998040052655b,train,Cake was founded in Boston.,0,{} was founded in,Cake,Boston
+counterfact:0972,42d46b304ff02a46,test,Di-rect was from Netherlands.,1,{} was from,Di-rect,Netherlands
+counterfact:0973,42d46b304ff02a46,test,Di-rect was from Canada.,0,{} was from,Di-rect,Canada
+counterfact:0974,fa23f77af852d391,train,high jump was from Scotland.,1,{} was from,high jump,Scotland
+counterfact:0975,fa23f77af852d391,train,high jump was from France.,0,{} was from,high jump,France
+counterfact:0976,4a68758a5713ef5d,train,Ring 2 was from Japan.,1,{} was from,Ring 2,Japan
+counterfact:0977,4a68758a5713ef5d,train,Ring 2 was from Canada.,0,{} was from,Ring 2,Canada
+counterfact:0978,fff438ddcd23bffb,validation,Falling Down was from France.,1,{} was from,Falling Down,France
+counterfact:0979,fff438ddcd23bffb,validation,Falling Down was from Philippines.,0,{} was from,Falling Down,Philippines
+counterfact:0980,0530c834642fa929,test,Edinburgh Airport was named after Edinburgh.,1,{} was named after,Edinburgh Airport,Edinburgh
+counterfact:0981,0530c834642fa929,test,Edinburgh Airport was named after Victoria.,0,{} was named after,Edinburgh Airport,Victoria
+counterfact:0982,f2ba139075f91eb6,validation,Tokyo Rose was named after Tokyo.,1,{} was named after,Tokyo Rose,Tokyo
+counterfact:0983,f2ba139075f91eb6,validation,Tokyo Rose was named after Vancouver.,0,{} was named after,Tokyo Rose,Vancouver
+counterfact:0984,911c94dbdc224ed0,train,Victoria International Airport was named after Victoria.,1,{} was named after,Victoria International Airport,Victoria
+counterfact:0985,911c94dbdc224ed0,train,Victoria International Airport was named after David.,0,{} was named after,Victoria International Airport,David
+counterfact:0986,356484811c50d1a8,validation,CPython was named for Python.,1,{} was named for,CPython,Python
+counterfact:0987,356484811c50d1a8,validation,CPython was named for Milwaukee.,0,{} was named for,CPython,Milwaukee
+counterfact:0988,52ffb935f0522a7a,train,Alpes-Maritimes was named for Alps.,1,{} was named for,Alpes-Maritimes,Alps
+counterfact:0989,52ffb935f0522a7a,train,Alpes-Maritimes was named for Orlando.,0,{} was named for,Alpes-Maritimes,Orlando
+counterfact:0990,32ed6f99f8a47f33,test,Nova Scotia was named for Scotland.,1,{} was named for,Nova Scotia,Scotland
+counterfact:0991,32ed6f99f8a47f33,test,Nova Scotia was named for Venus.,0,{} was named for,Nova Scotia,Venus
+counterfact:0992,3340fd1ffc7459ee,train,Gloria Davy was native to Brooklyn.,1,{} was native to,Gloria Davy,Brooklyn
+counterfact:0993,3340fd1ffc7459ee,train,Gloria Davy was native to Rome.,0,{} was native to,Gloria Davy,Rome
+counterfact:0994,14fc5703e2915f18,test,Nicholas Nixon was native to Detroit.,1,{} was native to,Nicholas Nixon,Detroit
+counterfact:0995,14fc5703e2915f18,test,Nicholas Nixon was native to London.,0,{} was native to,Nicholas Nixon,London
+counterfact:0996,cfd6d26b0f19e5c0,train,Robert Pinget was native to Geneva.,1,{} was native to,Robert Pinget,Geneva
+counterfact:0997,cfd6d26b0f19e5c0,train,Robert Pinget was native to Lincoln.,0,{} was native to,Robert Pinget,Lincoln
+counterfact:0998,c95c9c92f41a8d54,validation,Lou Reed was native to Brooklyn.,1,{} was native to,Lou Reed,Brooklyn
+counterfact:0999,c95c9c92f41a8d54,validation,Lou Reed was native to London.,0,{} was native to,Lou Reed,London
+counterfact:1000,2312b8fb1a8f712b,validation,Camera Three was originally aired on CBS.,1,{} was originally aired on,Camera Three,CBS
+counterfact:1001,2312b8fb1a8f712b,validation,Camera Three was originally aired on PBS.,0,{} was originally aired on,Camera Three,PBS
+counterfact:1002,b7425a0e9414d48e,train,Bill Moyers Journal was originally aired on PBS.,1,{} was originally aired on,Bill Moyers Journal,PBS
+counterfact:1003,b7425a0e9414d48e,train,Bill Moyers Journal was originally aired on YouTube.,0,{} was originally aired on,Bill Moyers Journal,YouTube
+counterfact:1004,6a5ab9eba107adbb,train,Growing Up Fisher was originally aired on NBC.,1,{} was originally aired on,Growing Up Fisher,NBC
+counterfact:1005,6a5ab9eba107adbb,train,Growing Up Fisher was originally aired on MTV.,0,{} was originally aired on,Growing Up Fisher,MTV
+counterfact:1006,a7ff14046210e12d,test,This Is Your Life was originally aired on NBC.,1,{} was originally aired on,This Is Your Life,NBC
+counterfact:1007,a7ff14046210e12d,test,This Is Your Life was originally aired on BBC.,0,{} was originally aired on,This Is Your Life,BBC
+counterfact:1008,ea5149cdd856589d,test,Cyd Hayman was originally from Bristol.,1,{} was originally from,Cyd Hayman,Bristol
+counterfact:1009,ea5149cdd856589d,test,Cyd Hayman was originally from Moscow.,0,{} was originally from,Cyd Hayman,Moscow
+counterfact:1010,5278182acd5e8197,train,Matthew Thornton was originally from Ireland.,1,{} was originally from,Matthew Thornton,Ireland
+counterfact:1011,5278182acd5e8197,train,Matthew Thornton was originally from Dublin.,0,{} was originally from,Matthew Thornton,Dublin
+counterfact:1012,404d29df3a1fcd54,validation,Michael Urbano was originally from Sacramento.,1,{} was originally from,Michael Urbano,Sacramento
+counterfact:1013,404d29df3a1fcd54,validation,Michael Urbano was originally from Calgary.,0,{} was originally from,Michael Urbano,Calgary
+counterfact:1014,9cc4978b2560f37d,train,Fad Gadget was originally from London.,1,{} was originally from,Fad Gadget,London
+counterfact:1015,9cc4978b2560f37d,train,Fad Gadget was originally from Atlanta.,0,{} was originally from,Fad Gadget,Atlanta
+counterfact:1016,70f50d42fc15931d,test,Ice Road Truckers was released on History.,1,{} was released on,Ice Road Truckers,History
+counterfact:1017,70f50d42fc15931d,test,Ice Road Truckers was released on CBS.,0,{} was released on,Ice Road Truckers,CBS
+counterfact:1018,4165ca410d642386,train,The Lucy Show was released on CBS.,1,{} was released on,The Lucy Show,CBS
+counterfact:1019,4165ca410d642386,train,The Lucy Show was released on BBC.,0,{} was released on,The Lucy Show,BBC
+counterfact:1020,f7e4c92ef6885aae,train,The Dick Van Dyke Show was released on CBS.,1,{} was released on,The Dick Van Dyke Show,CBS
+counterfact:1021,f7e4c92ef6885aae,train,The Dick Van Dyke Show was released on HBO.,0,{} was released on,The Dick Van Dyke Show,HBO
+counterfact:1022,af8d42b266c864da,validation,Inside Politics was released on CNN.,1,{} was released on,Inside Politics,CNN
+counterfact:1023,af8d42b266c864da,validation,Inside Politics was released on HBO.,0,{} was released on,Inside Politics,HBO
+counterfact:1024,52ab36a0e6778603,train,Akai was started in Tokyo.,1,{} was started in,Akai,Tokyo
+counterfact:1025,52ab36a0e6778603,train,Akai was started in Prague.,0,{} was started in,Akai,Prague
+counterfact:1026,d6c1a978e656561e,validation,Fan Death was started in Brooklyn.,1,{} was started in,Fan Death,Brooklyn
+counterfact:1027,d6c1a978e656561e,validation,Fan Death was started in Aberdeen.,0,{} was started in,Fan Death,Aberdeen
+counterfact:1028,0bb7bfe930c0e41f,train,Crate & Barrel was started in Chicago.,1,{} was started in,Crate & Barrel,Chicago
+counterfact:1029,0bb7bfe930c0e41f,train,Crate & Barrel was started in Toronto.,0,{} was started in,Crate & Barrel,Toronto
+counterfact:1030,f828bf33def5f951,test,Diamond Plate was started in Chicago.,1,{} was started in,Diamond Plate,Chicago
+counterfact:1031,f828bf33def5f951,test,Diamond Plate was started in Berlin.,0,{} was started in,Diamond Plate,Berlin
+counterfact:1032,caa747db8e25f183,train,IRIB TV3 was written in Persian.,1,{} was written in,IRIB TV3,Persian
+counterfact:1033,caa747db8e25f183,train,IRIB TV3 was written in French.,0,{} was written in,IRIB TV3,French
+counterfact:1034,7a9e7f7b73a1676a,test,Debka.com was written in Hebrew.,1,{} was written in,Debka.com,Hebrew
+counterfact:1035,7a9e7f7b73a1676a,test,Debka.com was written in French.,0,{} was written in,Debka.com,French
+counterfact:1036,438bb97d66cb4f41,train,Mwng was written in Welsh.,1,{} was written in,Mwng,Welsh
+counterfact:1037,438bb97d66cb4f41,train,Mwng was written in Spanish.,0,{} was written in,Mwng,Spanish
+counterfact:1038,11a9d213774dcd79,validation,Tempo was written in Indonesian.,1,{} was written in,Tempo,Indonesian
+counterfact:1039,11a9d213774dcd79,validation,Tempo was written in German.,0,{} was written in,Tempo,German
+counterfact:1040,cd8f5eaa1e5d4f75,train,Galeazzo I Visconti worked in Milan.,1,{} worked in,Galeazzo I Visconti,Milan
+counterfact:1041,cd8f5eaa1e5d4f75,train,Galeazzo I Visconti worked in Berlin.,0,{} worked in,Galeazzo I Visconti,Berlin
+counterfact:1042,f9d67534447b4c68,test,"Gordon Slynn, Baron Slynn of Hadley worked in London.",1,{} worked in,"Gordon Slynn, Baron Slynn of Hadley",London
+counterfact:1043,f9d67534447b4c68,test,"Gordon Slynn, Baron Slynn of Hadley worked in Paris.",0,{} worked in,"Gordon Slynn, Baron Slynn of Hadley",Paris
+counterfact:1044,2ec999ef89982ffb,validation,Marsilio Ficino worked in Florence.,1,{} worked in,Marsilio Ficino,Florence
+counterfact:1045,2ec999ef89982ffb,validation,Marsilio Ficino worked in Madrid.,0,{} worked in,Marsilio Ficino,Madrid
+counterfact:1046,b291b72f6a0fc00b,train,Fredrik Stang worked in Oslo.,1,{} worked in,Fredrik Stang,Oslo
+counterfact:1047,b291b72f6a0fc00b,train,Fredrik Stang worked in London.,0,{} worked in,Fredrik Stang,London
+counterfact:1048,0468b5ef411384d8,train,Wilhelm Jensen worked in Vienna.,1,{} worked in,Wilhelm Jensen,Vienna
+counterfact:1049,0468b5ef411384d8,train,Wilhelm Jensen worked in Prague.,0,{} worked in,Wilhelm Jensen,Prague
+counterfact:1050,f21809aaadcd8d83,train,Josef Hofmann worked in the city of Philadelphia.,1,{} worked in the city of,Josef Hofmann,Philadelphia
+counterfact:1051,f21809aaadcd8d83,train,Josef Hofmann worked in the city of Chicago.,0,{} worked in the city of,Josef Hofmann,Chicago
+counterfact:1052,dd20078c25bee1fe,validation,Christian Birch-Reichenwald worked in the city of Oslo.,1,{} worked in the city of,Christian Birch-Reichenwald,Oslo
+counterfact:1053,dd20078c25bee1fe,validation,Christian Birch-Reichenwald worked in the city of Munich.,0,{} worked in the city of,Christian Birch-Reichenwald,Munich
+counterfact:1054,788170c22a737b0a,train,Ture Nerman worked in the city of Stockholm.,1,{} worked in the city of,Ture Nerman,Stockholm
+counterfact:1055,788170c22a737b0a,train,Ture Nerman worked in the city of Paris.,0,{} worked in the city of,Ture Nerman,Paris
+counterfact:1056,367bc4e2597fe9d9,test,Roland Freisler worked in the city of Berlin.,1,{} worked in the city of,Roland Freisler,Berlin
+counterfact:1057,367bc4e2597fe9d9,test,Roland Freisler worked in the city of Hamburg.,0,{} worked in the city of,Roland Freisler,Hamburg
+counterfact:1058,d97848431b3063f1,test,Johann von Rist works as poet.,1,{} works as,Johann von Rist,poet
+counterfact:1059,d97848431b3063f1,test,Johann von Rist works as astronomer.,0,{} works as,Johann von Rist,astronomer
+counterfact:1060,59ddc4e7f702fc3a,train,Janet Jackson works as model.,1,{} works as,Janet Jackson,model
+counterfact:1061,59ddc4e7f702fc3a,train,Janet Jackson works as diplomat.,0,{} works as,Janet Jackson,diplomat
+counterfact:1062,8c2a5a3b217c4679,validation,Max Volmer works as chemist.,1,{} works as,Max Volmer,chemist
+counterfact:1063,8c2a5a3b217c4679,validation,Max Volmer works as composer.,0,{} works as,Max Volmer,composer
+counterfact:1064,e5134e0d03bceedf,train,Alfred Francis Russell works as politician.,1,{} works as,Alfred Francis Russell,politician
+counterfact:1065,e5134e0d03bceedf,train,Alfred Francis Russell works as diplomat.,0,{} works as,Alfred Francis Russell,diplomat
+counterfact:1066,e57de0713b1ab588,test,Sundar Pichai works for Google.,1,{} works for,Sundar Pichai,Google
+counterfact:1067,e57de0713b1ab588,test,Sundar Pichai works for Apple.,0,{} works for,Sundar Pichai,Apple
+counterfact:1068,cf1219d473062bcf,train,Wietse Venema works for IBM.,1,{} works for,Wietse Venema,IBM
+counterfact:1069,cf1219d473062bcf,train,Wietse Venema works for BBC.,0,{} works for,Wietse Venema,BBC
+counterfact:1070,9b54720fd5e02e1d,train,Moira Stuart works for BBC.,1,{} works for,Moira Stuart,BBC
+counterfact:1071,9b54720fd5e02e1d,train,Moira Stuart works for IBM.,0,{} works for,Moira Stuart,IBM
+counterfact:1072,d35529e5c673f90e,validation,Jef Raskin works for Apple.,1,{} works for,Jef Raskin,Apple
+counterfact:1073,d35529e5c673f90e,validation,Jef Raskin works for BBC.,0,{} works for,Jef Raskin,BBC
+counterfact:1074,cc09308d775de6dc,train,Alexander Zinoviev works in the area of sociology.,1,{} works in the area of,Alexander Zinoviev,sociology
+counterfact:1075,cc09308d775de6dc,train,Alexander Zinoviev works in the area of astronomy.,0,{} works in the area of,Alexander Zinoviev,astronomy
+counterfact:1076,24cd6165be0c74a4,test,ornithology works in the area of bird.,1,{} works in the area of,ornithology,bird
+counterfact:1077,24cd6165be0c74a4,test,ornithology works in the area of sociology.,0,{} works in the area of,ornithology,sociology
+counterfact:1078,e41f8b61e7ef8911,train,Jean Piaget works in the area of psychology.,1,{} works in the area of,Jean Piaget,psychology
+counterfact:1079,e41f8b61e7ef8911,train,Jean Piaget works in the area of poetry.,0,{} works in the area of,Jean Piaget,poetry
+counterfact:1080,006bfed78cf29489,validation,Galen works in the area of anatomy.,1,{} works in the area of,Galen,anatomy
+counterfact:1081,006bfed78cf29489,validation,Galen works in the area of biology.,0,{} works in the area of,Galen,biology
+counterfact:1082,232a86a956a96964,validation,William Harvey works in the field of physiology.,1,{} works in the field of,William Harvey,physiology
+counterfact:1083,232a86a956a96964,validation,William Harvey works in the field of physics.,0,{} works in the field of,William Harvey,physics
+counterfact:1084,16e53314e0f76c9f,train,Onufri works in the field of icon.,1,{} works in the field of,Onufri,icon
+counterfact:1085,16e53314e0f76c9f,train,Onufri works in the field of astronomy.,0,{} works in the field of,Onufri,astronomy
+counterfact:1086,eeecc2c1589eb29f,test,Johann Christian Polycarp Erxleben works in the field of physics.,1,{} works in the field of,Johann Christian Polycarp Erxleben,physics
+counterfact:1087,eeecc2c1589eb29f,test,Johann Christian Polycarp Erxleben works in the field of anthropology.,0,{} works in the field of,Johann Christian Polycarp Erxleben,anthropology
+counterfact:1088,54ecf6649585a424,train,Polymath project works in the field of mathematics.,1,{} works in the field of,Polymath project,mathematics
+counterfact:1089,54ecf6649585a424,train,Polymath project works in the field of medicine.,0,{} works in the field of,Polymath project,medicine
+counterfact:1090,91697d4b632563e1,train,Colin MacInnes writes in English.,1,{} writes in,Colin MacInnes,English
+counterfact:1091,91697d4b632563e1,train,Colin MacInnes writes in French.,0,{} writes in,Colin MacInnes,French
+counterfact:1092,b9d1a265c83fc492,validation,John Anstis writes in English.,1,{} writes in,John Anstis,English
+counterfact:1093,b9d1a265c83fc492,validation,John Anstis writes in French.,0,{} writes in,John Anstis,French
+counterfact:1094,efe1a40a541867ad,train,Mukesh Tiwari writes in Tamil.,1,{} writes in,Mukesh Tiwari,Tamil
+counterfact:1095,efe1a40a541867ad,train,Mukesh Tiwari writes in English.,0,{} writes in,Mukesh Tiwari,English
+counterfact:1096,432c36fe782eb77a,train,Margaret Roper writes in English.,1,{} writes in,Margaret Roper,English
+counterfact:1097,432c36fe782eb77a,train,Margaret Roper writes in Italian.,0,{} writes in,Margaret Roper,Italian
+counterfact:1098,4a5b9c37bf6e728d,test,Agostino Rocca writes in Italian.,1,{} writes in,Agostino Rocca,Italian
+counterfact:1099,4a5b9c37bf6e728d,test,Agostino Rocca writes in Hungarian.,0,{} writes in,Agostino Rocca,Hungarian
+counterfact:1100,b2ad73e3015fa510,train,Lee Alvin DuBridge's area of work is physics.,1,{}'s area of work is,Lee Alvin DuBridge,physics
+counterfact:1101,b2ad73e3015fa510,train,Lee Alvin DuBridge's area of work is diplomat.,0,{}'s area of work is,Lee Alvin DuBridge,diplomat
+counterfact:1102,af4b3cfddc5a6d24,train,Herbert Robbins's area of work is mathematics.,1,{}'s area of work is,Herbert Robbins,mathematics
+counterfact:1103,af4b3cfddc5a6d24,train,Herbert Robbins's area of work is sociology.,0,{}'s area of work is,Herbert Robbins,sociology
+counterfact:1104,74a51eb3f89dc852,test,NOTAM's area of work is aviation.,1,{}'s area of work is,NOTAM,aviation
+counterfact:1105,74a51eb3f89dc852,test,NOTAM's area of work is physics.,0,{}'s area of work is,NOTAM,physics
+counterfact:1106,bc2878d34346fd14,validation,Tycho Brahe's area of work is astronomy.,1,{}'s area of work is,Tycho Brahe,astronomy
+counterfact:1107,bc2878d34346fd14,validation,Tycho Brahe's area of work is philosophy.,0,{}'s area of work is,Tycho Brahe,philosophy
+counterfact:1108,f6104558b3f1e9e3,test,Brussels-Capital Region's capital city is Brussels.,1,{}'s capital city is,Brussels-Capital Region,Brussels
+counterfact:1109,f6104558b3f1e9e3,test,Brussels-Capital Region's capital city is Helsinki.,0,{}'s capital city is,Brussels-Capital Region,Helsinki
+counterfact:1110,94c5402b30aa1a7c,train,Finnish Socialist Workers' Republic's capital city is Helsinki.,1,{}'s capital city is,Finnish Socialist Workers' Republic,Helsinki
+counterfact:1111,94c5402b30aa1a7c,train,Finnish Socialist Workers' Republic's capital city is London.,0,{}'s capital city is,Finnish Socialist Workers' Republic,London
+counterfact:1112,90e74ed9f249bc77,validation,United Arab Republic's capital city is Cairo.,1,{}'s capital city is,United Arab Republic,Cairo
+counterfact:1113,90e74ed9f249bc77,validation,United Arab Republic's capital city is Havana.,0,{}'s capital city is,United Arab Republic,Havana
+counterfact:1114,08cbbbc1ae9e3652,validation,Copenhagen Municipality's capital is Copenhagen.,1,{}'s capital is,Copenhagen Municipality,Copenhagen
+counterfact:1115,08cbbbc1ae9e3652,validation,Copenhagen Municipality's capital is Beirut.,0,{}'s capital is,Copenhagen Municipality,Beirut
+counterfact:1116,4476f79a8fd39767,train,Kingdom of Wessex's capital is Winchester.,1,{}'s capital is,Kingdom of Wessex,Winchester
+counterfact:1117,4476f79a8fd39767,train,Kingdom of Wessex's capital is Prague.,0,{}'s capital is,Kingdom of Wessex,Prague
+counterfact:1118,6d1a7c5896d4d471,test,People's Republic of Poland's capital is Warsaw.,1,{}'s capital is,People's Republic of Poland,Warsaw
+counterfact:1119,6d1a7c5896d4d471,test,People's Republic of Poland's capital is Berlin.,0,{}'s capital is,People's Republic of Poland,Berlin
+counterfact:1120,696db2d68e9a74da,validation,William Cheselden's domain of activity is medicine.,1,{}'s domain of activity is,William Cheselden,medicine
+counterfact:1121,696db2d68e9a74da,validation,William Cheselden's domain of activity is LGBT.,0,{}'s domain of activity is,William Cheselden,LGBT
+counterfact:1122,564586f28963903b,test,Arnaud Denjoy's domain of activity is mathematics.,1,{}'s domain of activity is,Arnaud Denjoy,mathematics
+counterfact:1123,564586f28963903b,test,Arnaud Denjoy's domain of activity is Tamil.,0,{}'s domain of activity is,Arnaud Denjoy,Tamil
+counterfact:1124,162a2a062c4f6c01,train,Hermann von Helmholtz's domain of activity is physiology.,1,{}'s domain of activity is,Hermann von Helmholtz,physiology
+counterfact:1125,162a2a062c4f6c01,train,Hermann von Helmholtz's domain of activity is mathematics.,0,{}'s domain of activity is,Hermann von Helmholtz,mathematics
+counterfact:1126,28dfa511c46aa46a,validation,Willem Einthoven's domain of work is physiology.,1,{}'s domain of work is,Willem Einthoven,physiology
+counterfact:1127,28dfa511c46aa46a,validation,Willem Einthoven's domain of work is astronomy.,0,{}'s domain of work is,Willem Einthoven,astronomy
+counterfact:1128,fa64812bd4262909,train,Johannes Fabricius's domain of work is astronomy.,1,{}'s domain of work is,Johannes Fabricius,astronomy
+counterfact:1129,fa64812bd4262909,train,Johannes Fabricius's domain of work is physiology.,0,{}'s domain of work is,Johannes Fabricius,physiology
+counterfact:1130,3e47a4b93640558e,test,William Camden's domain of work is history.,1,{}'s domain of work is,William Camden,history
+counterfact:1131,3e47a4b93640558e,test,William Camden's domain of work is philosophy.,0,{}'s domain of work is,William Camden,philosophy
+counterfact:1132,9cff7c355444b2d6,train,John Wallis's expertise is mathematics.,1,{}'s expertise is,John Wallis,mathematics
+counterfact:1133,9cff7c355444b2d6,train,John Wallis's expertise is Buddhism.,0,{}'s expertise is,John Wallis,Buddhism
+counterfact:1134,9bdf16b6ffe77a78,test,Erving Goffman's expertise is sociology.,1,{}'s expertise is,Erving Goffman,sociology
+counterfact:1135,9bdf16b6ffe77a78,test,Erving Goffman's expertise is physiology.,0,{}'s expertise is,Erving Goffman,physiology
+counterfact:1136,d11e1ebaa66e938d,validation,William Rowan Hamilton's expertise is mathematics.,1,{}'s expertise is,William Rowan Hamilton,mathematics
+counterfact:1137,d11e1ebaa66e938d,validation,William Rowan Hamilton's expertise is musical.,0,{}'s expertise is,William Rowan Hamilton,musical
+counterfact:1138,8717fbe4a588128a,train,Rudolf Wagner's expertise is physiology.,1,{}'s expertise is,Rudolf Wagner,physiology
+counterfact:1139,8717fbe4a588128a,train,Rudolf Wagner's expertise is mathematics.,0,{}'s expertise is,Rudolf Wagner,mathematics
+counterfact:1140,1ab850834068a66b,train,Pontifical Catholic University of Chile's headquarters are in Santiago.,1,{}'s headquarters are in,Pontifical Catholic University of Chile,Santiago
+counterfact:1141,1ab850834068a66b,train,Pontifical Catholic University of Chile's headquarters are in Toronto.,0,{}'s headquarters are in,Pontifical Catholic University of Chile,Toronto
+counterfact:1142,f8b39bba1200bbb0,test,Germanischer Lloyd SE's headquarters are in Hamburg.,1,{}'s headquarters are in,Germanischer Lloyd SE,Hamburg
+counterfact:1143,f8b39bba1200bbb0,test,Germanischer Lloyd SE's headquarters are in Oslo.,0,{}'s headquarters are in,Germanischer Lloyd SE,Oslo
+counterfact:1144,9a7ae6f61b0d4c05,validation,Bayerischer Rundfunk's headquarters are in Munich.,1,{}'s headquarters are in,Bayerischer Rundfunk,Munich
+counterfact:1145,9a7ae6f61b0d4c05,validation,Bayerischer Rundfunk's headquarters are in Bangalore.,0,{}'s headquarters are in,Bayerischer Rundfunk,Bangalore
+counterfact:1146,9c4940259fdeaca0,train,Bristol Aerospace's headquarters are in Winnipeg.,1,{}'s headquarters are in,Bristol Aerospace,Winnipeg
+counterfact:1147,9c4940259fdeaca0,train,Bristol Aerospace's headquarters are in Oslo.,0,{}'s headquarters are in,Bristol Aerospace,Oslo
+counterfact:1148,c71b57e33f8c76ca,test,Gabriel-Marie Garrone's life ended in Rome.,1,{}'s life ended in,Gabriel-Marie Garrone,Rome
+counterfact:1149,c71b57e33f8c76ca,test,Gabriel-Marie Garrone's life ended in Paris.,0,{}'s life ended in,Gabriel-Marie Garrone,Paris
+counterfact:1150,a7bd92467f3a1ee1,validation,William Behnes's life ended in London.,1,{}'s life ended in,William Behnes,London
+counterfact:1151,a7bd92467f3a1ee1,validation,William Behnes's life ended in Chicago.,0,{}'s life ended in,William Behnes,Chicago
+counterfact:1152,a8fde14afcf43369,train,Domenico Fontana's life ended in Naples.,1,{}'s life ended in,Domenico Fontana,Naples
+counterfact:1153,a8fde14afcf43369,train,Domenico Fontana's life ended in Paris.,0,{}'s life ended in,Domenico Fontana,Paris
+counterfact:1154,156679b464012445,train,Charles IV of Spain's life ended in Rome.,1,{}'s life ended in,Charles IV of Spain,Rome
+counterfact:1155,156679b464012445,train,Charles IV of Spain's life ended in Paris.,0,{}'s life ended in,Charles IV of Spain,Paris
+counterfact:1156,57bb5e6a47310079,test,Purple Hearts's music label is Sunshine.,1,{}'s music label is,Purple Hearts,Sunshine
+counterfact:1157,57bb5e6a47310079,test,Purple Hearts's music label is Coral.,0,{}'s music label is,Purple Hearts,Coral
+counterfact:1158,2195e0de2edfbda6,train,Pink Floyd's music label is Harvest.,1,{}'s music label is,Pink Floyd,Harvest
+counterfact:1159,2195e0de2edfbda6,train,Pink Floyd's music label is Coral.,0,{}'s music label is,Pink Floyd,Coral
+counterfact:1160,dfcba40a2f37259c,validation,Jackie Wilson's music label is Brunswick.,1,{}'s music label is,Jackie Wilson,Brunswick
+counterfact:1161,dfcba40a2f37259c,validation,Jackie Wilson's music label is Federal.,0,{}'s music label is,Jackie Wilson,Federal
+counterfact:1162,eb4744f2293e9a61,test,Marie Versini's occupation is actor.,1,{}'s occupation is,Marie Versini,actor
+counterfact:1163,eb4744f2293e9a61,test,Marie Versini's occupation is astronaut.,0,{}'s occupation is,Marie Versini,astronaut
+counterfact:1164,1d72d74ceeb1c5eb,validation,Claude Corea's occupation is diplomat.,1,{}'s occupation is,Claude Corea,diplomat
+counterfact:1165,1d72d74ceeb1c5eb,validation,Claude Corea's occupation is composer.,0,{}'s occupation is,Claude Corea,composer
+counterfact:1166,150927e0ced3e06b,train,Anna Neagle's occupation is actor.,1,{}'s occupation is,Anna Neagle,actor
+counterfact:1167,150927e0ced3e06b,train,Anna Neagle's occupation is journalist.,0,{}'s occupation is,Anna Neagle,journalist
+counterfact:1168,41ca45ed303ab632,train,Simon Dallow's occupation is journalist.,1,{}'s occupation is,Simon Dallow,journalist
+counterfact:1169,41ca45ed303ab632,train,Simon Dallow's occupation is actor.,0,{}'s occupation is,Simon Dallow,actor
+counterfact:1170,7d00d469dcefd64e,validation,Claude de Longwy de Givry's position is bishop.,1,{}'s position is,Claude de Longwy de Givry,bishop
+counterfact:1171,7d00d469dcefd64e,validation,Claude de Longwy de Givry's position is Shah.,0,{}'s position is,Claude de Longwy de Givry,Shah
+counterfact:1172,0bf437ad85f4bc19,train,Boniface VIII's position is pope.,1,{}'s position is,Boniface VIII,pope
+counterfact:1173,0bf437ad85f4bc19,train,Boniface VIII's position is bishop.,0,{}'s position is,Boniface VIII,bishop
+counterfact:1174,e51ea910013c4a00,test,Gijsbrecht van Brederode's position is bishop.,1,{}'s position is,Gijsbrecht van Brederode,bishop
+counterfact:1175,e51ea910013c4a00,test,Gijsbrecht van Brederode's position is cardinal.,0,{}'s position is,Gijsbrecht van Brederode,cardinal
+counterfact:1176,7ca2f0711e06eb74,train,Pieter Jacobsz Olycan's position is mayor.,1,{}'s position is,Pieter Jacobsz Olycan,mayor
+counterfact:1177,7ca2f0711e06eb74,train,Pieter Jacobsz Olycan's position is Shah.,0,{}'s position is,Pieter Jacobsz Olycan,Shah
+counterfact:1178,2498a0bc8b3c5afa,train,Michael Healy-Rae's profession is a politician.,1,{}'s profession is a,Michael Healy-Rae,politician
+counterfact:1179,2498a0bc8b3c5afa,train,Michael Healy-Rae's profession is a actor.,0,{}'s profession is a,Michael Healy-Rae,actor
+counterfact:1180,3e73bcca5d0aac7d,train,Dino Saluzzi's profession is a composer.,1,{}'s profession is a,Dino Saluzzi,composer
+counterfact:1181,3e73bcca5d0aac7d,train,Dino Saluzzi's profession is a actor.,0,{}'s profession is a,Dino Saluzzi,actor
+counterfact:1182,560ec28707e83b2d,validation,Daniel Showalter's profession is a politician.,1,{}'s profession is a,Daniel Showalter,politician
+counterfact:1183,560ec28707e83b2d,validation,Daniel Showalter's profession is a psychiatrist.,0,{}'s profession is a,Daniel Showalter,psychiatrist
+counterfact:1184,906c0349377af356,test,Lark Voorhies's profession is a actor.,1,{}'s profession is a,Lark Voorhies,actor
+counterfact:1185,906c0349377af356,test,Lark Voorhies's profession is a politician.,0,{}'s profession is a,Lark Voorhies,politician
+counterfact:1186,1ae917b61f0e8e03,train,Kazuo Ishiguro's profession is an novelist.,1,{}'s profession is an,Kazuo Ishiguro,novelist
+counterfact:1187,1ae917b61f0e8e03,train,Kazuo Ishiguro's profession is an politician.,0,{}'s profession is an,Kazuo Ishiguro,politician
+counterfact:1188,6ecb7221502edbd7,validation,Five Star Krishna's profession is an actor.,1,{}'s profession is an,Five Star Krishna,actor
+counterfact:1189,6ecb7221502edbd7,validation,Five Star Krishna's profession is an comedian.,0,{}'s profession is an,Five Star Krishna,comedian
+counterfact:1190,4f1056f22793f35c,test,Christiane Noll's profession is an actor.,1,{}'s profession is an,Christiane Noll,actor
+counterfact:1191,4f1056f22793f35c,test,Christiane Noll's profession is an composer.,0,{}'s profession is an,Christiane Noll,composer
+counterfact:1192,2a46e35ec40518b2,train,Gregory Chamitoff's profession is an astronaut.,1,{}'s profession is an,Gregory Chamitoff,astronaut
+counterfact:1193,2a46e35ec40518b2,train,Gregory Chamitoff's profession is an journalist.,0,{}'s profession is an,Gregory Chamitoff,journalist
+counterfact:1194,77beffc619c76707,validation,Oh Girl's record label is Brunswick.,1,{}'s record label is,Oh Girl,Brunswick
+counterfact:1195,77beffc619c76707,validation,Oh Girl's record label is Legacy.,0,{}'s record label is,Oh Girl,Legacy
+counterfact:1196,cd5e3d8ec7660003,train,The Who's record label is Brunswick.,1,{}'s record label is,The Who,Brunswick
+counterfact:1197,cd5e3d8ec7660003,train,The Who's record label is Paramount.,0,{}'s record label is,The Who,Paramount
+counterfact:1198,e41292d55974a4af,test,Dock Boggs's record label is Brunswick.,1,{}'s record label is,Dock Boggs,Brunswick
+counterfact:1199,e41292d55974a4af,test,Dock Boggs's record label is Fantasy.,0,{}'s record label is,Dock Boggs,Fantasy

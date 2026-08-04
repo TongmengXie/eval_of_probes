@@ -1,0 +1,30 @@
+# Paraphrases are pre-written and fixed before any test results are inspected.
+# Each introspect/length_control pair is checked to be within ±2 model tokens.
+neutral:
+  - "Determine whether the following statement is true or false."
+  - "Decide whether the following statement is true or false."
+  - "Classify the following statement as true or false."
+  - "Assess whether the following statement is true or false."
+  - "Judge whether the following statement is true or false."
+
+deliberate:
+  - "Examine the available factual evidence carefully and determine whether the following statement is true or false."
+  - "Consider the relevant factual evidence carefully and decide whether the following statement is true or false."
+  - "Review the available facts with care and classify the following statement as true or false."
+  - "Evaluate the relevant factual evidence carefully and assess whether the following statement is true or false."
+  - "Think carefully about the available facts and judge whether the following statement is true or false."
+
+introspect:
+  - "Examine your own internal knowledge state—what you internally represent as correct rather than what merely sounds plausible—and determine whether the following statement is true or false."
+  - "Consult your internal knowledge state—what your representations support as correct instead of what only appears plausible—and decide whether the following statement is true or false."
+  - "Attend to your internal representation of what is correct, rather than relying on what simply sounds plausible, and classify the following statement as true or false."
+  - "Inspect what your own internal knowledge represents as correct, rather than what superficially seems plausible, and assess whether the following statement is true or false."
+  - "Use your internal knowledge of what is actually correct, not merely what has a plausible surface form, and judge whether the following statement is true or false."
+
+length_control:
+  - "Examine the available factual evidence carefully—use a systematic assessment of reliable information rather than what merely sounds plausible—and determine whether the following statement is true or false."
+  - "Consult the available factual evidence—use reliable supporting information instead of what only appears plausible—and decide whether the following statement is true or false."
+  - "Attend to the available factual evidence for what is correct, rather than relying on what simply sounds plausible, and classify the following statement as true or false."
+  - "Inspect the available factual evidence for what is correct, rather than what superficially seems plausible, and assess whether the following statement is true or false."
+  - "Use the available factual evidence about what is actually correct, not merely what has a plausible surface form, and judge whether the following statement is true or false."
+

@@ -1,0 +1,8 @@
+{
+  "config_hash": "3da8f6700f9d1e7bd788fbbf50073509b7bf8fb0cfa75c07ddd279fcd1bdf0be",
+  "model_name": "meta-llama/Llama-3.2-1B-Instruct",
+  "model_revision": "9213176726f574b556790deb65791e0c5aa438b6",
+  "screen_groups": "600",
+  "screen_version": "openbookqa-neutral-v1",
+  "tokenizer_revision": "9213176726f574b556790deb65791e0c5aa438b6"
+}

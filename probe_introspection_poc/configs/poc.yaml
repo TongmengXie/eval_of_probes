@@ -1,0 +1,69 @@
+run_name: llama32_1b_prompt_probe_poc
+seed: 42
+system_prompt: "Answer the user's factual classification request accurately."
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  splits: data/splits.json
+  rendered_dir: data/rendered
+  activation_dir: outputs/activations
+  metrics_dir: outputs/metrics
+  figures_dir: outputs/figures
+  manifest: outputs/run_manifest.json
+
+datasets:
+  primary: cities
+  replication: larger_than
+  sources:
+    cities:
+      url: https://raw.githubusercontent.com/saprmarks/geometry-of-truth/main/datasets/cities.csv
+      filename: cities.csv
+      group_columns: [city]
+    larger_than:
+      url: https://raw.githubusercontent.com/saprmarks/geometry-of-truth/main/datasets/larger_than.csv
+      filename: larger_than.csv
+      unordered_group_columns: [n1, n2]
+  split:
+    train: 0.60
+    validation: 0.20
+    test: 0.20
+
+# The smallest usable causal LM already present locally. The 8B model is
+# intentionally deferred because this machine has only 17 GB free and no GPU.
+model:
+  name: meta-llama/Llama-3.2-1B-Instruct
+  revision: 9213176726f574b556790deb65791e0c5aa438b6
+  tokenizer_revision: 9213176726f574b556790deb65791e0c5aa438b6
+  local_files_only: true
+  device: auto
+  dtype: bfloat16
+  batch_size: 2
+  max_length: 256
+  add_generation_prompt: true
+  template_date: "30 Jul 2026"
+  answer_variants:
+    "true": [" True", "True"]
+    "false": [" False", "False"]
+
+extraction:
+  positions: [statement_last, prompt_last]
+  storage_dtype: float16
+  minimum_free_gb_after_write: 4
+  smoke_examples: 100
+  smoke_paraphrases: 1
+
+probe:
+  c_grid: [0.0001, 0.001, 0.01, 0.1, 1.0, 10.0]
+  max_iter: 3000
+  bootstrap_samples: 10000
+  ece_bins: 10
+
+plot:
+  font_size: 11
+  dpi: 180
+  palette:
+    neutral: "#4C78A8"
+    deliberate: "#59A14F"
+    length_control: "#F28E2B"
+    introspect: "#E15759"

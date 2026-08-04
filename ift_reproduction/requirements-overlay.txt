@@ -1,0 +1,8 @@
+# Additive requirements for the existing CUDA PyTorch environment.
+# The released repository does not pin these packages, but its source imports
+# PEFT/Accelerate and optionally lm-evaluation-harness.
+accelerate==1.7.0
+peft==0.15.2
+datasets==3.6.0
+lm_eval==0.4.8
+

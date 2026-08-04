@@ -1,0 +1,18 @@
+{
+  "eligible_paired_groups": 15599,
+  "examples": 1200,
+  "group_split_counts": {
+    "test": 148,
+    "train": 304,
+    "validation": 148
+  },
+  "label_counts": {
+    "0": 600,
+    "1": 600
+  },
+  "maximum_prompt_tokens": 77,
+  "relations": 147,
+  "requested_groups": 600,
+  "selected_groups": 600,
+  "source_rows": 31964
+}

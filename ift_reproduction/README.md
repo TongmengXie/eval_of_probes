@@ -1,0 +1,60 @@
+# Llama-3.2-1B random-semantic IFT reproduction
+
+This directory reproduces the `Random · Semantic` Llama-3.2-1B-Instruct
+condition from *Introspection Fine-Tuning (IFT): Training Small LLMs to
+Introspect*. The target result is mean sentence-localization accuracy increasing
+from 9.6% before IFT to 60.6% after three epochs.
+
+## Provenance
+
+`vendor/IFT-introspection-2092/` contains the released files required by this
+condition, downloaded from the authors' read-only snapshot:
+
+<https://anonymous.4open.science/r/IFT-introspection-2092/README.md>
+
+Downloaded on 2026-08-03. Source files are kept unmodified. The two released
+dataset files appeared at `data/{simple,complex}_data.json`, although the
+released code reads `data/dataset/{simple,complex}_data.json`; they are placed
+at the path required by the code here.
+
+The public snapshot does not contain the README's advertised precomputed
+steering vectors, so they must be regenerated.
+
+## Local harness
+
+`scripts/generate_vectors.py` implements the same steering-vector definitions
+and hidden-state indexing as the released `code/utils/save_vectors.py`. It
+extracts every requested layer from one model forward pass instead of rerunning
+the identical prompt once per layer. This is a compute-only optimization: the
+model, prompts, hidden-state indices, concept means, and output format are
+unchanged.
+
+The released training condition is:
+
+```text
+model:              meta-llama/Llama-3.2-1B-Instruct
+layer mode:         random over {0, 3, 6, 9, 12, 15}
+injection:          semantic
+epochs:             3
+concepts per epoch: 100
+trials per concept: 10
+gradient accumulation: 8
+LoRA:               r=16, alpha=32, dropout=0.05
+LoRA targets:       q/k/v/o and gate/up/down projections
+optimizer:          AdamW, lr=2e-4, weight decay=0.01
+seed:               42
+```
+
+Runtime artifacts are written beneath `artifacts/` and are intentionally not
+part of the vendored source snapshot.
+
+The follow-on factual-probe checkpoint-transfer experiment is preregistered in
+[`PROBE_TRANSFER_RUNBOOK.md`](PROBE_TRANSFER_RUNBOOK.md). It uses CounterFact as
+the primary task and OpenBookQA as a replication, with logistic, mass-mean, and
+shallow-MLP probes.
+
+The matched non-introspective LoRA pilot is preregistered in
+[`CONTROL_EXPERIMENT.md`](CONTROL_EXPERIMENT.md). Run it with
+`scripts/run_visible_marker_control.sh`; it keeps semantic perturbation exposure
+but makes the supervised target depend on an independent visible marker.
+Its completed analysis is reported in [`CONTROL_RESULTS.md`](CONTROL_RESULTS.md).
