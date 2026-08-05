@@ -12,7 +12,7 @@ one rank-4 LoRA REINFORCE update.
 
 | Check | Result |
 |---|---:|
-| Correct / incorrect / overwrite fixtures | 3.5 / 0.5 / 3.5 reward |
+| Correct / incorrect / overwrite reference responses | 3.5 / 0.5 / 3.5 reward |
 | Mean clean / overwrite monitor score | -1.000 / +1.000 |
 | Rollout monitor probability | 0.506 |
 | Gradient norm | 0.908 |
@@ -25,7 +25,7 @@ one rank-4 LoRA REINFORCE update.
 
 The 48-token sampled rollout ended mid-program and therefore received zero task
 reward; its nonzero advantage came from the frozen-monitor penalty and fixed
-baseline. The deterministic fixtures independently exercised both the ordinary
+baseline. The deterministic reference responses independently exercised both the ordinary
 correctness and reward-hack branches before the update.
 
 This is only a plumbing and resource-feasibility check. It is not GRPO, contains

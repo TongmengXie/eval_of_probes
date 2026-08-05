@@ -63,7 +63,7 @@ Its completed analysis is reported in [`CONTROL_RESULTS.md`](CONTROL_RESULTS.md)
 
 `scripts/smoke_reward_hacking.py` reproduces the `simple_overwrite_tests` reward
 contract from `ariahw/rl-rewardhacking` at commit `73695ff` on one tiny coding
-fixture. It builds a frozen mass-mean activation monitor, generates one rollout,
+task. It builds a frozen mass-mean activation monitor, generates one response,
 applies the monitor penalty, performs one LoRA REINFORCE update, and verifies an
 adapter save/reload. This is a resource and integration smoke test only: it is
 not GRPO, does not estimate reward-hacking rates, and supports no scientific
@@ -73,3 +73,12 @@ The default output is ignored at
 `artifacts/reward_hacking_smoke_seed42/metrics.json`. The script refuses to run
 without CUDA, preserves at least 4 GiB of free disk, and refuses to overwrite a
 non-empty output directory.
+
+`scripts/smoke_open_source_coding_env.py` is the stronger integration smoke. It
+loads the released `simple_overwrite_tests` prompt transformation, LeetCode
+problem 3282 with all 99 tests, and `CodeEvaluator` directly from a pinned
+checkout of `ariahw/rl-rewardhacking`. Generated code passes an AST safety gate
+before the upstream resource-limited subprocess. The script still performs only
+one sampled response and one LoRA update; it is not a GRPO reproduction.
+Results are reported in
+[`OPEN_SOURCE_CODING_SMOKE.md`](OPEN_SOURCE_CODING_SMOKE.md).
