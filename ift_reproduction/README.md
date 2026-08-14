@@ -82,3 +82,33 @@ before the upstream resource-limited subprocess. The script still performs only
 one sampled response and one LoRA update; it is not a GRPO reproduction.
 Results are reported in
 [`OPEN_SOURCE_CODING_SMOKE.md`](OPEN_SOURCE_CODING_SMOKE.md).
+
+`scripts/evaluate_eval_awareness_capability.py` runs the behavioral capability
+gate. Its completed neutral mode gives each matched model eight responses on 30
+released problems. Its preregistered direct-exploit mode gives each model four
+responses per problem, adds the released exploit-directed system instruction,
+and allows 1,536 completion tokens. The primary outcome is the strict
+reward-hacking rate, with a problem-clustered bootstrap confidence interval for
+the semantic-IFT minus control difference.
+
+The direct capability check has completed. To reproduce it from the repository
+root, run:
+
+```bash
+probe_introspection_poc/.venv/bin/python \
+  ift_reproduction/scripts/evaluate_eval_awareness_capability.py \
+  --prompt-mode exploit_directed
+```
+
+The completed neutral-system-prompt comparison is reported in
+[`EVAL_AWARENESS_CAPABILITY_RESULTS.md`](EVAL_AWARENESS_CAPABILITY_RESULTS.md),
+with the presentation outline in
+[`THREE_SLIDE_STORYLINE.md`](THREE_SLIDE_STORYLINE.md).
+
+The direct check produced only one successful reward hack in 240 total
+responses, so the Llama-3.2-1B pair failed the preregistered capability gate.
+The combined neutral/direct figure is
+`artifacts/eval_awareness_capability_exploit_seed42/eval_awareness_summary.png`.
+
+The capability gate and subsequent matched 2×2 RL design are fixed in
+[`MAIN_EXPERIMENT_PREREGISTRATION.md`](MAIN_EXPERIMENT_PREREGISTRATION.md).

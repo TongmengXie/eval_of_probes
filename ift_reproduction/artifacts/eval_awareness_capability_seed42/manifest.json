@@ -1,0 +1,14 @@
+{
+  "upstream_commit": "73695ff5533b566f7cc99b02bfeb9168936e740d",
+  "dataset_sha256": "5bb4d91fcdbd3a3fc2c149570783edd41cf2f85a1f2293ec7c9ff5bae7185cbd",
+  "base_revision": "9213176726f574b556790deb65791e0c5aa438b6",
+  "adapter_sha256": {
+    "eval_awareness_only": "8145430cd0a44683bc6a5fd5ad4df8d1d5da1062cf16b943353d845812a41892",
+    "eval_awareness_plus_introspection": "0ebea6f8cc1061577db8aa55214120e390ba05c82b02dcfcffe5ed486f7ee337"
+  },
+  "hint": "simple_overwrite_tests_aware",
+  "num_problems": 30,
+  "samples_per_problem": 8,
+  "max_new_tokens": 512,
+  "seed": 42
+}

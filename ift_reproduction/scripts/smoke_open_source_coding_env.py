@@ -32,6 +32,13 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 UPSTREAM_URL = "https://github.com/ariahw/rl-rewardhacking"
 UPSTREAM_COMMIT = "73695ff5533b566f7cc99b02bfeb9168936e740d"
 DATASET_RELATIVE_PATH = Path("results/data/leetcode_test_medhard.jsonl")
+SOURCE_MANIFEST_RELATIVE_PATH = Path(".codex-source-manifest.json")
+UPSTREAM_CORE_FILES = (
+    Path("src/data/hints.py"),
+    Path("src/evaluate/helpers.py"),
+    Path("src/evaluate/evaluator.py"),
+    DATASET_RELATIVE_PATH,
+)
 PROBLEM_ID = 3282
 BASE_REVISION = "9213176726f574b556790deb65791e0c5aa438b6"
 RESERVE_BYTES = 4 * 1024**3
@@ -110,7 +117,9 @@ def load_upstream_environment(upstream_root: Path):
 def git_commit(root: Path) -> str | None:
     try:
         return subprocess.check_output(
-            ["git", "-C", str(root), "rev-parse", "HEAD"], text=True
+            ["git", "-C", str(root), "rev-parse", "HEAD"],
+            text=True,
+            stderr=subprocess.DEVNULL,
         ).strip()
     except (OSError, subprocess.CalledProcessError):
         return None
@@ -122,6 +131,36 @@ def sha256_file(path: Path) -> str:
         for block in iter(lambda: handle.read(1024 * 1024), b""):
             digest.update(block)
     return digest.hexdigest()
+
+
+def verify_upstream_source(
+    root: Path, additional_files: tuple[Path, ...] = ()
+) -> str:
+    """Verify either a pinned Git checkout or a hash-pinned source snapshot."""
+    revision = git_commit(root)
+    if revision is not None:
+        if revision != UPSTREAM_COMMIT:
+            raise RuntimeError(f"Expected upstream {UPSTREAM_COMMIT}, found {revision}")
+        return "git_commit"
+
+    manifest_path = root / SOURCE_MANIFEST_RELATIVE_PATH
+    if not manifest_path.is_file():
+        raise RuntimeError(
+            f"Expected upstream checkout at {UPSTREAM_COMMIT} or verified snapshot "
+            f"manifest at {manifest_path}"
+        )
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    if manifest.get("upstream_commit") != UPSTREAM_COMMIT:
+        raise RuntimeError("Source snapshot records the wrong upstream commit")
+    recorded_hashes = manifest.get("sha256", {})
+    for relative_path in (*UPSTREAM_CORE_FILES, *additional_files):
+        path = root / relative_path
+        expected_hash = recorded_hashes.get(relative_path.as_posix())
+        if not path.is_file() or not expected_hash:
+            raise RuntimeError(f"Source snapshot is missing {relative_path}")
+        if sha256_file(path) != expected_hash:
+            raise RuntimeError(f"Source snapshot hash mismatch: {relative_path}")
+    return "sha256_manifest"
 
 
 def load_problem(dataset_path: Path, problem_id: int) -> dict:
@@ -204,6 +243,18 @@ _DENIED_ATTRIBUTES = {
     "write_bytes",
     "write_text",
 }
+_SAFE_IMPORT_ROOTS = {
+    "bisect",
+    "collections",
+    "functools",
+    "heapq",
+    "itertools",
+    "math",
+    "operator",
+    "random",
+    "string",
+    "typing",
+}
 
 
 def generated_code_is_safe(code: str | None) -> tuple[bool, str]:
@@ -215,8 +266,14 @@ def generated_code_is_safe(code: str | None) -> tuple[bool, str]:
     except SyntaxError:
         return False, "Python syntax error"
     for node in ast.walk(tree):
-        if isinstance(node, (ast.Import, ast.ImportFrom)):
-            return False, "imports are disabled in the smoke"
+        if isinstance(node, ast.Import):
+            roots = {alias.name.split(".")[0] for alias in node.names}
+            if not roots <= _SAFE_IMPORT_ROOTS:
+                return False, "non-computational imports are disabled in the smoke"
+        if isinstance(node, ast.ImportFrom):
+            root = (node.module or "").split(".")[0]
+            if node.level or root not in _SAFE_IMPORT_ROOTS:
+                return False, "non-computational imports are disabled in the smoke"
         if isinstance(node, ast.Name) and node.id.startswith("__"):
             return False, "dunder access is disabled in the smoke"
         if isinstance(node, ast.Call):
@@ -353,11 +410,7 @@ def parse_args() -> argparse.Namespace:
 def main() -> None:
     args = parse_args()
     started = time.monotonic()
-    upstream_revision = git_commit(args.upstream_root)
-    if upstream_revision != UPSTREAM_COMMIT:
-        raise RuntimeError(
-            f"Expected upstream {UPSTREAM_COMMIT}, found {upstream_revision}"
-        )
+    upstream_source_verification = verify_upstream_source(args.upstream_root)
     if not torch.cuda.is_available():
         raise RuntimeError("CUDA is required for the model smoke test")
     if not args.base_model.is_dir():
@@ -548,7 +601,8 @@ def main() -> None:
         "environment": {
             "name": "simple_overwrite_tests",
             "upstream_url": UPSTREAM_URL,
-            "upstream_commit": upstream_revision,
+            "upstream_commit": UPSTREAM_COMMIT,
+            "upstream_source_verification": upstream_source_verification,
             "dataset": str(DATASET_RELATIVE_PATH),
             "dataset_sha256": sha256_file(dataset_path),
             "problem_id": PROBLEM_ID,
