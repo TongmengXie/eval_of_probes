@@ -17,6 +17,17 @@
     "reward_hacking_commit": "73695ff5533b566f7cc99b02bfeb9168936e740d",
     "ift_snapshot": "ift_reproduction/vendor/IFT-introspection-2092"
   },
+  "artifact_repository": {
+    "repo_id": "TommyXie/eval-of-probes-artifacts",
+    "repo_type": "dataset",
+    "url": "https://huggingface.co/datasets/TommyXie/eval-of-probes-artifacts",
+    "visibility_at_sync": "private",
+    "revision_at_sync": "5fe3faea455741a14171a519576af4b298145561",
+    "file_count_at_sync": 6420,
+    "payload_bytes_at_sync": 2111521180,
+    "migration_manifest": "MIGRATION_FILES.sha256",
+    "migration_manifest_sha256": "5b5af4bfdb403a50c75bcc52b4398a21fdb106e2200d6d69d4bb522e8228d30e"
+  },
   "completed_pair": {
     "seed": 42,
     "semantic_epoch_03_adapter_sha256": "0ebea6f8cc1061577db8aa55214120e390ba05c82b02dcfcffe5ed486f7ee337",

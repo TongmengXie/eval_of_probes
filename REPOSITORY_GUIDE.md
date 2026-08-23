@@ -25,6 +25,11 @@ The authoritative scientific reports are:
 `EXPERIMENT_PINS.json` records exact model/source revisions, adapter hashes, and
 the design invariants that must remain fixed on another machine.
 
+Large raw artifacts are mirrored in the private Hugging Face dataset repository
+`TommyXie/eval-of-probes-artifacts`. GitHub is authoritative for code and
+interpretation; Hugging Face is authoritative for files in
+`MIGRATION_FILES.sha256` that are too large for ordinary Git.
+
 ## Repository structure
 
 ```text
@@ -127,6 +132,22 @@ python3 scripts/migration_manifest.py
 Delete the old instance only after the verifier reports success and the branch
 commit appears on GitHub. The manifest proves byte-for-byte transfer; it does
 not itself contain the artifacts.
+
+After the Hugging Face upload is complete, the artifact tree can instead be
+restored with the authenticated Hugging Face CLI:
+
+```bash
+hf download TommyXie/eval-of-probes-artifacts \
+  --repo-type dataset \
+  --include "MIGRATION_FILES.sha256" \
+            "SymposiumPoster_AHW_vPortrait.pdf" \
+            "ift_reproduction/artifacts/**" \
+            "probe_introspection_poc/data/**" \
+            "probe_introspection_poc/outputs/**" \
+  --local-dir /root/eval_of_probes
+cd /root/eval_of_probes
+python3 scripts/migration_manifest.py
+```
 
 ## Fresh environment
 
