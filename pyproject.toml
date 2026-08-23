@@ -1,0 +1,35 @@
+[project]
+name = "eval-of-probes"
+version = "0.1.0"
+description = "Reproducible environments for the prompt, IFT, and eval-awareness probe experiments"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "accelerate==1.7.0",
+  "datasets==3.6.0",
+  "huggingface-hub==0.36.2",
+  "jinja2==3.1.6",
+  "lm-eval==0.4.8",
+  "matplotlib==3.10.3",
+  "numpy==2.2.6",
+  "pandas==2.2.3",
+  "peft==0.15.2",
+  "pyyaml==6.0.2",
+  "safetensors==0.5.3",
+  "scikit-learn==1.6.1",
+  "scipy==1.15.3",
+  "seaborn==0.13.2",
+  "torch==2.7.1",
+  "transformers==4.53.2",
+]
+
+[dependency-groups]
+dev = ["pytest==8.4.1"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+pythonpath = ["probe_introspection_poc"]
+testpaths = ["probe_introspection_poc/tests", "ift_reproduction/tests"]
+

@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-WORKSPACE=/root/eval_of_probes
-PYTHON=${WORKSPACE}/probe_introspection_poc/.venv/bin/python
+WORKSPACE=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)
+PYTHON=${PYTHON:-${WORKSPACE}/.venv/bin/python}
+BASE=${BASE_MODEL_PATH:-meta-llama/Llama-3.2-1B-Instruct}
 OUTPUT=${WORKSPACE}/ift_reproduction/artifacts/probe_transfer
 
 cd "${WORKSPACE}"
@@ -19,7 +20,7 @@ while true; do
 done
 
 echo "[$(date --iso-8601=seconds)] Starting checkpoint activation extraction"
-"${PYTHON}" ift_reproduction/scripts/extract_probe_transfer.py
+"${PYTHON}" ift_reproduction/scripts/extract_probe_transfer.py --base-model "${BASE}"
 
 echo "[$(date --iso-8601=seconds)] Starting probe analysis"
 "${PYTHON}" ift_reproduction/scripts/analyze_probe_transfer.py
@@ -28,4 +29,3 @@ echo "[$(date --iso-8601=seconds)] Plotting results"
 MPLCONFIGDIR=/tmp/ift_probe_mpl "${PYTHON}" ift_reproduction/scripts/plot_probe_transfer.py
 
 echo "[$(date --iso-8601=seconds)] Probe-transfer pipeline complete"
-

@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-WORKSPACE=/root/eval_of_probes
-PYTHON=${WORKSPACE}/probe_introspection_poc/.venv/bin/python
-BASE=/root/.cache/huggingface/hub/models--meta-llama--Llama-3.2-1B-Instruct/snapshots/9213176726f574b556790deb65791e0c5aa438b6
+WORKSPACE=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)
+PYTHON=${PYTHON:-${WORKSPACE}/.venv/bin/python}
+BASE=${BASE_MODEL_PATH:-meta-llama/Llama-3.2-1B-Instruct}
 VECTORS=${WORKSPACE}/ift_reproduction/artifacts/vectors/llama_1b
 TRAIN_OUTPUT=${WORKSPACE}/ift_reproduction/artifacts/visible_marker_control_seed42
 PROBE_OUTPUT=${WORKSPACE}/ift_reproduction/artifacts/probe_transfer_visible_marker_seed42
@@ -38,6 +38,7 @@ echo "[$(date --iso-8601=seconds)] Training yoked visible-marker control"
 
 echo "[$(date --iso-8601=seconds)] Extracting fixed factual-task activations"
 "${PYTHON}" ift_reproduction/scripts/extract_probe_transfer.py \
+    --base-model "${BASE}" \
     --adapters-root "${TRAIN_OUTPUT}" \
     --output-root "${PROBE_OUTPUT}" 2>&1 | tee "${PROBE_OUTPUT}/extract.log"
 

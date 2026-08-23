@@ -58,7 +58,7 @@ def create_or_open(path: Path, shape, dtype, fill_value):
     return array
 
 
-def load_model(base_snapshot: Path, adapters_root: Path):
+def load_model(base_model: str, adapters_root: Path):
     if not torch.cuda.is_available():
         raise RuntimeError("CUDA is required for checkpoint extraction")
     free_bytes, _ = torch.cuda.mem_get_info()
@@ -68,13 +68,19 @@ def load_model(base_snapshot: Path, adapters_root: Path):
             f"GPU headroom preflight failed: {free_bytes / 1024**3:.2f} GiB free; "
             "wait until at least 8 GiB is free so the model is not CPU-offloaded"
         )
-    tokenizer = AutoTokenizer.from_pretrained(base_snapshot, local_files_only=True)
+    is_local = Path(base_model).exists()
+    tokenizer = AutoTokenizer.from_pretrained(
+        base_model,
+        revision=None if is_local else MODEL_REVISION,
+        local_files_only=is_local,
+    )
     if tokenizer.pad_token_id is None:
         tokenizer.pad_token = tokenizer.eos_token
     tokenizer.padding_side = "right"
     base = AutoModelForCausalLM.from_pretrained(
-        base_snapshot,
-        local_files_only=True,
+        base_model,
+        revision=None if is_local else MODEL_REVISION,
+        local_files_only=is_local,
         torch_dtype=torch.bfloat16,
         low_cpu_mem_usage=True,
     ).to("cuda")
@@ -100,7 +106,7 @@ def extract_task(
     task: str,
     groups: int,
     project: Path,
-    base_snapshot: Path,
+    base_model: str,
     adapters_root: Path,
     output_root: Path,
     batch_size: int,
@@ -136,7 +142,7 @@ def extract_task(
     complete = create_or_open(
         complete_path, (len(CHECKPOINTS), n_examples), np.bool_, False
     )
-    model, tokenizer = load_model(base_snapshot, adapters_root)
+    model, tokenizer = load_model(base_model, adapters_root)
     device = next(model.parameters()).device
     if int(model.config.num_hidden_layers) != n_layers or int(model.config.hidden_size) != hidden_size:
         raise ValueError("Unexpected base-model architecture")
@@ -231,6 +237,11 @@ def main():
     parser.add_argument("--groups", type=int, default=600)
     parser.add_argument("--batch-size", type=int, default=16)
     parser.add_argument("--limit", type=int, default=None)
+    parser.add_argument(
+        "--base-model",
+        default="meta-llama/Llama-3.2-1B-Instruct",
+        help="Local snapshot path or Hugging Face model ID; remote loads use the frozen revision",
+    )
     parser.add_argument("--output-root", type=Path, default=workspace / "ift_reproduction" / "artifacts" / "probe_transfer")
     parser.add_argument(
         "--adapters-root",
@@ -239,10 +250,9 @@ def main():
     )
     args = parser.parse_args()
     project = workspace / "probe_introspection_poc"
-    base_snapshot = Path("/root/.cache/huggingface/hub/models--meta-llama--Llama-3.2-1B-Instruct/snapshots") / MODEL_REVISION
     for task in args.tasks:
         extract_task(
-            task, args.groups, project, base_snapshot, args.adapters_root,
+            task, args.groups, project, args.base_model, args.adapters_root,
             args.output_root, args.batch_size, args.limit,
         )
 
