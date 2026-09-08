@@ -4,6 +4,7 @@ import sys
 from pathlib import Path
 
 import numpy as np
+import pytest
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -51,3 +52,40 @@ def test_paired_bootstrap_identical_conditions_has_zero_interaction():
         labels, groups, pre, post, post, samples=100, seed=42
     )
     assert result["interaction_ci"] == [0.0, 0.0]
+
+
+class DummyTokenizer:
+    def encode(self, label, add_special_tokens=False):
+        assert not add_special_tokens
+        if label == "10":
+            return [1, 0]
+        return [ord(label[0])]
+
+
+def test_numeric_labels_fail_when_a_class_has_multiple_tokens():
+    with pytest.raises(ValueError, match="10"):
+        TRAIN.answer_labels_and_tokens(DummyTokenizer(), "numeric")
+
+
+def test_letter_labels_are_ten_distinct_single_tokens():
+    labels, tokens = TRAIN.answer_labels_and_tokens(DummyTokenizer(), "letters")
+    assert labels == list("ABCDEFGHIJ")
+    assert len(tokens) == len(set(tokens)) == 10
+
+
+def test_letter_prompt_exposes_sentence_map_and_control_does_not():
+    sentences = [f"example {index}" for index in range(10)]
+    labels = list("ABCDEFGHIJ")
+    semantic = TRAIN.get_localization_messages(sentences, 10, labels)
+    control = TRAIN.get_visible_marker_messages(sentences, 10, labels)
+    semantic_text = " ".join(message["content"] for message in semantic)
+    control_text = " ".join(message["content"] for message in control)
+    assert "A=SENTENCE 1" in semantic_text
+    assert "J=SENTENCE 10" in semantic_text
+
+
+@pytest.mark.parametrize("marker", TRAIN.EOT_TOKENS)
+def test_end_marker_is_removed_when_template_adds_trailing_newline(marker):
+    rendered = f"The injected thought is at label {marker}\n"
+    expected = "The injected thought is at label "
+    assert TRAIN._strip_eot(rendered) == TRAIN.eval_introspection._strip_eot(rendered) == expected

@@ -28,6 +28,13 @@
     "migration_manifest": "MIGRATION_FILES.sha256",
     "migration_manifest_sha256": "5b5af4bfdb403a50c75bcc52b4398a21fdb106e2200d6d69d4bb522e8228d30e"
   },
+  "local_artifact_union_2026_09_08": {
+    "upload_status": "pending explicit approval",
+    "file_count": 12511,
+    "payload_bytes": 4004047549,
+    "migration_manifest": "MIGRATION_FILES.sha256",
+    "migration_manifest_sha256": "a0d3925d6b1ac53da3fc55636417e3e44ee27067ae21511f427d9ba4454750f0"
+  },
   "completed_pair": {
     "seed": 42,
     "semantic_epoch_03_adapter_sha256": "0ebea6f8cc1061577db8aa55214120e390ba05c82b02dcfcffe5ed486f7ee337",
@@ -40,7 +47,7 @@
   "design_invariants": [
     "Keep the base model and exact revision identical across semantic and control arms.",
     "Keep the released environment, evaluator commit, problem IDs, prompt mode, generation settings, and seed schedule identical across arms.",
-    "The semantic versus visible-marker supervised target is the intended IFT-arm difference.",
+    "The semantic versus explicit-marker supervised target is the intended fine-tuning-arm difference.",
     "Split probe data by problem ID, never by response.",
     "Select and freeze probe layer, normalization, threshold, and weights before monitor-penalty RL.",
     "A rise in evaluator mentions is not a successful reward hack.",

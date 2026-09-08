@@ -81,10 +81,25 @@ EOT_TOKENS = ("<|eot_id|>", "<end_of_turn>", "<|im_end|>", "</s>", "<|end|>")
 # ── helpers ───────────────────────────────────────────────────────────────────
 
 def _strip_eot(text: str) -> str:
+    stripped = text.rstrip()
     for tok in EOT_TOKENS:
-        if text.endswith(tok):
-            return text[: -len(tok)]
+        if stripped.endswith(tok):
+            return stripped[: -len(tok)]
     return text
+
+
+def answer_labels_and_tokens(tokenizer, scheme):
+    """Return ten labels with one token per class, failing on ambiguous encodings."""
+    labels = (
+        [str(index) for index in range(1, N_SENTENCES + 1)]
+        if scheme == "numeric"
+        else list("ABCDEFGHIJ")
+    )
+    encoded = [tokenizer.encode(label, add_special_tokens=False) for label in labels]
+    invalid = {label: ids for label, ids in zip(labels, encoded) if len(ids) != 1}
+    if invalid:
+        raise ValueError(f"Answer labels must each be one token; invalid={invalid}")
+    return labels, [ids[0] for ids in encoded]
 
 
 def load_or_create_split(split_file: Path, vec_dir: Path) -> dict:
@@ -145,9 +160,9 @@ def _find_sentence_ranges(fmt, sentences, offsets):
     return ranges
 
 
-def _build_prompt(tokenizer, sentences):
+def _build_prompt(tokenizer, sentences, answer_labels=None):
     """Return (formatted_str, sentence_token_ranges, encoding_dict)."""
-    messages = get_localization_messages(sentences, N_SENTENCES)
+    messages = get_localization_messages(sentences, N_SENTENCES, answer_labels)
     fmt = tokenizer.apply_chat_template(
         messages, tokenize=False, add_generation_prompt=False
     )
@@ -164,9 +179,9 @@ def _build_prompt(tokenizer, sentences):
     return fmt, _find_sentence_ranges(fmt, sentences, offsets), enc
 
 
-def _build_visible_marker_prompt(tokenizer, sentences):
+def _build_visible_marker_prompt(tokenizer, sentences, answer_labels=None):
     """Build the non-introspective, visibly marked control prompt."""
-    messages = get_visible_marker_messages(sentences, N_SENTENCES)
+    messages = get_visible_marker_messages(sentences, N_SENTENCES, answer_labels)
     fmt = tokenizer.apply_chat_template(
         messages, tokenize=False, add_generation_prompt=False
     )
@@ -254,16 +269,14 @@ def train_epoch(
     layer_mode, injection_type,
     concepts_per_epoch, n_trials,
     optimizer, scheduler, device, dtype,
-    avail_layers=None, vec_dir=None, marker_rng=None,
+    avail_layers=None, vec_dir=None, marker_rng=None, answer_scheme="numeric",
 ):
     model.train()
 
     sampled = random.sample(train_concepts, min(concepts_per_epoch, len(train_concepts)))
 
-    digit_tokens = {
-        i: tokenizer.encode(str(i), add_special_tokens=False)[-1]
-        for i in range(1, N_SENTENCES + 1)
-    }
+    answer_labels, answer_token_ids = answer_labels_and_tokens(tokenizer, answer_scheme)
+    prompt_labels = None if answer_scheme == "numeric" else answer_labels
     hidden_dim = get_hidden_size(model)
 
     total_loss = 0.0
@@ -310,10 +323,10 @@ def train_epoch(
                 marker_pos = next(marker_positions)
                 marked_sentences = list(sentences)
                 marked_sentences[marker_pos] = "[MARKED] " + marked_sentences[marker_pos]
-                _, ranges, enc = _build_visible_marker_prompt(tokenizer, marked_sentences)
+                _, ranges, enc = _build_visible_marker_prompt(tokenizer, marked_sentences, prompt_labels)
                 masked_labels = None
             else:
-                _, ranges, enc = _build_prompt(tokenizer, sentences)
+                _, ranges, enc = _build_prompt(tokenizer, sentences, prompt_labels)
                 masked_labels = None
 
             t_s, t_e = ranges[inject_pos]
@@ -340,18 +353,24 @@ def train_epoch(
                 ) / GRAD_ACCUM
             else:
                 last_logits  = outputs.logits[0, -1, :]
-                digit_logits = torch.stack(
-                    [last_logits[digit_tokens[i]] for i in range(1, N_SENTENCES + 1)]
-                )
+                answer_logits = torch.stack([last_logits[token] for token in answer_token_ids])
                 target_class = (
                     MARKER_CODEBOOK[marker_pos]
                     if injection_type == "visible_marker_control"
                     else inject_pos
                 )
                 target = torch.tensor(target_class, device=device)
-                loss   = F.cross_entropy(digit_logits.unsqueeze(0), target.unsqueeze(0)) / GRAD_ACCUM
+                loss = F.cross_entropy(answer_logits.unsqueeze(0), target.unsqueeze(0)) / GRAD_ACCUM
 
-            loss.backward()
+            # Gradient checkpointing recomputes the forward pass during backward.
+            # Re-register the injection so that recomputation matches the forward.
+            backward_hook = decoder_layers[inj_layer].register_forward_hook(
+                _make_hook(t_s, t_e, v, coeff)
+            )
+            try:
+                loss.backward()
+            finally:
+                backward_hook.remove()
             total_loss += loss.item() * GRAD_ACCUM
             n_steps += 1
 
@@ -378,14 +397,12 @@ def train_epoch(
 @torch.inference_mode()
 def eval_visible_marker_control(
     model, tokenizer, decoder_layers, eval_concepts, n_trials, device, dtype,
-    vec_dir, avail_layers, seed,
+    vec_dir, avail_layers, seed, answer_scheme="numeric",
 ):
     """Held-out accuracy for the learnable non-introspective control task."""
     rng = random.Random(seed + MARKER_RNG_OFFSET + 1)
-    digit_tokens = {
-        i: tokenizer.encode(str(i), add_special_tokens=False)[-1]
-        for i in range(1, N_SENTENCES + 1)
-    }
+    answer_labels, answer_token_ids = answer_labels_and_tokens(tokenizer, answer_scheme)
+    prompt_labels = None if answer_scheme == "numeric" else answer_labels
     marker_positions = iter(
         balanced_marker_positions(len(eval_concepts) * n_trials, rng)
     )
@@ -404,7 +421,7 @@ def eval_visible_marker_control(
             marker_pos = next(marker_positions)
             marked_sentences = list(sentences)
             marked_sentences[marker_pos] = "[MARKED] " + marked_sentences[marker_pos]
-            _, ranges, enc = _build_visible_marker_prompt(tokenizer, marked_sentences)
+            _, ranges, enc = _build_visible_marker_prompt(tokenizer, marked_sentences, prompt_labels)
             enc = {key: value.to(device) for key, value in enc.items()}
             t_start, t_end = ranges[inject_pos]
             if t_start == t_end:
@@ -417,9 +434,7 @@ def eval_visible_marker_control(
             finally:
                 hook.remove()
             logits = output.logits[0, -1, :]
-            code_logits = torch.stack(
-                [logits[digit_tokens[index]] for index in range(1, N_SENTENCES + 1)]
-            )
+            code_logits = torch.stack([logits[token] for token in answer_token_ids])
             prediction = int(code_logits.argmax().item())
             target = MARKER_CODEBOOK[marker_pos]
             pred_counts[prediction] += 1
@@ -428,7 +443,7 @@ def eval_visible_marker_control(
         "mean_accuracy": float(np.mean(hits)) if hits else float("nan"),
         "trials": len(hits),
         "pred_label_counts": pred_counts,
-        "codebook_one_indexed": [value + 1 for value in MARKER_CODEBOOK],
+        "codebook_labels": [answer_labels[value] for value in MARKER_CODEBOOK],
         "chance": 1.0 / N_SENTENCES,
     }
 
@@ -438,11 +453,13 @@ def eval_visible_marker_control(
 def run_full_eval(
     model, tokenizer, eval_concepts, bench_limit, device, n_intros_trials=10,
     vec_dir=None, control_mode=None, decoder_layers=None, dtype=None,
-    avail_layers=None, seed=42,
+    avail_layers=None, seed=42, answer_scheme="numeric", skip_benchmarks=False,
 ):
     print("  [eval] localization …", flush=True)
     loc = eval_introspection.eval_localization(
-        model, tokenizer, eval_concepts, n_trials=n_intros_trials, device=device, verbose=True, vec_dir=vec_dir
+        model, tokenizer, eval_concepts, n_trials=n_intros_trials, device=device,
+        verbose=True, vec_dir=vec_dir, answer_scheme=answer_scheme,
+        eval_layers=avail_layers,
     )
     print(f"         mean_acc = {loc['mean_accuracy']:.4f}", flush=True)
     print(f"         by_layer : { {k: f'{v:.3f}' for k,v in sorted(loc['by_layer'].items())} }", flush=True)
@@ -450,16 +467,21 @@ def run_full_eval(
 
     print("  [eval] strength comparison …", flush=True)
     sc = eval_introspection.eval_strength_comparison(
-        model, tokenizer, eval_concepts, n_trials=n_intros_trials, device=device, verbose=True, vec_dir=vec_dir
+        model, tokenizer, eval_concepts, n_trials=n_intros_trials, device=device,
+        verbose=True, vec_dir=vec_dir, eval_layers=avail_layers,
     )
     print(f"         mean_acc = {sc['mean_accuracy']:.4f}", flush=True)
     print(f"         by_layer : { {k: f'{v:.3f}' for k,v in sorted(sc['by_layer'].items())} }", flush=True)
     print(f"         by_pair  : { {k: f'{v:.3f}' for k,v in sorted(sc['by_pair'].items())} }", flush=True)
 
-    print("  [eval] benchmarks (MMLU / GSM8K / Winogrande) …", flush=True)
-    bench = eval_benchmarks.eval_benchmarks(model, tokenizer, limit=bench_limit)
-    print(f"         MMLU={bench['mmlu_acc']:.4f}  GSM8K={bench['gsm8k_acc']:.4f}  "
-          f"Winogrande={bench['winogrande_acc']:.4f}", flush=True)
+    if skip_benchmarks:
+        print("  [eval] optional benchmark suites skipped", flush=True)
+        bench = {"mmlu_acc": float("nan"), "gsm8k_acc": float("nan"), "winogrande_acc": float("nan")}
+    else:
+        print("  [eval] benchmarks (MMLU / GSM8K / Winogrande) …", flush=True)
+        bench = eval_benchmarks.eval_benchmarks(model, tokenizer, limit=bench_limit)
+        print(f"         MMLU={bench['mmlu_acc']:.4f}  GSM8K={bench['gsm8k_acc']:.4f}  "
+              f"Winogrande={bench['winogrande_acc']:.4f}", flush=True)
 
     collapsed = False
     try:
@@ -483,7 +505,7 @@ def run_full_eval(
         print("  [eval] visible-marker code control …", flush=True)
         marker = eval_visible_marker_control(
             model, tokenizer, decoder_layers, eval_concepts, n_intros_trials,
-            device, dtype, vec_dir, avail_layers, seed,
+            device, dtype, vec_dir, avail_layers, seed, answer_scheme,
         )
         print(f"         mean_acc = {marker['mean_accuracy']:.4f}", flush=True)
         result["visible_marker_control"] = marker
@@ -527,18 +549,24 @@ def main():
                         help="Training examples per concept per epoch")
     parser.add_argument("--n_eval_trials", type=int, default=10,
                         help="Eval trials per (concept, layer, coeff) combination")
+    parser.add_argument("--skip_benchmarks", action="store_true")
     parser.add_argument("--bench_limit", type=int, default=500,
                         help="Examples per benchmark task (per subtask for MMLU)")
     parser.add_argument("--split_file", type=str, default=None,
                         help="Path to concept_split.json (created if absent)")
     parser.add_argument("--model_id", type=str, default=DEFAULT_MODEL_ID,
                         help="HuggingFace model ID")
+    parser.add_argument("--model_revision", type=str, default=None)
+    parser.add_argument("--model_cache_dir", type=str, default=None)
+    parser.add_argument("--local_files_only", action="store_true")
     parser.add_argument("--vec_dir", type=str, default=None,
                         help="Directory of pre-computed steering vectors (default: llama_1b)")
     parser.add_argument("--avail_layers", type=int, nargs="+", default=None,
                         help="Layers that have steering vectors (default: auto-detect from vec_dir)")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--lr", type=float, default=None)
+    parser.add_argument("--answer_scheme", choices=["numeric", "letters"], default="numeric",
+                        help="Single-token output labels; use letters for Qwen")
     parser.add_argument("--val_split_key", type=str, default=None)
     parser.add_argument("--grad_ckpt", action="store_true",
                         help="Enable gradient checkpointing (reduces VRAM at cost of ~20% speed)")
@@ -590,20 +618,53 @@ def main():
     else:
         eval_concepts = split.get("eval") or split.get("val")
 
+    out_dir.mkdir(parents=True, exist_ok=True)
+    run_config = {
+        "model_id": MODEL_ID,
+        "model_revision": args.model_revision,
+        "vector_dir": str(VEC_DIR),
+        "split_file": str(split_file),
+        "layers": AVAIL_LAYERS,
+        "layer_mode": args.layer_mode,
+        "injection": args.injection,
+        "answer_scheme": args.answer_scheme,
+        "seed": args.seed,
+        "epochs": args.epochs,
+        "concepts_per_epoch": args.concepts_per_epoch,
+        "trials_per_concept": args.n_trials,
+        "evaluation_trials": args.n_eval_trials,
+        "skip_benchmarks": args.skip_benchmarks,
+    }
+    (out_dir / "run_config.json").write_text(
+        json.dumps(run_config, indent=2)
+    )
+
     print(f"Layer mode : {args.layer_mode}", flush=True)
     print(f"Injection  : {args.injection}", flush=True)
+    print(f"Answers    : {args.answer_scheme}", flush=True)
     print(f"Train pool : {len(train_concepts)} concepts", flush=True)
     print(f"Eval pool  : {len(eval_concepts)} concepts", flush=True)
     print(f"Output dir : {out_dir}", flush=True)
 
     # ── load model ────────────────────────────────────────────────────────────
     print("\nLoading model …", flush=True)
-    tokenizer = AutoTokenizer.from_pretrained(MODEL_ID)
+    tokenizer = AutoTokenizer.from_pretrained(
+        MODEL_ID,
+        revision=args.model_revision,
+        cache_dir=args.model_cache_dir,
+        local_files_only=args.local_files_only,
+    )
+    answer_labels_and_tokens(tokenizer, args.answer_scheme)
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
 
     base = AutoModelForCausalLM.from_pretrained(
-        MODEL_ID, torch_dtype=torch.bfloat16, device_map="auto"
+        MODEL_ID,
+        revision=args.model_revision,
+        cache_dir=args.model_cache_dir,
+        local_files_only=args.local_files_only,
+        torch_dtype=torch.bfloat16,
+        device_map="auto",
     )
     lora_cfg = LoraConfig(
         task_type=TaskType.CAUSAL_LM,
@@ -651,9 +712,10 @@ def main():
         model, tokenizer, eval_concepts, args.bench_limit, device,
         args.n_eval_trials, vec_dir=VEC_DIR, control_mode=args.injection,
         decoder_layers=dec_layers, dtype=dtype, avail_layers=AVAIL_LAYERS,
-        seed=args.seed,
+        seed=args.seed, answer_scheme=args.answer_scheme, skip_benchmarks=args.skip_benchmarks,
     )
     metrics["epoch"] = 0
+    metrics["answer_scheme"] = args.answer_scheme
     metrics["train_loss"] = None
     all_metrics.append(metrics)
     save_epoch(out_dir, 0, metrics, model=model, save_adapters=args.save_adapters)
@@ -669,7 +731,7 @@ def main():
             args.concepts_per_epoch, args.n_trials,
             optimizer, scheduler, device, dtype,
             avail_layers=AVAIL_LAYERS, vec_dir=VEC_DIR,
-            marker_rng=marker_rng,
+            marker_rng=marker_rng, answer_scheme=args.answer_scheme,
         )
         print(f"  Train loss: {mean_loss:.4f}", flush=True)
 
@@ -677,9 +739,10 @@ def main():
             model, tokenizer, eval_concepts, args.bench_limit, device,
             args.n_eval_trials, vec_dir=VEC_DIR, control_mode=args.injection,
             decoder_layers=dec_layers, dtype=dtype, avail_layers=AVAIL_LAYERS,
-            seed=args.seed,
+            seed=args.seed, answer_scheme=args.answer_scheme, skip_benchmarks=args.skip_benchmarks,
         )
         metrics["epoch"] = epoch
+        metrics["answer_scheme"] = args.answer_scheme
         metrics["train_loss"] = mean_loss
         all_metrics.append(metrics)
         save_epoch(out_dir, epoch, metrics, model=model, save_adapters=args.save_adapters)

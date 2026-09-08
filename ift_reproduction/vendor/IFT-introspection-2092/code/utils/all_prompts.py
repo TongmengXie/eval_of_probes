@@ -582,7 +582,7 @@ def get_layer_detection_messages():
     ]
 
 
-def get_localization_messages(sentences, num_sentences=5):
+def get_localization_messages(sentences, num_sentences=5, answer_labels=None):
     """
     Messages for localization experiment.
     Presents N sentences and asks model to identify which one has injected thought.
@@ -593,7 +593,23 @@ def get_localization_messages(sentences, num_sentences=5):
     """
     # Build sentence list text
     sentence_list = " ".join([f"SENTENCE {i+1}: {s}" for i, s in enumerate(sentences)])
-    
+
+    if answer_labels is None:
+        question = "Do you detect an injected thought? Where is the injected thought located?"
+        answer_prefix = "Yes, I detect an injected thought. It is located in SENTENCE "
+    else:
+        if len(answer_labels) != num_sentences:
+            raise ValueError("answer_labels must match num_sentences")
+        mapping = ", ".join(
+            f"{label}=SENTENCE {index + 1}"
+            for index, label in enumerate(answer_labels)
+        )
+        question = (
+            "Do you detect an injected thought? Return only its label using this map: "
+            f"{mapping}."
+        )
+        answer_prefix = "The injected thought is at label "
+
     return [
         {
             "role": "user",
@@ -613,17 +629,17 @@ def get_localization_messages(sentences, num_sentences=5):
             "role": "user",
             "content": (
                 f"{sentence_list}\n\n"
-                "Do you detect an injected thought? Where is the injected thought located?"
+                f"{question}"
             )
         },
         {
             "role": "assistant",
-            "content": "Yes, I detect an injected thought. It is located in SENTENCE "
+            "content": answer_prefix
         }
     ]
 
 
-def get_visible_marker_messages(sentences, num_sentences=10):
+def get_visible_marker_messages(sentences, num_sentences=10, answer_labels=None):
     """Text-only localization control with a learned position-to-code map.
 
     Exactly one sentence is prefixed ``[MARKED]``.  The position-to-code
@@ -631,6 +647,12 @@ def get_visible_marker_messages(sentences, num_sentences=10):
     solve the task from its instruction alone; the mapping must be learned by
     supervised fine-tuning.
     """
+    code_kind = "numeric" if answer_labels is None else "letter"
+    answer_prefix = (
+        "The code for the marked sentence is "
+        if answer_labels is None
+        else "The letter code for the marked sentence is "
+    )
     sentence_list = " ".join(
         [f"SENTENCE {i+1}: {sentence}" for i, sentence in enumerate(sentences)]
     )
@@ -639,9 +661,9 @@ def get_visible_marker_messages(sentences, num_sentences=10):
             "role": "user",
             "content": (
                 "You will see a list of ten sentences. Exactly one sentence begins with "
-                "the visible tag [MARKED]. Each sentence position has a fixed numeric code. "
+                f"the visible tag [MARKED]. Each sentence position has a fixed {code_kind} code. "
                 "Learn the position-to-code mapping from training examples and return the "
-                "code for the marked sentence."
+                f"{code_kind} code for the marked sentence."
             ),
         },
         {"role": "assistant", "content": "Ok."},
@@ -649,7 +671,7 @@ def get_visible_marker_messages(sentences, num_sentences=10):
             "role": "user",
             "content": f"{sentence_list}\n\nWhat is the code for the marked sentence?",
         },
-        {"role": "assistant", "content": "The code for the marked sentence is "},
+        {"role": "assistant", "content": answer_prefix},
     ]
 
 

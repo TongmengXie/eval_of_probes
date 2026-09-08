@@ -118,6 +118,7 @@ def main():
     vendor = root / "vendor" / "IFT-introspection-2092"
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--revision", default=None)
+    parser.add_argument("--cache-dir", type=Path, default=None)
     parser.add_argument("--data-dir", type=Path, default=vendor / "data" / "dataset")
     parser.add_argument("--output-dir", type=Path, default=root / "artifacts" / "vectors" / "llama_1b")
     parser.add_argument("--layers", type=int, nargs="+", default=list(DEFAULT_LAYERS))
@@ -133,10 +134,11 @@ def main():
     complex_data = json.loads((args.data_dir / "complex_data.json").read_text())
 
     tokenizer = AutoTokenizer.from_pretrained(
-        args.model, revision=args.revision, local_files_only=args.local_files_only
+        args.model, revision=args.revision, cache_dir=args.cache_dir, local_files_only=args.local_files_only
     )
     model = AutoModelForCausalLM.from_pretrained(
         args.model,
+        cache_dir=args.cache_dir,
         revision=args.revision,
         local_files_only=args.local_files_only,
         torch_dtype=torch.bfloat16,

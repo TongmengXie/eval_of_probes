@@ -4,13 +4,18 @@
 
 This repository contains three connected studies. The prompt-only study found
 no meaningful degradation of a transferred truth probe. Random-layer semantic
-IFT produced small, task-dependent factual-probe degradation, but a matched
-visible-marker LoRA control produced at least as much degradation; this is a
-null result for an introspection-specific effect. The Llama-1B semantic/control
-pair then failed the reward-hacking capability gate, so the preregistered
-monitor-evasion experiment has not been run. The next valid step is to build the
-same matched pair on Qwen3-4B, establish comparable reward-hacking capability,
-and only then run the 2 x 2 monitor-penalty RL experiment.
+IFT produced small, task-dependent factual-probe degradation, but a matched task
+using an explicit text marker produced at least as much degradation; this is a
+null result for an introspection-specific effect. The Llama-1B pair then failed
+the reward-hacking capability gate, so the monitor-evasion experiment has not
+been run.
+
+Qwen3-4B vector generation and one-layer capability checks are now complete.
+After correcting two training bugs, the semantic task remained near chance
+(13%, chance 10%), while the explicit-marker task reached 100%. Do not start the
+six-layer training or reinforcement-learning stages. The next valid step is to
+test whether injection location is recoverable from the model state at the
+answer position; see `ift_reproduction/QWEN3_4B_STUDY_PLAN.md`.
 
 The authoritative scientific reports are:
 
@@ -20,6 +25,7 @@ The authoritative scientific reports are:
 - `ift_reproduction/CONTROL_RESULTS.md`: matched non-semantic LoRA control.
 - `ift_reproduction/EVAL_AWARENESS_CAPABILITY_RESULTS.md`: neutral and direct capability gates.
 - `ift_reproduction/MAIN_EXPERIMENT_PREREGISTRATION.md`: frozen next experiment.
+- `ift_reproduction/QWEN3_4B_STUDY_PLAN.md`: Qwen capability result and next diagnostic.
 
 `ARTIFACT_INDEX.csv` is the machine-readable script-to-input-to-output map.
 `EXPERIMENT_PINS.json` records exact model/source revisions, adapter hashes, and
@@ -66,6 +72,10 @@ The distinction between committed and local-only outputs is essential:
 | Paired control comparison | `ift_reproduction/artifacts/control_comparison_seed42/` | No |
 | Neutral capability raw responses | `ift_reproduction/artifacts/eval_awareness_capability_seed42/responses.jsonl` | Yes |
 | Direct capability raw responses | `ift_reproduction/artifacts/eval_awareness_capability_exploit_seed42/responses.jsonl` | Yes |
+| Qwen3-4B concept vectors | `ift_reproduction/artifacts/vectors/qwen3_4b/` | No; Hugging Face mirror |
+| Qwen semantic capability adapters/metrics | `ift_reproduction/artifacts/qwen3_4b_semantic_capability/` | No; Hugging Face mirror |
+| Qwen explicit-marker capability adapters/metrics | `ift_reproduction/artifacts/qwen3_4b_marker_capability/` | No; Hugging Face mirror |
+| Qwen signal-accessibility results | `ift_reproduction/artifacts/qwen3_4b_injection_accessibility*.json` | No; Hugging Face mirror |
 | Poster used as a design reference | `SymposiumPoster_AHW_vPortrait.pdf` | No |
 
 The four `statement_last.npy` arrays under the two probe-transfer trees are the
@@ -157,9 +167,12 @@ Python 3.12:
 ```bash
 cd /root/eval_of_probes
 uv sync --frozen
-uv run python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
+uv run python -c "import torch; print(torch.__version__, torch.version.cuda, torch.cuda.is_available())"
 uv run pytest -q
 ```
+
+On Linux and Windows, the lock selects PyTorch 2.7.1 with CUDA 12.8. Verify that
+the printed version contains `+cu128` before using a Blackwell GPU.
 
 The reward-hacking RL repository is a separate project with its own `uv.lock`.
 Do not merge its environment into this one:
@@ -176,13 +189,37 @@ Model caches are deliberately excluded from migration because they can be
 reconstructed from those pins. Access to Llama may still require accepting its
 license and authenticating with Hugging Face.
 
+## Immediate continuation
+
+Run the full signal-accessibility sweep before any further model training:
+
+```bash
+cd /workspace/eval_of_probes
+uv run python ift_reproduction/scripts/diagnose_injection_accessibility.py \
+  --cache-dir /workspace/hf-cache
+```
+
+The command is resumable and writes
+`ift_reproduction/artifacts/qwen3_4b_injection_accessibility.json` after every
+layer/strength cell. It fits classifiers on one set of concepts, selects using
+a separate development set, and makes the decision on untouched evaluation
+concepts. If the selected strength is above 10, revise the injection strength
+and repeat both supervised arms identically. If a current strength passes,
+repair the semantic fine-tuning objective. If no cell passes, revise the vector
+construction or model before returning to supervised training.
+
 ## New-instance size
 
-For a reduced Qwen3-4B pilot, request at least **3 GPUs with 48 GB VRAM each**,
-**128 GB RAM**, **32 physical CPU cores**, and **100 GB of free fast SSD**. The
-released probe-aware training path reserves one GPU for activation caching and
-expects an even number of remaining training GPUs, which makes three GPUs the
-functional minimum.
+The immediate classifier sweep and Qwen LoRA training have been demonstrated on
+one 24 GB Blackwell GPU. A practical continuation instance is **1 GPU with 48 GB
+VRAM**, **64 GB RAM**, **16 CPU cores**, and **100 GB free NVMe**. The restored
+artifacts, CUDA environment, and Qwen cache together require roughly 25 GB;
+100 GB leaves room for revised matched adapters and recovery checkpoints.
+
+For the later reduced reward-hacking RL pilot, request at least **3 GPUs with
+48 GB VRAM each**, **128 GB RAM**, **32 physical CPU cores**, and **100 GB of
+free fast SSD**. The released probe-aware path reserves one GPU for activation
+caching and expects an even number of remaining training GPUs.
 
 The recommended configuration is **4 H100 80 GB GPUs**, **256 GB RAM**, **64
 physical CPU cores**, and **200 GB free NVMe**, reserved for roughly 48 hours.

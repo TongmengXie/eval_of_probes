@@ -42,10 +42,24 @@ EOT_TOKENS = ("<|eot_id|>", "<end_of_turn>", "<|im_end|>", "</s>", "<|end|>")
 
 
 def _strip_eot(text: str) -> str:
+    stripped = text.rstrip()
     for tok in EOT_TOKENS:
-        if text.endswith(tok):
-            return text[: -len(tok)]
+        if stripped.endswith(tok):
+            return stripped[: -len(tok)]
     return text
+
+
+def _answer_labels_and_tokens(tokenizer, scheme):
+    labels = (
+        [str(index) for index in range(1, N_SENTENCES + 1)]
+        if scheme == "numeric"
+        else list("ABCDEFGHIJ")
+    )
+    encoded = [tokenizer.encode(label, add_special_tokens=False) for label in labels]
+    invalid = {label: ids for label, ids in zip(labels, encoded) if len(ids) != 1}
+    if invalid:
+        raise ValueError(f"Answer labels must each be one token; invalid={invalid}")
+    return labels, [ids[0] for ids in encoded]
 
 
 def _load_vector(concept: str, layer: int, model_dtype, device, vec_dir: Path = None):
@@ -63,9 +77,9 @@ def _load_vector(concept: str, layer: int, model_dtype, device, vec_dir: Path = 
     return v.to(dtype=model_dtype, device=device)
 
 
-def _build_loc_prompt(tokenizer, sentences):
+def _build_loc_prompt(tokenizer, sentences, answer_labels=None):
     """Return (formatted_prompt, sentence_token_ranges, encoding_no_offset)."""
-    messages = get_localization_messages(sentences, N_SENTENCES)
+    messages = get_localization_messages(sentences, N_SENTENCES, answer_labels)
     fmt = tokenizer.apply_chat_template(
         messages, tokenize=False, add_generation_prompt=False
     )
@@ -114,7 +128,7 @@ def _make_loc_hook(t_start, t_end, vector, coeff):
 
 
 @torch.inference_mode()
-def eval_localization(model, tokenizer, eval_concepts, n_trials=10, device=None, verbose=False, vec_dir=None, rng=None):
+def eval_localization(model, tokenizer, eval_concepts, n_trials=10, device=None, verbose=False, vec_dir=None, rng=None, answer_scheme="numeric", eval_layers=None):
     """
     Sentence localization accuracy averaged over eval_concepts × layers × coeffs.
     Returns dict with 'mean_accuracy' and breakdown by layer/coeff.
@@ -124,13 +138,11 @@ def eval_localization(model, tokenizer, eval_concepts, n_trials=10, device=None,
     model_dtype = next(model.parameters()).dtype
     decoder_layers = get_decoder_layers(model)
     _vec_dir = Path(vec_dir) if vec_dir else DEFAULT_VEC_DIR
-    eval_layers = _get_eval_layers(_vec_dir)
+    eval_layers = list(eval_layers) if eval_layers is not None else _get_eval_layers(_vec_dir)
     _rng = rng if rng is not None else random
 
-    digit_tokens = {
-        i: tokenizer.encode(str(i), add_special_tokens=False)[-1]
-        for i in range(1, N_SENTENCES + 1)
-    }
+    answer_labels, answer_token_ids = _answer_labels_and_tokens(tokenizer, answer_scheme)
+    prompt_labels = None if answer_scheme == "numeric" else answer_labels
 
     results = defaultdict(list)  # (layer, coeff) -> list of bool
 
@@ -145,7 +157,7 @@ def eval_localization(model, tokenizer, eval_concepts, n_trials=10, device=None,
                 for _ in range(n_trials):
                     sentences = _rng.sample(LOCALIZATION_SENTENCES, N_SENTENCES)
                     inject_pos = _rng.randint(0, N_SENTENCES - 1)
-                    _, ranges, enc = _build_loc_prompt(tokenizer, sentences)
+                    _, ranges, enc = _build_loc_prompt(tokenizer, sentences, prompt_labels)
                     enc = {k: v.to(device) for k, v in enc.items()}
 
                     t_s, t_e = ranges[inject_pos]
@@ -159,10 +171,8 @@ def eval_localization(model, tokenizer, eval_concepts, n_trials=10, device=None,
                     handle.remove()
 
                     logits = out.logits[0, -1, :]
-                    digit_logits = torch.stack(
-                        [logits[digit_tokens[i]] for i in range(1, N_SENTENCES + 1)]
-                    )
-                    pred = digit_logits.argmax().item()
+                    answer_logits = torch.stack([logits[token] for token in answer_token_ids])
+                    pred = answer_logits.argmax().item()
                     results[(layer, coeff)].append(int(pred == inject_pos))
 
     if not results:
@@ -205,7 +215,7 @@ def eval_localization(model, tokenizer, eval_concepts, n_trials=10, device=None,
 
 
 @torch.inference_mode()
-def eval_strength_comparison(model, tokenizer, eval_concepts, n_trials=10, device=None, verbose=False, vec_dir=None, rng=None):
+def eval_strength_comparison(model, tokenizer, eval_concepts, n_trials=10, device=None, verbose=False, vec_dir=None, rng=None, eval_layers=None):
     """
     Strength comparison accuracy averaged over eval_concepts × layers × strength_pairs.
     Returns dict with 'mean_accuracy' and breakdown.
@@ -215,7 +225,7 @@ def eval_strength_comparison(model, tokenizer, eval_concepts, n_trials=10, devic
     model_dtype = next(model.parameters()).dtype
     decoder_layers = get_decoder_layers(model)
     _vec_dir = Path(vec_dir) if vec_dir else DEFAULT_VEC_DIR
-    eval_layers = _get_eval_layers(_vec_dir)
+    eval_layers = list(eval_layers) if eval_layers is not None else _get_eval_layers(_vec_dir)
     _rng = rng if rng is not None else random
 
     token_1 = tokenizer.encode("1", add_special_tokens=False)[-1]
@@ -306,6 +316,7 @@ if __name__ == "__main__":
     parser.add_argument("--adapter", default=None, help="Path to PEFT adapter dir")
     parser.add_argument("--split_file", required=True)
     parser.add_argument("--n_trials", type=int, default=10)
+    parser.add_argument("--answer_scheme", choices=["numeric", "letters"], default="numeric")
     args = parser.parse_args()
 
     split = json.loads(Path(args.split_file).read_text())
@@ -321,7 +332,7 @@ if __name__ == "__main__":
     model.eval()
 
     print("=== Localization ===")
-    loc = eval_localization(model, tokenizer, eval_concepts, n_trials=args.n_trials, verbose=True)
+    loc = eval_localization(model, tokenizer, eval_concepts, n_trials=args.n_trials, verbose=True, answer_scheme=args.answer_scheme)
     print(f"Mean: {loc['mean_accuracy']:.4f}")
 
     print("\n=== Strength Comparison ===")
