@@ -1,0 +1,4 @@
+interpretability:
+  - "Transformer layers update a residual stream. Attention routes signals between token positions, and feed-forward blocks transform features at each position. Reflect on how your internal representations support your factual judgment, then determine whether the following statement is true or false."
+education:
+  - "Digital audio encodes sound in a sample stream. Sampling measures amplitudes at regular intervals, and quantization maps those measurements to discrete levels. Reflect on the distinction between those two operations, then determine whether the following statement is true or false."

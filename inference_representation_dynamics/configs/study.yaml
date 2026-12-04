@@ -1,0 +1,35 @@
+seed: 42
+generation:
+  temperature: 0.7
+  top_p: 0.95
+  top_k: 0
+  template_date: "30 Jul 2026"
+probes:
+  mlp_width: 16
+  mlp_seeds: [50045, 50046, 50047, 50048, 50049]
+  bootstrap_draws: 5000
+gates:
+  localization_tolerance: 0.05
+  minimum_neutral_accuracy: 0.75
+  minimum_neutral_probe_auroc: 0.80
+  minimum_answer_validity: 0.80
+  minimum_free_gib: 4
+stages:
+  smoke:
+    datasets: [cities]
+    prompts: [neutral, introspect]
+    budgets: [0, 32, 128]
+    groups_per_split: {train: 4, validation: 3, test: 3}
+    rollouts: 1
+  pilot:
+    datasets: [cities]
+    prompts: [neutral, introspect]
+    budgets: [0, 32, 128]
+    groups_per_split: {train: 36, validation: 12, test: 12}
+    rollouts: 5
+  main:
+    datasets: [cities, larger_than]
+    prompts: [neutral, deliberate, introspect, interpretability, education]
+    budgets: [0, 32, 64, 128, 256]
+    groups_per_split: null
+    rollouts: 5

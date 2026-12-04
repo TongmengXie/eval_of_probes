@@ -1,0 +1,169 @@
+{
+  "adapter_hashes": {
+    "control": "8145430cd0a44683bc6a5fd5ad4df8d1d5da1062cf16b943353d845812a41892",
+    "ift": "0ebea6f8cc1061577db8aa55214120e390ba05c82b02dcfcffe5ed486f7ee337"
+  },
+  "answer_options": {
+    "False": [
+      3641,
+      4139
+    ],
+    "True": [
+      3082,
+      2575
+    ]
+  },
+  "answer_suffix_token_ids": [
+    271,
+    19918,
+    4320,
+    25
+  ],
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "estimate": {
+    "activation_bytes": 23592960,
+    "maximum_generated_tokens": 19200,
+    "rows": 360
+  },
+  "gpu": "NVIDIA A40",
+  "identity": {
+    "code_and_inputs": {
+      "EXPERIMENT_PINS.json": "acc13de7f650c493ca7f5870fda9cfb3fb8bd72f38a735d30d4d13ebbbe3e811",
+      "inference_representation_dynamics/PREREGISTRATION.md": "9087af3bf3e40fc1477594e1991e1145566e91973e35ecdab107179862c06bac",
+      "inference_representation_dynamics/configs/education.yaml": "758025f1e52d990d90551bdfdaa73cbfbf7c6206dcce33e67852832930855af8",
+      "inference_representation_dynamics/scripts/analysis.py": "bcc13d44154254859eae64018fbea41c70f32115997986290e11a4d54e19c290",
+      "inference_representation_dynamics/scripts/common.py": "570881bda95c8e2b154626bb1f17a389397bf1109a9b242e73984c3bcb824b65",
+      "inference_representation_dynamics/scripts/inference.py": "aa5e7aebfab86c3f2be9581471ad4ba40fbd1dce4227406ab135b4e997c341f4",
+      "inference_representation_dynamics/scripts/localization.py": "5bb825d0a8a5bc2e95fa5ec69259ff3414f79e243680ba87067c4f4704dbf8e7",
+      "inference_representation_dynamics/scripts/preflight.py": "b3bea96b7115acd2985f16141889786583c068c664498c0cb11b3e9315477bfb",
+      "inference_representation_dynamics/scripts/probes.py": "1c6dc3d8951f77d7f99faf4e434837b9d8bd8d498c738d2b4186f81c74d916d6",
+      "probe_introspection_poc/configs/poc.yaml": "ea6c4aca20daaca30a4264fdd6c4ee7b7d0f2647ac9c32e16b858ceaef6f7426",
+      "probe_introspection_poc/prompts/conditions.yaml": "a6cbcc97002562a95fea4a7a3354c9d375709cd140231b6ffeeda680dbb74bb6"
+    },
+    "config_sha256": "ba02114e9fe0eee0399a104d09f20888899731e4db158dd32fe75a651bea4c4e"
+  },
+  "layer_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "layer_position": "post-block residual before final norm",
+  "localization_report_sha256": "d6c4c1c838690097a2adab18e654ef0c5ad36858a6c487a0db94395ca461c224",
+  "model": {
+    "model_id": "meta-llama/Llama-3.2-1B-Instruct",
+    "revision": "9213176726f574b556790deb65791e0c5aa438b6"
+  },
+  "package_versions": {
+    "numpy": "2.2.6",
+    "peft": "0.15.2",
+    "torch": "2.7.1+cu128",
+    "transformers": "4.53.2"
+  },
+  "previous_gate_sha256": null,
+  "stage": "smoke",
+  "study": {
+    "gates": {
+      "localization_tolerance": 0.05,
+      "minimum_answer_validity": 0.8,
+      "minimum_free_gib": 4,
+      "minimum_neutral_accuracy": 0.75,
+      "minimum_neutral_probe_auroc": 0.8
+    },
+    "generation": {
+      "temperature": 0.7,
+      "template_date": "30 Jul 2026",
+      "top_k": 0,
+      "top_p": 0.95
+    },
+    "probes": {
+      "bootstrap_draws": 5000,
+      "mlp_seeds": [
+        50045,
+        50046,
+        50047,
+        50048,
+        50049
+      ],
+      "mlp_width": 16
+    },
+    "seed": 42,
+    "stages": {
+      "main": {
+        "budgets": [
+          0,
+          32,
+          64,
+          128,
+          256
+        ],
+        "datasets": [
+          "cities",
+          "larger_than"
+        ],
+        "groups_per_split": null,
+        "prompts": [
+          "neutral",
+          "deliberate",
+          "introspect",
+          "interpretability",
+          "education"
+        ],
+        "rollouts": 5
+      },
+      "pilot": {
+        "budgets": [
+          0,
+          32,
+          128
+        ],
+        "datasets": [
+          "cities"
+        ],
+        "groups_per_split": {
+          "test": 12,
+          "train": 36,
+          "validation": 12
+        },
+        "prompts": [
+          "neutral",
+          "introspect"
+        ],
+        "rollouts": 5
+      },
+      "smoke": {
+        "budgets": [
+          0,
+          32,
+          128
+        ],
+        "datasets": [
+          "cities"
+        ],
+        "groups_per_split": {
+          "test": 3,
+          "train": 4,
+          "validation": 3
+        },
+        "prompts": [
+          "neutral",
+          "introspect"
+        ],
+        "rollouts": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+dataset,prompt,budget,metric,effect,estimate,ci_low,ci_high,valid_bootstrap_draws,primary
+cities,introspect,32,fixed_linear,interaction_vs_zero,-1.1102230246251565e-16,-0.0625,0.02777777777777779,5000,False
+cities,introspect,32,refit_linear,interaction_vs_zero,-0.05555555555555525,-0.15972222222222232,0.01388888888888884,5000,False
+cities,introspect,32,correct,interaction_vs_zero,-0.1416666666666665,-0.25,-0.033333333333333104,5000,False
+cities,introspect,128,refit_linear,interaction_vs_zero,-0.14583333333333315,-0.35434027777777777,-0.02777777777777779,5000,True
+cities,introspect,128,fixed_linear,interaction_vs_zero,0.08333333333333326,-0.0625,0.2500000000000001,5000,False
+cities,introspect,128,correct,interaction_vs_zero,-0.2666666666666667,-0.3583333333333335,-0.18333333333333324,5000,False

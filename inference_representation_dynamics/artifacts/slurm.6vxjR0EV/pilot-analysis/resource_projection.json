@@ -1,0 +1,11 @@
+{
+  "analysis_elapsed_seconds": 240.16308867186308,
+  "main_estimate": {
+    "activation_bytes": 85426176000,
+    "maximum_generated_tokens": 125136000,
+    "rows": 1303500
+  },
+  "main_projected_generation_and_extraction_hours_at_token_caps": 789.3158024940293,
+  "pilot_additional_seconds_per_generated_token": 0.022405937943039016,
+  "pilot_zero_budget_seconds_per_row": 0.028958525921269837
+}

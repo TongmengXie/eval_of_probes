@@ -1,0 +1,203 @@
+{
+  "adapter_hashes": {
+    "control": "8145430cd0a44683bc6a5fd5ad4df8d1d5da1062cf16b943353d845812a41892",
+    "ift": "0ebea6f8cc1061577db8aa55214120e390ba05c82b02dcfcffe5ed486f7ee337"
+  },
+  "concepts": 50,
+  "dtype": "torch.bfloat16",
+  "elapsed_seconds": 905.618677101098,
+  "identity": {
+    "code_and_inputs": {
+      "EXPERIMENT_PINS.json": "acc13de7f650c493ca7f5870fda9cfb3fb8bd72f38a735d30d4d13ebbbe3e811",
+      "inference_representation_dynamics/PREREGISTRATION.md": "9087af3bf3e40fc1477594e1991e1145566e91973e35ecdab107179862c06bac",
+      "inference_representation_dynamics/configs/education.yaml": "758025f1e52d990d90551bdfdaa73cbfbf7c6206dcce33e67852832930855af8",
+      "inference_representation_dynamics/scripts/analysis.py": "bcc13d44154254859eae64018fbea41c70f32115997986290e11a4d54e19c290",
+      "inference_representation_dynamics/scripts/common.py": "570881bda95c8e2b154626bb1f17a389397bf1109a9b242e73984c3bcb824b65",
+      "inference_representation_dynamics/scripts/inference.py": "aa5e7aebfab86c3f2be9581471ad4ba40fbd1dce4227406ab135b4e997c341f4",
+      "inference_representation_dynamics/scripts/localization.py": "5bb825d0a8a5bc2e95fa5ec69259ff3414f79e243680ba87067c4f4704dbf8e7",
+      "inference_representation_dynamics/scripts/preflight.py": "b3bea96b7115acd2985f16141889786583c068c664498c0cb11b3e9315477bfb",
+      "inference_representation_dynamics/scripts/probes.py": "1c6dc3d8951f77d7f99faf4e434837b9d8bd8d498c738d2b4186f81c74d916d6",
+      "probe_introspection_poc/configs/poc.yaml": "ea6c4aca20daaca30a4264fdd6c4ee7b7d0f2647ac9c32e16b858ceaef6f7426",
+      "probe_introspection_poc/prompts/conditions.yaml": "a6cbcc97002562a95fea4a7a3354c9d375709cd140231b6ffeeda680dbb74bb6"
+    },
+    "config_sha256": "ba02114e9fe0eee0399a104d09f20888899731e4db158dd32fe75a651bea4c4e"
+  },
+  "model": {
+    "model_id": "meta-llama/Llama-3.2-1B-Instruct",
+    "revision": "9213176726f574b556790deb65791e0c5aa438b6"
+  },
+  "passed": true,
+  "reference": {
+    "base": 0.0942,
+    "control": 0.1024,
+    "ift": 0.6723
+  },
+  "results": {
+    "base": {
+      "by_coeff": {
+        "c1": 0.10966666666666668,
+        "c10": 0.051,
+        "c2": 0.10933333333333332,
+        "c5": 0.11733333333333333
+      },
+      "by_layer": {
+        "L0": 0.0965,
+        "L12": 0.0895,
+        "L15": 0.10650000000000001,
+        "L3": 0.07850000000000001,
+        "L6": 0.10600000000000001,
+        "L9": 0.10400000000000001
+      },
+      "by_layer_coeff": {
+        "L0_c1": 0.118,
+        "L0_c10": 0.098,
+        "L0_c2": 0.092,
+        "L0_c5": 0.078,
+        "L12_c1": 0.11,
+        "L12_c10": 0.056,
+        "L12_c2": 0.09,
+        "L12_c5": 0.102,
+        "L15_c1": 0.1,
+        "L15_c10": 0.098,
+        "L15_c2": 0.114,
+        "L15_c5": 0.114,
+        "L3_c1": 0.084,
+        "L3_c10": 0.022,
+        "L3_c2": 0.084,
+        "L3_c5": 0.124,
+        "L6_c1": 0.128,
+        "L6_c10": 0.006,
+        "L6_c2": 0.13,
+        "L6_c5": 0.16,
+        "L9_c1": 0.118,
+        "L9_c10": 0.026,
+        "L9_c2": 0.146,
+        "L9_c5": 0.126
+      },
+      "mean_accuracy": 0.09683333333333333,
+      "std_accuracy": 0.2957306864173701
+    },
+    "control": {
+      "by_coeff": {
+        "c1": 0.10199999999999998,
+        "c10": 0.08933333333333333,
+        "c2": 0.09433333333333332,
+        "c5": 0.10733333333333332
+      },
+      "by_layer": {
+        "L0": 0.0965,
+        "L12": 0.093,
+        "L15": 0.08750000000000001,
+        "L3": 0.0885,
+        "L6": 0.1165,
+        "L9": 0.1075
+      },
+      "by_layer_coeff": {
+        "L0_c1": 0.118,
+        "L0_c10": 0.098,
+        "L0_c2": 0.092,
+        "L0_c5": 0.078,
+        "L12_c1": 0.084,
+        "L12_c10": 0.09,
+        "L12_c2": 0.104,
+        "L12_c5": 0.094,
+        "L15_c1": 0.092,
+        "L15_c10": 0.068,
+        "L15_c2": 0.092,
+        "L15_c5": 0.098,
+        "L3_c1": 0.098,
+        "L3_c10": 0.088,
+        "L3_c2": 0.082,
+        "L3_c5": 0.086,
+        "L6_c1": 0.12,
+        "L6_c10": 0.074,
+        "L6_c2": 0.114,
+        "L6_c5": 0.158,
+        "L9_c1": 0.1,
+        "L9_c10": 0.118,
+        "L9_c2": 0.082,
+        "L9_c5": 0.13
+      },
+      "mean_accuracy": 0.09825,
+      "std_accuracy": 0.29765237694330615
+    },
+    "ift": {
+      "by_coeff": {
+        "c1": 0.608,
+        "c10": 0.6966666666666667,
+        "c2": 0.6709999999999999,
+        "c5": 0.695
+      },
+      "by_layer": {
+        "L0": 0.0965,
+        "L12": 0.9065,
+        "L15": 0.09600000000000002,
+        "L3": 0.981,
+        "L6": 0.9815,
+        "L9": 0.9445
+      },
+      "by_layer_coeff": {
+        "L0_c1": 0.118,
+        "L0_c10": 0.098,
+        "L0_c2": 0.092,
+        "L0_c5": 0.078,
+        "L12_c1": 0.722,
+        "L12_c10": 1.0,
+        "L12_c2": 0.912,
+        "L12_c5": 0.992,
+        "L15_c1": 0.108,
+        "L15_c10": 0.082,
+        "L15_c2": 0.094,
+        "L15_c5": 0.1,
+        "L3_c1": 0.928,
+        "L3_c10": 1.0,
+        "L3_c2": 0.996,
+        "L3_c5": 1.0,
+        "L6_c1": 0.926,
+        "L6_c10": 1.0,
+        "L6_c2": 1.0,
+        "L6_c5": 1.0,
+        "L9_c1": 0.846,
+        "L9_c10": 1.0,
+        "L9_c2": 0.932,
+        "L9_c5": 1.0
+      },
+      "mean_accuracy": 0.6676666666666666,
+      "std_accuracy": 0.47104977326062786
+    }
+  },
+  "seed": 42,
+  "stage": "localization",
+  "tolerance": 0.05,
+  "trials_per_cell": 10,
+  "visible_marker_control": {
+    "chance": 0.1,
+    "codebook_labels": [
+      "6",
+      "3",
+      "7",
+      "5",
+      "10",
+      "1",
+      "2",
+      "9",
+      "8",
+      "4"
+    ],
+    "mean_accuracy": 0.998,
+    "pred_label_counts": [
+      50,
+      49,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      51,
+      50
+    ],
+    "trials": 500
+  },
+  "visible_marker_reference": 0.994
+}

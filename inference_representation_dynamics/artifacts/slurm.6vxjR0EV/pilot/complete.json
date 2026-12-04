@@ -1,0 +1,189 @@
+{
+  "actual_generated_tokens": 366413,
+  "cell_resources": [
+    {
+      "budget": 0,
+      "dataset": "cities",
+      "elapsed_seconds": 12.303618161939085,
+      "generated_tokens": 0,
+      "model": "base",
+      "peak_cuda_bytes": 2583579136,
+      "prompt": "neutral",
+      "rows": 600
+    },
+    {
+      "budget": 32,
+      "dataset": "cities",
+      "elapsed_seconds": 266.0807257499546,
+      "generated_tokens": 18163,
+      "model": "base",
+      "peak_cuda_bytes": 2587527680,
+      "prompt": "neutral",
+      "rows": 600
+    },
+    {
+      "budget": 128,
+      "dataset": "cities",
+      "elapsed_seconds": 532.6058650179766,
+      "generated_tokens": 37277,
+      "model": "base",
+      "peak_cuda_bytes": 2599260672,
+      "prompt": "neutral",
+      "rows": 600
+    },
+    {
+      "budget": 0,
+      "dataset": "cities",
+      "elapsed_seconds": 12.181817147880793,
+      "generated_tokens": 0,
+      "model": "base",
+      "peak_cuda_bytes": 2599260672,
+      "prompt": "introspect",
+      "rows": 600
+    },
+    {
+      "budget": 32,
+      "dataset": "cities",
+      "elapsed_seconds": 272.80862911604345,
+      "generated_tokens": 18812,
+      "model": "base",
+      "peak_cuda_bytes": 2599260672,
+      "prompt": "introspect",
+      "rows": 600
+    },
+    {
+      "budget": 128,
+      "dataset": "cities",
+      "elapsed_seconds": 735.119499057997,
+      "generated_tokens": 52254,
+      "model": "base",
+      "peak_cuda_bytes": 2602167808,
+      "prompt": "introspect",
+      "rows": 600
+    },
+    {
+      "budget": 0,
+      "dataset": "cities",
+      "elapsed_seconds": 19.823205476161093,
+      "generated_tokens": 0,
+      "model": "ift",
+      "peak_cuda_bytes": 2602167808,
+      "prompt": "neutral",
+      "rows": 600
+    },
+    {
+      "budget": 32,
+      "dataset": "cities",
+      "elapsed_seconds": 471.53331457078457,
+      "generated_tokens": 16817,
+      "model": "ift",
+      "peak_cuda_bytes": 2602167808,
+      "prompt": "neutral",
+      "rows": 600
+    },
+    {
+      "budget": 128,
+      "dataset": "cities",
+      "elapsed_seconds": 1123.7477266769856,
+      "generated_tokens": 41174,
+      "model": "ift",
+      "peak_cuda_bytes": 2612401152,
+      "prompt": "neutral",
+      "rows": 600
+    },
+    {
+      "budget": 0,
+      "dataset": "cities",
+      "elapsed_seconds": 19.854767779819667,
+      "generated_tokens": 0,
+      "model": "ift",
+      "peak_cuda_bytes": 2612401152,
+      "prompt": "introspect",
+      "rows": 600
+    },
+    {
+      "budget": 32,
+      "dataset": "cities",
+      "elapsed_seconds": 514.3370320540853,
+      "generated_tokens": 18332,
+      "model": "ift",
+      "peak_cuda_bytes": 2612401152,
+      "prompt": "introspect",
+      "rows": 600
+    },
+    {
+      "budget": 128,
+      "dataset": "cities",
+      "elapsed_seconds": 1417.8149329819717,
+      "generated_tokens": 51924,
+      "model": "ift",
+      "peak_cuda_bytes": 2616020480,
+      "prompt": "introspect",
+      "rows": 600
+    },
+    {
+      "budget": 0,
+      "dataset": "cities",
+      "elapsed_seconds": 20.124566088896245,
+      "generated_tokens": 0,
+      "model": "control",
+      "peak_cuda_bytes": 2616020480,
+      "prompt": "neutral",
+      "rows": 600
+    },
+    {
+      "budget": 32,
+      "dataset": "cities",
+      "elapsed_seconds": 455.69632524996996,
+      "generated_tokens": 16143,
+      "model": "control",
+      "peak_cuda_bytes": 2616020480,
+      "prompt": "neutral",
+      "rows": 600
+    },
+    {
+      "budget": 128,
+      "dataset": "cities",
+      "elapsed_seconds": 945.7958374577574,
+      "generated_tokens": 34380,
+      "model": "control",
+      "peak_cuda_bytes": 2616020480,
+      "prompt": "neutral",
+      "rows": 600
+    },
+    {
+      "budget": 0,
+      "dataset": "cities",
+      "elapsed_seconds": 19.962718661874533,
+      "generated_tokens": 0,
+      "model": "control",
+      "peak_cuda_bytes": 2616020480,
+      "prompt": "introspect",
+      "rows": 600
+    },
+    {
+      "budget": 32,
+      "dataset": "cities",
+      "elapsed_seconds": 496.86847763927653,
+      "generated_tokens": 17735,
+      "model": "control",
+      "peak_cuda_bytes": 2616020480,
+      "prompt": "introspect",
+      "rows": 600
+    },
+    {
+      "budget": 128,
+      "dataset": "cities",
+      "elapsed_seconds": 1185.9199605830945,
+      "generated_tokens": 43402,
+      "model": "control",
+      "peak_cuda_bytes": 2616020480,
+      "prompt": "introspect",
+      "rows": 600
+    }
+  ],
+  "cells_completed": 18,
+  "elapsed_seconds": 8522.579019472469,
+  "final_attempt_wall_seconds": 8522.975941048004,
+  "peak_cuda_bytes": 2616020480
+}
