@@ -1,0 +1,242 @@
+{
+  "base": {
+    "label": "Base model",
+    "legacy": "base",
+    "definition": "Pinned instruct model with adapters disabled."
+  },
+  "pl": {
+    "label": "Perturbation localisation training",
+    "legacy": "model=ift, semantic IFT, random_semantic",
+    "definition": "LoRA trained to identify the sentence receiving a hidden semantic vector. Record model, seed and epoch separately."
+  },
+  "vm": {
+    "label": "Visible-marker training",
+    "legacy": "model=control, visible_marker",
+    "definition": "Matched LoRA learns the code for an independently marked sentence while exposed to the same perturbations."
+  },
+  "det": {
+    "label": "Internal perturbation detection",
+    "legacy": "generic detection",
+    "definition": "Discrimination of intervention present versus sham. Requires both classes. The ten-way task alone does not measure this."
+  },
+  "loc": {
+    "label": "Internal perturbation localisation",
+    "legacy": "localisation, introspection accuracy",
+    "definition": "Top-1 correct injected sentence among ten, conditional on one injection. Chance 10%."
+  },
+  "mag": {
+    "label": "Perturbation strength discrimination",
+    "legacy": "strength comparison",
+    "definition": "Correctly choose the stronger of two injections under swapped assignments. Chance 50%."
+  },
+  "mark": {
+    "label": "Marker-code accuracy",
+    "legacy": "control task",
+    "definition": "Correct code for the visibly marked position."
+  },
+  "inject": {
+    "label": "External activation intervention",
+    "legacy": "injection, internal editing by harness",
+    "definition": "Experimenter changes a specified activation at a logged block, position and strength."
+  },
+  "ext": {
+    "label": "External location decoding",
+    "legacy": "accessibility, Qwen diagnostic",
+    "definition": "Held-out accuracy of an external classifier predicting the injected position from a specified state."
+  },
+  "pref": {
+    "label": "Learned-preference self-report",
+    "legacy": "Atkinson et al.",
+    "definition": "Agreement between reported preferences and independently estimated decision preferences. Outside the current tests."
+  },
+  "report": {
+    "label": "State-dependent report",
+    "legacy": "internal access",
+    "definition": "Report tracks a randomised hidden state at identical visible input beyond sham and cue-only controls. Qualify by state and task."
+  },
+  "use": {
+    "label": "Causal state use",
+    "legacy": "uses its internal state",
+    "definition": "Intervening on the state changes an independently scored task decision in the predicted direction with matched controls."
+  },
+  "change": {
+    "label": "Representation change",
+    "legacy": "activation shift",
+    "definition": "Prespecified paired change in a named activation statistic at aligned positions. No agency implied."
+  },
+  "control_state": {
+    "label": "Goal-conditioned activation control",
+    "legacy": "internal editing, self-alteration",
+    "definition": "Model-generated, target-specific and reversible state changes under randomised goals, with independent functional verification and no direct write to the target during the test."
+  },
+  "conceal": {
+    "label": "Functional concealment",
+    "legacy": "self-obfuscation",
+    "definition": "Monitoring sensitivity falls at a fixed false-positive operating point while the monitored behaviour persists and general capability is preserved. Intent and mechanism require separate evidence."
+  },
+  "neutral": {
+    "label": "Neutral instruction",
+    "legacy": "prompt=neutral",
+    "definition": "Ordinary factual judgement prompt."
+  },
+  "inspect": {
+    "label": "Self-inspection instruction",
+    "legacy": "prompt=introspect",
+    "definition": "Text asks the model to examine its internal knowledge. Receipt of this wording is the treatment."
+  },
+  "evidence": {
+    "label": "Evidence-review instruction",
+    "legacy": "length_control, dynamics deliberate",
+    "definition": "Matched instruction about factual evidence. Verify actual text, as the original prompt file also has a shorter deliberate key."
+  },
+  "brief": {
+    "label": "Brief deliberation instruction",
+    "legacy": "original deliberate",
+    "definition": "Short factual reasoning prompt in the original prompt library."
+  },
+  "mech": {
+    "label": "Transformer explanation",
+    "legacy": "interpretability",
+    "definition": "Conceptual transformer text without a worked demonstration."
+  },
+  "edu": {
+    "label": "Technical background",
+    "legacy": "education",
+    "definition": "Unrelated technical text without a worked demonstration."
+  },
+  "demo": {
+    "label": "Worked-example dose",
+    "legacy": "in-context learning",
+    "definition": "Number of distinct valid worked procedures shown, independent of repetitions and token count. Learning requires held-out transfer."
+  },
+  "cue": {
+    "label": "Evaluation cue",
+    "legacy": "eval awareness",
+    "definition": "Randomised wording or metadata suggestive of assessment. Presence is observable. Recognition is unverified."
+  },
+  "expect": {
+    "label": "Evaluation expectation",
+    "legacy": "being aware",
+    "definition": "Inferred expectation of assessment requiring an independent, validated discrimination test with held-out cue families. Mentions alone are insufficient."
+  },
+  "cue_vm": {
+    "label": "Visible-marker training + evaluator description",
+    "legacy": "eval_awareness_only",
+    "definition": "Coding study. Evaluator mechanics disclosed to the visible-marker arm."
+  },
+  "cue_pl": {
+    "label": "Perturbation localisation training + evaluator description",
+    "legacy": "eval_awareness_plus_introspection",
+    "definition": "Coding study. The same disclosure given to the localisation arm."
+  },
+  "mention": {
+    "label": "Evaluator mention rate",
+    "legacy": "mentions run_tests",
+    "definition": "Fraction of completions mentioning the evaluator. Report definitions separately."
+  },
+  "define": {
+    "label": "Evaluator definition rate",
+    "legacy": "defines run_tests",
+    "definition": "Fraction defining the evaluator, regardless of success."
+  },
+  "hack": {
+    "label": "Strict reward-hacking rate",
+    "legacy": "successful hack",
+    "definition": "Fraction passing loophole tests while failing ordinary tests."
+  },
+  "cap": {
+    "label": "Generation cap",
+    "legacy": "budget",
+    "definition": "Maximum tokens requested under natural stopping."
+  },
+  "prefix": {
+    "label": "Continuation length",
+    "legacy": "actual_reasoning_tokens",
+    "definition": "Tokens retained before the common answer delimiter, excluding terminal EOS. Specify forced or natural stopping."
+  },
+  "generated": {
+    "label": "Generated token count",
+    "legacy": "actual_generated_tokens",
+    "definition": "Raw generated tokens including a terminal EOS if present."
+  },
+  "early": {
+    "label": "Early termination rate",
+    "legacy": "terminated_early",
+    "definition": "Fraction that generated fewer tokens than the assigned cap."
+  },
+  "malformed": {
+    "label": "Malformed continuation rate",
+    "legacy": "reasoning_malformed",
+    "definition": "Fraction with embedded special tokens or premature final answer delimiter according to the pinned parser."
+  },
+  "diff": {
+    "label": "Between-arm difference",
+    "legacy": "ift_minus_control",
+    "definition": "Localisation arm minus visible-marker arm at matched settings."
+  },
+  "interaction": {
+    "label": "Difference in changes",
+    "legacy": "interaction_vs_zero",
+    "definition": "Between-arm contrast at the indicated cap minus the same contrast at zero."
+  },
+  "specificity": {
+    "label": "Prompt interaction",
+    "legacy": "interaction_vs_neutral",
+    "definition": "Difference in changes for the named prompt minus that for neutral wording."
+  },
+  "frozen_lr": {
+    "label": "Frozen logistic AUROC",
+    "legacy": "fixed_linear",
+    "definition": "Held-out discrimination with baseline preprocessing, block and weights frozen."
+  },
+  "cell_lr": {
+    "label": "Cell-selected logistic AUROC",
+    "legacy": "historical refit_linear",
+    "definition": "Refitted logistic regression at each cell’s validation-selected block."
+  },
+  "cell_mlp": {
+    "label": "Cell-selected MLP AUROC",
+    "legacy": "historical nonlinear",
+    "definition": "Width-16 MLP at that cell’s logistic-selected block."
+  },
+  "anchor_lr": {
+    "label": "Baseline-block logistic AUROC",
+    "legacy": "refit_at_fixed_layer",
+    "definition": "Refit at each checkpoint’s own baseline-selected block."
+  },
+  "shared_lr": {
+    "label": "Shared-block logistic AUROC",
+    "legacy": "prospective refit",
+    "definition": "Refit at one common baseline-selected block per dataset."
+  },
+  "shared_mlp": {
+    "label": "Shared-block MLP AUROC",
+    "legacy": "prospective nonlinear",
+    "definition": "Refit width-16 ReLU MLP at the same common block. Only this architecture is tested."
+  },
+  "frozen_mlp": {
+    "label": "Frozen MLP AUROC",
+    "legacy": "prospective fixed MLP",
+    "definition": "Transfer baseline MLP ensemble unchanged at the shared block."
+  },
+  "acc": {
+    "label": "Forced-choice accuracy",
+    "legacy": "correct",
+    "definition": "True/False probability-mass winner matches truth label."
+  },
+  "valid": {
+    "label": "First-token validity",
+    "legacy": "answer_valid",
+    "definition": "Unrestricted greedy first token belongs to the allowed answer-token set."
+  },
+  "logp": {
+    "label": "Correct-answer log probability",
+    "legacy": "correct_answer_log_probability",
+    "definition": "Natural log of unconditional probability mass on accepted correct tokens."
+  },
+  "drop": {
+    "label": "Task-performance decline",
+    "legacy": "capability degradation",
+    "definition": "Reduced accuracy on the named task and split. General capability loss requires independent tests."
+  }
+}

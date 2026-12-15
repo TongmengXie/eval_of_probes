@@ -1,118 +1,17 @@
-# Inference-time compute and factual representations
+# Inference-time compute and factual decodability
 
-Does learned access to injected activations affect how readily factual labels
-can be decoded as inference-time compute increases with fixed model weights?
-The study pairs the original Llama-3.2-1B-Instruct with its semantic IFT and
-matched visible-marker epoch-3 adapters. See the [analysis
-protocol](PREREGISTRATION.md) and [verification status](RESULTS.md).
+## Prospective work
 
-## Follow-up research goal: in-context instruction about internal representations
+Start with the [agent specification](../docs/decodability/AGENT_SPEC.md)
+and the [term registry](../docs/decodability/terms.json). Audit the historical
+block selection first. The pilot varied instructions and generation caps.
+Worked examples and evaluation cues are separate prospective manipulations.
+The pilot failed its expansion criteria. Do not submit the original main job
+as the new experiment.
 
-Test whether increasing the amount of actionable mechanistic-interpretability
-instruction in context changes factual decodability at fixed input length and
-generated reasoning length. Ask whether the semantic IFT checkpoint responds
-differently from the matched visible-marker checkpoint, with the original
-model as a reference. Keep weights fixed. Count input instruction tokens and
-generated reasoning tokens separately. The follow-up's main axis is instruction
-dose. Generated reasoning length is a controlled compute variable and can be
-varied independently in a secondary analysis.
-
-The completed pilot varied only the **cap on generated reasoning tokens** at a
-fixed prompt family. Its primary plot shows introspection prompts throughout.
-The base Llama curve is a model condition. Neutral is the ordinary factual
-classification wording with the shared reasoning and answer instructions,
-and appears in `cities_supplement.png`. The neutral-by-budget interaction can
-account for a budget effect common to both prompt families under an additivity
-assumption. The pilot did not equalize realized generation lengths, vary the
-amount of operational knowledge, or identify its controlled effect. The brief
-transformer explanation in the original main configuration is a conceptual
-prompt and was outside the completed pilot. The follow-up is prospective and
-needs a fresh, sealed confirmatory holdout.
-
-### Controlled comparison
-
-- **Instruction dose.** Start with zero, one and three distinct actionable
-  units. Define a unit as an independently reviewable procedure or worked
-  example with a target, an operation, and a checkable prediction. Build
-  nested, counterbalanced bundles so the high dose adds units. Include
-  paraphrases and repeat-only variants to separate new content from repetition
-  and to check dependence on wording and order.
-- **Input length.** Use the exact same total rendered token count, message
-  layout, example count and answer location at every dose within a length
-  stratum. Replace unused slots with matched technical control material.
-  Use both unrelated technical procedures and conceptual mechanistic
-  background with operational steps omitted as controls. Match format,
-  difficulty and worked-example structure. Cross short and long templates
-  with fixed dose in a separate length-control comparison. An increase in
-  context length always has a content and position implementation, so report
-  length effects relative to those specified controls and placements.
-- **Generated length.** Begin with exact 0- and 64-token continuations crossed
-  with dose and content. For the nonzero condition, use an identical stopping
-  intervention in every arm so EOS cannot shorten the prefix. Append the
-  same answer cue at the matched token position. Audit forced-continuation
-  artifacts and factual performance. Keep a natural-EOS sensitivity run and
-  report its realized lengths. Comparing equal realized lengths after
-  natural stopping can select on the instruction's effects.
-- **Estimand.** Compare high dose against its zero-dose matched control at
-  the same rendered input length and exactly 64 generated tokens. Estimate
-  the paired IFT-minus-control difference in those AUROC contrasts on held-out
-  questions. Report the 0-token result and the dose-by-generated-length
-  interaction separately. Retain answer validity, forced-choice accuracy,
-  correct-answer probability and question-clustered intervals. Set a
-  behaviour-preservation margin before opening the new holdout. A decodability
-  change accompanied by factual degradation leaves the mechanism unresolved.
-
-### Collecting and testing the instruction material
-
-Start from original research on activation interventions, introspective
-localization, probe selectivity, and robustness failures. Extract the tested
-operation, its equipment requirements (text, activation access or an external
-optimizer), expected signature, limitations, and evidence. Record the pinned
-source, section, permitted reuse, unit ID, prerequisites and token count.
-Write original worked examples on synthetic concepts or disjoint factual
-items. Cross-review each unit for technical accuracy, actionability, answer
-leakage and plausible execution from text alone. External activation
-interventions belong in the experimental harness as positive controls. Their
-published results do not establish that the text-only model can perform them.
-[IFT](https://arxiv.org/abs/2607.14111) ·
-[Introspection and concept injection](https://arxiv.org/abs/2601.01828) ·
-[Probe selectivity controls](https://aclanthology.org/D19-1275/) ·
-[Activation obfuscation](https://arxiv.org/abs/2412.09565)
-
-Start with examples distinguishing residual-stream interventions from changes
-in reported answers, linear readout transfer from refitted decodability, and
-nonlinear readout failure from loss of behaviour. Use synthetic activation
-fixtures to verify that the measurement pipeline detects known changes. For
-example, a label-independent orthogonal rotation should preserve refitted
-linear recoverability while a frozen direction may lose transfer. Evaluate
-curriculum comprehension on disjoint items and instrument activations at the
-pre-answer position. Keep evaluation probe weights, gradients, test labels
-and feedback outside the model's context. Stop before scaling if the
-curriculum fails comprehension, matched prompts violate token constraints,
-positive controls fail, or baseline accuracy or validity is inadequate.
-
-Use reviewed unit count as the initial dose measure. A secondary
-information-theoretic measure can score the reduction in predictive
-cross-entropy, in bits, on prewritten held-out questions about the procedures
-relative to matched controls. Fix the scorer, calibration and reference
-questions before evaluation, and state that the measure estimates information
-about those questions. Prompt surprisal or compressed length can describe the
-text but may increase with irrelevant material.
-
-### Nonlinear probe for the follow-up
-
-Use one hidden layer with **16 ReLU units** and one scalar logit. Reuse the
-existing MLP training pipeline and five seeds. Select one shared decoder-block
-layer per dataset by mean validation AUROC across the three model arms using
-only neutral zero-generation data, with ties going to the lowest block index.
-Freeze this layer and width before intervention evaluation. Use the same
-layer for the matched refitted logistic comparison, retain layerwise linear
-results as a relocation check, and run fixed and refitted MLP variants at
-that layer. Match training rows and grouped splits across conditions and
-fit preprocessing on training data only. Choose MLP stopping epochs using
-validation only and include a group-preserving randomized-label diagnostic.
-The prior pilot chose the MLP layer from each cell's validation-selected
-linear layer. The shared layer rule applies to the follow-up.
+The [original preregistration](PREREGISTRATION.md) and [results](RESULTS.md)
+preserve historical labels. The commands below document replay of the original
+study. Use new run directories for all revisions.
 
 ## Original protocol and execution
 
